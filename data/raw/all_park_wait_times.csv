@@ -1,0 +1,117 @@
+park_id,park_name,country,ride,avg_wait_mins
+50,Cedar Point,United States,Steel Vengeance,67
+50,Cedar Point,United States,Siren's Curse,66
+50,Cedar Point,United States,Maverick,58
+50,Cedar Point,United States,CornStalkers 2.0: Revenge of the Pumpkin Heads,55
+50,Cedar Point,United States,Top Thrill 2,50
+50,Cedar Point,United States,Valravn,50
+50,Cedar Point,United States,Diablo: The Infernal Path,48
+50,Cedar Point,United States,Fearground Freak Show,46
+50,Cedar Point,United States,Millennium Force,43
+50,Cedar Point,United States,The Haunting of Eerie Estate,39
+50,Cedar Point,United States,Raptor,35
+50,Cedar Point,United States,Slaughter House,33
+50,Cedar Point,United States,The Conjuring: Beyond Fear,33
+50,Cedar Point,United States,Midnight,29
+50,Cedar Point,United States,Wild Mouse,29
+50,Cedar Point,United States,GateKeeper,25
+50,Cedar Point,United States,Iron Dragon,22
+50,Cedar Point,United States,Blue Streak,17
+50,Cedar Point,United States,Gemini,17
+50,Cedar Point,United States,Rougarou,17
+50,Cedar Point,United States,Magnum XL-200,16
+50,Cedar Point,United States,Pipe Scream,16
+50,Cedar Point,United States,Cedar Creek Mine Ride,15
+50,Cedar Point,United States,Corkscrew,14
+50,Cedar Point,United States,maXair,12
+50,Cedar Point,United States,Power Tower,12
+50,Cedar Point,United States,Skyhawk,11
+50,Cedar Point,United States,Power Tower Shot,7
+50,Cedar Point,United States,WindSeeker,7
+60,Kings Island,United States,Flight of Fear,48
+60,Kings Island,United States,JASON: Blood Reign,40
+60,Kings Island,United States,Alien Abyss presented by SNICKERS®,39
+60,Kings Island,United States,The Beast,33
+60,Kings Island,United States,Mystic Timbers,32
+60,Kings Island,United States,Diamondback,31
+60,Kings Island,United States,Orion®,31
+60,Kings Island,United States,Metal Massacre,28
+60,Kings Island,United States,The Conjuring: Beyond Fear,28
+60,Kings Island,United States,Charlie Brown's Rushing River Log Ride,27
+60,Kings Island,United States,Woodstock Whirlybirds,27
+60,Kings Island,United States,Slaughter House presented by SKITTLES®,26
+60,Kings Island,United States,Banshee,24
+60,Kings Island,United States,Order of the Dragon,24
+60,Kings Island,United States,Queen City Stunt Coaster,24
+60,Kings Island,United States,Phantom Theater: Opening Nightmare,23
+60,Kings Island,United States,White Water Canyon,23
+60,Kings Island,United States,Invertigo,22
+60,Kings Island,United States,Kings Mills Antique Autos,21
+60,Kings Island,United States,Surf Dog,21
+60,Kings Island,United States,Drop Tower,18
+60,Kings Island,United States,K.I. & Miami Valley Railroad,18
+60,Kings Island,United States,Woodstock's Air Rail,18
+60,Kings Island,United States,Delirium,16
+60,Kings Island,United States,Killmart presented by M&M’S®,16
+60,Kings Island,United States,Snoopy's Soap Box Racers,16
+60,Kings Island,United States,The Bat,16
+60,Kings Island,United States,Adventure Express,15
+60,Kings Island,United States,Sol Spin,15
+60,Kings Island,United States,Woodstock Express,15
+60,Kings Island,United States,Franklin's Flyers,14
+60,Kings Island,United States,The Racer (Blue),12
+60,Kings Island,United States,The Racer (Red),12
+15,Hersheypark,United States,Reese's Cupfusion,57
+15,Hersheypark,United States,Holly Jolly Laff Trakk - Featuring Christmas Candylane Overlay,46
+15,Hersheypark,United States,Candymonium,44
+15,Hersheypark,United States,Fahrenheit,40
+15,Hersheypark,United States,Great Bear,35
+15,Hersheypark,United States,Comet - Dark Coaster,34
+15,Hersheypark,United States,Storm Runner,32
+15,Hersheypark,United States,Twizzlers Twisted Gravity,29
+15,Hersheypark,United States,Skyrush,27
+15,Hersheypark,United States,Jolly Rancher Remix - Featuring Christmas Candylane Overlay,25
+15,Hersheypark,United States,Monorail,22
+15,Hersheypark,United States,Wildcat's Revenge,22
+15,Hersheypark,United States,Mix'd Flavored By Jolly Rancher,19
+15,Hersheypark,United States,Fender Bender,18
+15,Hersheypark,United States,Cocoa Cruiser,17
+15,Hersheypark,United States,Twin Turnpike - Classic Cars presented by Sunoco - Featuring Christmas Candylane Overlay,16
+15,Hersheypark,United States,Pirate,15
+15,Hersheypark,United States,Starship America,15
+15,Hersheypark,United States,Ferris Wheel,14
+15,Hersheypark,United States,Lightning Racer- Dark Coaster,14
+15,Hersheypark,United States,Scrambler,14
+15,Hersheypark,United States,The Claw,14
+15,Hersheypark,United States,Trailblazer - Closes at 5PM,14
+15,Hersheypark,United States,Wild Mouse,14
+15,Hersheypark,United States,The Howler,13
+15,Hersheypark,United States,Tilt-A-Whirl,13
+15,Hersheypark,United States,Twin Turnpike - Speedway presented by Sunoco - Featuring Christmas Candylane Overlay,13
+15,Hersheypark,United States,Carrousel,11
+15,Hersheypark,United States,Hershey Triple Tower - Hershey's Tower,11
+15,Hersheypark,United States,Liberty Flyers,11
+15,Hersheypark,United States,Dry Gulch Railroad - Featuring Christmas Candylane Overlay,10
+15,Hersheypark,United States,Kissing Tower,10
+15,Hersheypark,United States,Wave Swinger,9
+15,Hersheypark,United States,Balloon Flite,7
+15,Hersheypark,United States,Music Express,7
+15,Hersheypark,United States,Convoy,6
+15,Hersheypark,United States,Frog Hopper,6
+15,Hersheypark,United States,Helicopters presented by Penn State Health,6
+15,Hersheypark,United States,Mini Himalaya,6
+15,Hersheypark,United States,Mini Pirate,6
+15,Hersheypark,United States,Minty Bees,6
+15,Hersheypark,United States,Misfit Bug,6
+15,Hersheypark,United States,Space Age,6
+15,Hersheypark,United States,Sweet Swing,6
+15,Hersheypark,United States,Swing Thing,6
+15,Hersheypark,United States,Tea Cups,6
+15,Hersheypark,United States,Traffic Jam,6
+15,Hersheypark,United States,Dizzy Drums,5
+15,Hersheypark,United States,Granny Bugs,5
+15,Hersheypark,United States,Livery Stables,5
+15,Hersheypark,United States,Mini Scrambler,5
+15,Hersheypark,United States,Pony Parade,5
+15,Hersheypark,United States,Red Baron,5
+15,Hersheypark,United States,Tiny Tracks,5
