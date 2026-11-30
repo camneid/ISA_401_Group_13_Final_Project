@@ -8,20 +8,335 @@ output:
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+
+library(tidyverse)
+library(rvest)
+library(jsonlite)
 ```
 
-## Source 1: [name] ([web scraping / API / LLM extraction])
+## Source 1: [Queue-times.com] (web scraping)
 
-What one row is: [ ]
+```{r}
+# Retrieve all park information from Queue Times
+park_groups <- fromJSON(
+  "https://queue-times.com/parks.json",
+  simplifyVector = FALSE
+)
 
-## Source 2: [name]
+# Save the raw park listing
+write_json(
+  park_groups,
+  "../data/raw/queue_times_parks.json",
+  pretty = TRUE,
+  auto_unbox = TRUE
+)
 
-What one row is: [ ]
+# Retrieve statistics pages for parks listed in Queue Times
+park_list <- map_dfr(park_groups, function(group) {
+  map_dfr(group$parks, function(park) {
+    tibble(
+      park_id = park$id,
+      park_name = park$name,
+      country = park$country
+    )
+  })
+})
+
+# Save park metadata
+write_csv(
+  park_list,
+  "../data/raw/queue_times_park_list.csv"
+)
+
+# Select parks for retrieval
+parks_to_scrape <- park_list
+
+# Retrieve and save the original statistics tables
+for (i in seq_len(nrow(parks_to_scrape))) {
+
+  park_id <- parks_to_scrape$park_id[i]
+  park_name <- parks_to_scrape$park_name[i]
+
+  url <- paste0(
+    "https://queue-times.com/parks/",
+    park_id,
+    "/stats"
+  )
+
+  message("Retrieving: ", park_name)
+
+  tryCatch({
+
+    page <- read_html(url)
+
+    tables <- page |>
+      html_elements("table") |>
+      html_table()
+
+    # Save the retrieved tables without analysis or cleaning
+    write_json(
+      tables,
+      paste0(
+        "../data/raw/queue_times_park_",
+        park_id,
+        "_tables.json"
+      ),
+      pretty = TRUE,
+      auto_unbox = TRUE
+    )
+
+  }, error = function(e) {
+
+    message(
+      "Failed to retrieve ",
+      park_name,
+      ": ",
+      conditionMessage(e)
+    )
+
+  })
+
+  Sys.sleep(2)
+}
+```
+
+
+What one row is: [ Each row is a singular ride in a park ]
+
+## Source 2: [captaincoaster.com] (web scraping)
+
+```{r}
+# Retrieve coaster links from ranking pages
+page_numbers <- 1:42
+
+all_links <- character()
+failed_pages <- integer()
+
+for (page_number in page_numbers) {
+
+  url <- paste0(
+    "https://captaincoaster.com/en/ranking/?page=",
+    page_number
+  )
+
+  message("Retrieving ranking page: ", page_number)
+
+  links <- tryCatch({
+
+    page <- read_html(url)
+
+    page |>
+      html_elements("a[href*='/coasters/']") |>
+      html_attr("href") |>
+      url_absolute(url) |>
+      unique() |>
+      keep(~ str_detect(.x, "/coasters/[0-9]+/"))
+
+  }, error = function(e) {
+
+    message(
+      "Failed ranking page ",
+      page_number,
+      ": ",
+      conditionMessage(e)
+    )
+
+    failed_pages <<- c(failed_pages, page_number)
+
+    character()
+  })
+
+  if (length(links) == 0) {
+    failed_pages <- union(failed_pages, page_number)
+  }
+
+  all_links <- c(all_links, links)
+
+  Sys.sleep(2)
+}
+
+# Save retrieved coaster links
+coaster_links <- unique(all_links)
+
+write_csv(
+  tibble(coaster_url = coaster_links),
+  "../data/raw/captain_coaster_links.csv"
+)
+
+# Retrieve individual coaster profiles
+scrape_coaster <- function(url) {
+
+  page <- read_html(url)
+
+  # Retrieve coaster name
+  ride <- page |>
+    html_element("h1") |>
+    html_text2() |>
+    str_squish()
+
+  # Retrieve park name from page title
+  page_title <- page |>
+    html_element("title") |>
+    html_text2()
+
+  title_parts <- str_split(
+    page_title,
+    "\\s*•\\s*"
+  )[[1]]
+
+  if (length(title_parts) < 3) {
+    stop("Could not extract park name")
+  }
+
+  park_name <- str_squish(
+    title_parts[length(title_parts) - 1]
+  )
+
+  # Retrieve webpage text
+  page_text <- page |>
+    html_element("body") |>
+    html_text2() |>
+    str_squish()
+
+  # Retrieve coaster score
+  coaster_score <- str_match(
+    page_text,
+    regex(
+      "SCORE\\s*([0-9]+(?:\\.[0-9]+)?)\\s*%",
+      ignore_case = TRUE
+    )
+  )[, 2] |>
+    as.numeric()
+
+  # Retrieve worldwide rank
+  world_rank <- str_match(
+    page_text,
+    regex(
+      "RANK\\s*#\\s*([0-9]+)",
+      ignore_case = TRUE
+    )
+  )[, 2] |>
+    as.integer()
+
+  if (is.na(coaster_score) || is.na(world_rank)) {
+    stop("Score or ranking not found")
+  }
+
+  tibble(
+    park_name = park_name,
+    ride = ride,
+    coaster_score = coaster_score,
+    world_rank = world_rank,
+    coaster_url = url
+  )
+}
+
+# Retrieve profile data for all coasters
+captain_rankings <- tibble(
+  park_name = character(),
+  ride = character(),
+  coaster_score = double(),
+  world_rank = integer(),
+  coaster_url = character()
+)
+
+failed_links <- character()
+
+for (i in seq_along(coaster_links)) {
+
+  url <- coaster_links[i]
+
+  message(
+    "Retrieving coaster ",
+    i,
+    " of ",
+    length(coaster_links)
+  )
+
+  result <- tryCatch(
+    scrape_coaster(url),
+    error = function(e) {
+
+      message(
+        "Failed: ",
+        url,
+        " - ",
+        conditionMessage(e)
+      )
+
+      NULL
+    }
+  )
+
+  if (is.null(result)) {
+
+    failed_links <- c(failed_links, url)
+
+  } else {
+
+    captain_rankings <- bind_rows(
+      captain_rankings,
+      result
+    )
+
+  }
+
+  Sys.sleep(2)
+}
+
+# Save raw coaster score and ranking records
+write_csv(
+  captain_rankings,
+  "../data/raw/captain_coaster_rankings.csv"
+)
+
+# Save unsuccessful profile URLs
+write_csv(
+  tibble(coaster_url = failed_links),
+  "../data/raw/failed_coaster_links.csv"
+)
+```
+
+
+What one row is: [ Each row is a singular ride in park]
 
 ## Source 3: [name]
 
 What one row is: [ ]
 
 ## Save the raw data
+```{r}
+# ==========================================
+# SAVE ALL RAW DATA TO CSV FILES
+# ==========================================
+
+# Queue Times: Save park metadata
+write_csv(
+  park_list,
+  "../data/raw/queue_times_park_list.csv"
+)
+
+# Queue Times: Save raw park statistics tables
+# (Each park's tables are saved individually as JSON above,
+# since the original scraped tables may have different structures.)
+
+# Captain Coaster: Save coaster profile URLs
+write_csv(
+  tibble(coaster_url = coaster_links),
+  "../data/raw/captain_coaster_links.csv"
+)
+
+# Captain Coaster: Save coaster scores and worldwide rankings
+write_csv(
+  captain_rankings,
+  "../data/raw/captain_coaster_rankings.csv"
+)
+
+# Captain Coaster: Save failed profile URLs
+write_csv(
+  tibble(coaster_url = failed_links),
+  "../data/raw/failed_coaster_links.csv"
+)
+```
 
 Write each source to `../data/raw/`.
