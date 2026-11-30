@@ -306,24 +306,11 @@ What one row is: [ ]
 
 ## Save the raw data
 ```{r}
-# ==========================================
-# SAVE ALL RAW DATA TO CSV FILES
-# ==========================================
 
-# Queue Times: Save park metadata
+# Queue Times: 
 write_csv(
   park_list,
   "../data/raw/queue_times_park_list.csv"
-)
-
-# Queue Times: Save raw park statistics tables
-# (Each park's tables are saved individually as JSON above,
-# since the original scraped tables may have different structures.)
-
-# Captain Coaster: Save coaster profile URLs
-write_csv(
-  tibble(coaster_url = coaster_links),
-  "../data/raw/captain_coaster_links.csv"
 )
 
 # Captain Coaster: Save coaster scores and worldwide rankings
