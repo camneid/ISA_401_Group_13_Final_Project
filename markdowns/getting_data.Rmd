@@ -168,8 +168,8 @@ View(parks)
 
 # STEP 4: Filter to US amusement parks only
 
-parks <- parks |>
-  filter(country == "United States")
+#parks <- parks |>
+ # filter(country == "United States")
 
 # Choose which parks to scrape
 # TRUE = test on 3 parks
