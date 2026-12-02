@@ -300,30 +300,105 @@ write_csv(
 
 What one row is: [ Each row is a singular ride in park]
 
-## Source 3: [name]
+## Source 3: Coasterpedia
 
-What one row is: [ ]
-
-## Save the raw data
 ```{r}
+library(httr)
+library(jsonlite)
+library(dplyr)
 
-# Queue Times: 
-write_csv(
-  park_list,
-  "../data/raw/queue_times_park_list.csv"
-)
+# API access
+api_key <- Sys.getenv("COASTERPEDIA_API_KEY")
 
-# Captain Coaster: Save coaster scores and worldwide rankings
-write_csv(
-  captain_rankings,
-  "../data/raw/captain_coaster_rankings.csv"
-)
+url <- "https://api.coasterpedia.net/v1/attractions"
 
-# Captain Coaster: Save failed profile URLs
-write_csv(
-  tibble(coaster_url = failed_links),
-  "../data/raw/failed_coaster_links.csv"
-)
+# Download all roller coasters
+coasters <- data.frame()
+cursor <- NULL
+
+repeat {
+
+  response <- GET(
+    url,
+    add_headers(Authorization = paste("Bearer", api_key)),
+    query = list(
+      type = "coaster",
+      limit = 100,
+      cursor = cursor
+    )
+  )
+
+  stop_for_status(response)
+
+  data <- fromJSON(content(response, "text"),
+                   flatten = TRUE)
+
+  coasters <- bind_rows(coasters, data$data)
+
+  cursor <- data$meta$next_cursor
+
+  if (is.null(cursor)) break
+
+  Sys.sleep(1)
+}
+
+# Download detailed roller coaster statistics
+details <- data.frame()
+
+batches <- split(coasters$id,
+                 ceiling(seq_along(coasters$id) / 50))
+
+for (ids in batches) {
+
+  response <- GET(
+    url,
+    add_headers(Authorization = paste("Bearer", api_key)),
+    query = list(ids = paste(ids, collapse = ","))
+  )
+
+  stop_for_status(response)
+
+  data <- fromJSON(content(response, "text"),
+                   flatten = TRUE)
+
+  details <- bind_rows(details, data$data)
+
+  Sys.sleep(1)
+}
+
+# Remove duplicate coaster IDs
+details <- details %>%
+  distinct(id, .keep_all = TRUE)
+
+# Extract duration
+duration <- details %>%
+  select(id, name, stats.duration.value) %>%
+  rename(duration_seconds = stats.duration.value)
+
+# Join duration to original dataset
+coasters <- coasters %>%
+  select(-any_of("duration_seconds")) %>%
+  left_join(
+    select(duration, id, duration_seconds),
+    by = "id"
+  )
+
+# View datasets
+View(coasters)
+View(details)
+View(duration)
+
+# Summary statistics
+dim(coasters)
+dim(details)
+names(details)
+summary(coasters)
+summary(duration$duration_seconds)
+
+# Check duration availability
+sum(!is.na(coasters$duration_seconds))
+
+mean(!is.na(coasters$duration_seconds)) * 100
 ```
 
 Write each source to `../data/raw/`.
