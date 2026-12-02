@@ -1,0 +1,3218 @@
+park_id,park_name,country,ride,avg_wait_time
+57,California's Great America,United States,RailBlazer,44
+57,California's Great America,United States,Rip Roaring Rapids,39
+57,California's Great America,United States,Tiki Twirl,37
+57,California's Great America,United States,Psycho Mouse,34
+57,California's Great America,United States,Gold Striker,32
+57,California's Great America,United States,The Grizzly,32
+57,California's Great America,United States,Flight Deck,25
+57,California's Great America,United States,Barney Oldfield's Redwood Rally,22
+57,California's Great America,United States,Delirium,21
+57,California's Great America,United States,Demon,20
+57,California's Great America,United States,Lucy's Crabbie Cabbies,18
+57,California's Great America,United States,Rue le Dodge,17
+57,California's Great America,United States,Drop Tower,16
+57,California's Great America,United States,Flying Eagles,15
+57,California's Great America,United States,Patriot,14
+57,California's Great America,United States,Mass Effect: New Earth,12
+57,California's Great America,United States,Whitewater Falls,11
+57,California's Great America,United States,Flying Ace,8
+58,Canada's Wonderland,Canada,AlpenFury,93
+58,Canada's Wonderland,Canada,Leviathan,40
+58,Canada's Wonderland,Canada,Snoopy’s Racing Railway,40
+58,Canada's Wonderland,Canada,Yukon Striker,39
+58,Canada's Wonderland,Canada,Wonder Mountain's Guardian,37
+58,Canada's Wonderland,Canada,White Water Canyon,33
+58,Canada's Wonderland,Canada,Vortex,31
+58,Canada's Wonderland,Canada,Backlot Stunt Coaster,30
+58,Canada's Wonderland,Canada,Behemoth,30
+58,Canada's Wonderland,Canada,Boo Blasters on Boo Hill,28
+58,Canada's Wonderland,Canada,Ghoster Coaster,27
+58,Canada's Wonderland,Canada,The Fly,27
+58,Canada's Wonderland,Canada,Treetop Adventure,26
+58,Canada's Wonderland,Canada,The Bat,24
+58,Canada's Wonderland,Canada,Mighty Canadian Minebuster,23
+58,Canada's Wonderland,Canada,SlingShot,23
+58,Canada's Wonderland,Canada,Thunder Run,23
+58,Canada's Wonderland,Canada,Silver Streak,20
+58,Canada's Wonderland,Canada,Swan Lake,20
+58,Canada's Wonderland,Canada,Klockwerks,19
+58,Canada's Wonderland,Canada,Krachenwagen,19
+58,Canada's Wonderland,Canada,Flying Eagles,18
+58,Canada's Wonderland,Canada,Drop Tower,17
+58,Canada's Wonderland,Canada,Taxi Jam,17
+58,Canada's Wonderland,Canada,The DareDeviler,17
+58,Canada's Wonderland,Canada,Wilde Knight Mares,17
+58,Canada's Wonderland,Canada,Cornstalkers,15
+58,Canada's Wonderland,Canada,Psyclone,15
+58,Canada's Wonderland,Canada,Shockwave,15
+58,Canada's Wonderland,Canada,Spirit Manor,15
+58,Canada's Wonderland,Canada,Timberwolf Falls,15
+58,Canada's Wonderland,Canada,Wilde Beast,15
+58,Canada's Wonderland,Canada,Beagle Brigade Airfield,14
+58,Canada's Wonderland,Canada,PEANUTS™ 500,14
+58,Canada's Wonderland,Canada,Sledge Hammer,14
+58,Canada's Wonderland,Canada,Joe Cool's Dodgem School,13
+58,Canada's Wonderland,Canada,Jokey's Jalopies,13
+58,Canada's Wonderland,Canada,KidZville Station,13
+58,Canada's Wonderland,Canada,WindSeeker,13
+58,Canada's Wonderland,Canada,Spinovator,12
+58,Canada's Wonderland,Canada,Character Carrousel,11
+58,Canada's Wonderland,Canada,Skyhawk,11
+58,Canada's Wonderland,Canada,The Crypt,11
+58,Canada's Wonderland,Canada,Viking's Rage,11
+58,Canada's Wonderland,Canada,Riptide,10
+58,Canada's Wonderland,Canada,Sally's Love Buggies,10
+58,Canada's Wonderland,Canada,Snoopy's Revolution,10
+58,Canada's Wonderland,Canada,The Ruins,10
+58,Canada's Wonderland,Canada,Lucy's Tugboat,9
+58,Canada's Wonderland,Canada,Snoopy vs Red Baron,9
+58,Canada's Wonderland,Canada,Soaring Timbers,9
+58,Canada's Wonderland,Canada,Tundra Twister,9
+58,Canada's Wonderland,Canada,Antique Carrousel,8
+58,Canada's Wonderland,Canada,Dragon Fyre,8
+58,Canada's Wonderland,Canada,Flying Canoes,8
+58,Canada's Wonderland,Canada,Jumpin' Jet,8
+58,Canada's Wonderland,Canada,The Pumpkin Patch,8
+58,Canada's Wonderland,Canada,Woodstock Whirlybirds,8
+58,Canada's Wonderland,Canada,Blast Off!,7
+58,Canada's Wonderland,Canada,Dark Ride,7
+58,Canada's Wonderland,Canada,Lumberjack,7
+58,Canada's Wonderland,Canada,Sugar Shack,7
+58,Canada's Wonderland,Canada,Demons of the Deep,6
+58,Canada's Wonderland,Canada,Frequent Flyers,6
+58,Canada's Wonderland,Canada,Snoopy's Space Race,6
+58,Canada's Wonderland,Canada,Swing Of The Century,6
+58,Canada's Wonderland,Canada,Swing Time,5
+59,Carowinds,United States,The Conjuring: Beyond Fear,42
+59,Carowinds,United States,JASON: Blood Reign,28
+59,Carowinds,United States,Copperhead Strike,24
+59,Carowinds,United States,The Toothfairy,24
+59,Carowinds,United States,Fury 325,22
+59,Carowinds,United States,Slaughterhouse,22
+59,Carowinds,United States,Snoopy’s Racing Railway,21
+59,Carowinds,United States,Ricochet,20
+59,Carowinds,United States,Silver Scream Studios: Director's Cut,20
+59,Carowinds,United States,Carolina Goldrusher,18
+59,Carowinds,United States,Kiddy Hawk,17
+59,Carowinds,United States,Afterburn,16
+59,Carowinds,United States,Paranormal Inc.,16
+59,Carowinds,United States,The Flying Cobras,16
+59,Carowinds,United States,Thunder Striker,15
+59,Carowinds,United States,Boo Blasters on Boo Hill,14
+59,Carowinds,United States,Flying Ace Balloon Race,14
+59,Carowinds,United States,Gear Spin,14
+59,Carowinds,United States,Vortex,14
+59,Carowinds,United States,Hurler,13
+59,Carowinds,United States,Ripcord,13
+59,Carowinds,United States,Electro-Spin,12
+59,Carowinds,United States,Rock 'N' Roller,12
+59,Carowinds,United States,Woodstock Express,12
+59,Carowinds,United States,Carolina Skytower,11
+59,Carowinds,United States,Do-Si-Do,11
+59,Carowinds,United States,Hover & Dodge,11
+59,Carowinds,United States,Kaleidoscope,11
+59,Carowinds,United States,Pig Pen's Mud Buggies,11
+59,Carowinds,United States,Wind Star,10
+59,Carowinds,United States,WindSeeker,10
+59,Carowinds,United States,Carolina Cyclone,9
+59,Carowinds,United States,Mountain Gliders,9
+59,Carowinds,United States,Slingshot,9
+59,Carowinds,United States,Air Racers,8
+59,Carowinds,United States,Charlie Brown’s River Raft Blast,8
+59,Carowinds,United States,PEANUTS™ Trailblazers,8
+59,Carowinds,United States,Zephyr,8
+59,Carowinds,United States,The Airwalker,7
+59,Carowinds,United States,Wilderness Run,7
+59,Carowinds,United States,Camp Bus,6
+59,Carowinds,United States,PEANUTS™ Pirates,6
+59,Carowinds,United States,Charlie Brown's Wind-up,5
+59,Carowinds,United States,Gyro Force,5
+59,Carowinds,United States,Kite Eating Tree,5
+59,Carowinds,United States,Snoopy vs. Red Baron,5
+59,Carowinds,United States,The Grand Carousel,5
+59,Carowinds,United States,Woodstock Whirlybirds,5
+50,Cedar Point,United States,Steel Vengeance,67
+50,Cedar Point,United States,Siren's Curse,66
+50,Cedar Point,United States,Maverick,58
+50,Cedar Point,United States,CornStalkers 2.0: Revenge of the Pumpkin Heads,55
+50,Cedar Point,United States,Top Thrill 2,50
+50,Cedar Point,United States,Valravn,50
+50,Cedar Point,United States,Diablo: The Infernal Path,48
+50,Cedar Point,United States,Fearground Freak Show,46
+50,Cedar Point,United States,Millennium Force,43
+50,Cedar Point,United States,The Haunting of Eerie Estate,39
+50,Cedar Point,United States,Raptor,35
+50,Cedar Point,United States,Slaughter House,33
+50,Cedar Point,United States,The Conjuring: Beyond Fear,33
+50,Cedar Point,United States,Midnight,29
+50,Cedar Point,United States,Wild Mouse,29
+50,Cedar Point,United States,GateKeeper,25
+50,Cedar Point,United States,Iron Dragon,22
+50,Cedar Point,United States,Blue Streak,17
+50,Cedar Point,United States,Gemini,17
+50,Cedar Point,United States,Rougarou,17
+50,Cedar Point,United States,Magnum XL-200,16
+50,Cedar Point,United States,Pipe Scream,16
+50,Cedar Point,United States,Cedar Creek Mine Ride,15
+50,Cedar Point,United States,Corkscrew,14
+50,Cedar Point,United States,maXair,12
+50,Cedar Point,United States,Power Tower,12
+50,Cedar Point,United States,Skyhawk,11
+50,Cedar Point,United States,Power Tower Shot,7
+50,Cedar Point,United States,WindSeeker,7
+69,Dorney Park,United States,Wild Mouse,32
+69,Dorney Park,United States,Blair Witch: No Signal,30
+69,Dorney Park,United States,Thunder Canyon,28
+69,Dorney Park,United States,Ghost in the Machine,26
+69,Dorney Park,United States,Roadside Stop N' Chop,25
+69,Dorney Park,United States,Thunder Creek Mountain,19
+69,Dorney Park,United States,Talon,17
+69,Dorney Park,United States,Trick or Treat,17
+69,Dorney Park,United States,Blood on the Bayou,16
+69,Dorney Park,United States,Hydra,16
+69,Dorney Park,United States,Necropolis,15
+69,Dorney Park,United States,White Water Landing,15
+69,Dorney Park,United States,Iron Menace,14
+69,Dorney Park,United States,Steel Force,12
+69,Dorney Park,United States,Thunderhawk,11
+69,Dorney Park,United States,Dominator,9
+69,Dorney Park,United States,Dominator Red,9
+69,Dorney Park,United States,Possessed,9
+69,Dorney Park,United States,Snoopy's Rocket Express,9
+62,Kings Dominion,United States,Flight of Fear,27
+62,Kings Dominion,United States,Rapterra,26
+62,Kings Dominion,United States,Twisted Timbers,22
+62,Kings Dominion,United States,Tumbili,18
+62,Kings Dominion,United States,Dominator,17
+62,Kings Dominion,United States,Reptilian,17
+62,Kings Dominion,United States,Backlot Stunt Coaster,15
+62,Kings Dominion,United States,Apple Zapple,14
+62,Kings Dominion,United States,Blue Ridge Tollway,14
+62,Kings Dominion,United States,Shenandoah Lumber Co.,13
+62,Kings Dominion,United States,Woodstock Express,13
+62,Kings Dominion,United States,Delirium,12
+62,Kings Dominion,United States,Dodgem,12
+62,Kings Dominion,United States,Flying Eagles,11
+62,Kings Dominion,United States,Pantherian,11
+62,Kings Dominion,United States,White Water Canyon,11
+62,Kings Dominion,United States,Boo Blasters on Boo Hill,9
+62,Kings Dominion,United States,WindSeeker,9
+62,Kings Dominion,United States,Grizzly,8
+62,Kings Dominion,United States,Drop Tower,7
+62,Kings Dominion,United States,Racer 75,7
+62,Kings Dominion,United States,Bad Apple,6
+62,Kings Dominion,United States,Racer 75 - South,5
+62,Kings Dominion,United States,Wave Swinger,5
+62,Kings Dominion,United States,Carousel,4
+60,Kings Island,United States,Flight of Fear,48
+60,Kings Island,United States,JASON: Blood Reign,40
+60,Kings Island,United States,Alien Abyss presented by SNICKERS®,39
+60,Kings Island,United States,The Beast,33
+60,Kings Island,United States,Mystic Timbers,32
+60,Kings Island,United States,Diamondback,31
+60,Kings Island,United States,Orion®,31
+60,Kings Island,United States,Metal Massacre,28
+60,Kings Island,United States,The Conjuring: Beyond Fear,28
+60,Kings Island,United States,Charlie Brown's Rushing River Log Ride,27
+60,Kings Island,United States,Woodstock Whirlybirds,27
+60,Kings Island,United States,Slaughter House presented by SKITTLES®,26
+60,Kings Island,United States,Banshee,24
+60,Kings Island,United States,Order of the Dragon,24
+60,Kings Island,United States,Queen City Stunt Coaster,24
+60,Kings Island,United States,Phantom Theater: Opening Nightmare,23
+60,Kings Island,United States,White Water Canyon,23
+60,Kings Island,United States,Invertigo,22
+60,Kings Island,United States,Kings Mills Antique Autos,21
+60,Kings Island,United States,Surf Dog,21
+60,Kings Island,United States,Drop Tower,18
+60,Kings Island,United States,K.I. & Miami Valley Railroad,18
+60,Kings Island,United States,Woodstock's Air Rail,18
+60,Kings Island,United States,Delirium,16
+60,Kings Island,United States,Killmart presented by M&M’S®,16
+60,Kings Island,United States,Snoopy's Soap Box Racers,16
+60,Kings Island,United States,The Bat,16
+60,Kings Island,United States,Adventure Express,15
+60,Kings Island,United States,Sol Spin,15
+60,Kings Island,United States,Woodstock Express,15
+60,Kings Island,United States,Franklin's Flyers,14
+60,Kings Island,United States,The Racer (Blue),12
+60,Kings Island,United States,The Racer (Red),12
+61,Knott's Berry Farm,United States,GhostRider,73
+61,Knott's Berry Farm,United States,Xcelerator The Ride®,39
+61,Knott's Berry Farm,United States,HangTime,35
+61,Knott's Berry Farm,United States,Room 13,34
+61,Knott's Berry Farm,United States,Sierra Sidewinder,34
+61,Knott's Berry Farm,United States,Timber Mountain Log Ride,34
+61,Knott's Berry Farm,United States,Jaguar!,30
+61,Knott's Berry Farm,United States,Pony Express,30
+61,Knott's Berry Farm,United States,Origins: The Curse of Calico,29
+61,Knott's Berry Farm,United States,Cinema Slasher,28
+61,Knott's Berry Farm,United States,Knott's Bear-y Tales: Return to the Fair,28
+61,Knott's Berry Farm,United States,Coast Rider,27
+61,Knott's Berry Farm,United States,Calico River Rapids,26
+61,Knott's Berry Farm,United States,Silver Bullet,25
+61,Knott's Berry Farm,United States,Chilling Chambers,22
+61,Knott's Berry Farm,United States,Calico Mine Ride,20
+61,Knott's Berry Farm,United States,La Revolucion,17
+61,Knott's Berry Farm,United States,MonteZOOMa: The Forbidden Fortress,15
+61,Knott's Berry Farm,United States,Supreme Scream,15
+61,Knott's Berry Farm,United States,Sol Spin,14
+61,Knott's Berry Farm,United States,Los Voladores,10
+70,Michigan's Adventure,United States,Mad Mouse,38
+70,Michigan's Adventure,United States,Wolverine Wildcat,27
+70,Michigan's Adventure,United States,Shivering Timbers,26
+70,Michigan's Adventure,United States,Logger’s Run,25
+70,Michigan's Adventure,United States,Grand Rapids,24
+70,Michigan's Adventure,United States,Thunderhawk,22
+68,Valleyfair,United States,[Archived]  Mad Mouse,26
+68,Valleyfair,United States,[Archived]  Zombie High,25
+68,Valleyfair,United States,[Archived]  North Star,24
+68,Valleyfair,United States,[Archived]  Power Tower - Turbo Drop,22
+68,Valleyfair,United States,[Archived]  Dark Harvest,21
+68,Valleyfair,United States,[Archived]  Renegade,20
+68,Valleyfair,United States,[Archived]  Thunder Canyon,20
+68,Valleyfair,United States,[Archived]  High Roller,19
+68,Valleyfair,United States,[Archived]  Mr. Cleaver's Bloodshed,17
+68,Valleyfair,United States,[Archived]  Power Tower,17
+68,Valleyfair,United States,[Archived]  Steel Venom,17
+68,Valleyfair,United States,[Archived]  Wild Thing,17
+68,Valleyfair,United States,[Archived]  Xtreme Swing,17
+68,Valleyfair,United States,[Archived]  Corkscrew,14
+68,Valleyfair,United States,[Archived]  Undertakers,14
+68,Valleyfair,United States,[Archived]  The Chateau,12
+68,Valleyfair,United States,[Archived]  Berserkers Unleashed,10
+68,Valleyfair,United States,[Archived]  Delirious,9
+68,Valleyfair,United States,[Archived]  Excalibur,6
+63,Worlds of Fun,United States,Spinning Dragons,40
+63,Worlds of Fun,United States,Fury of the Nile,35
+63,Worlds of Fun,United States,Zambezi Zinger,35
+63,Worlds of Fun,United States,Viking Voyager,31
+63,Worlds of Fun,United States,Patriot,28
+63,Worlds of Fun,United States,Mamba®,23
+63,Worlds of Fun,United States,Timber Wolf,23
+63,Worlds of Fun,United States,Detonator,19
+63,Worlds of Fun,United States,Le TaxiTour,17
+63,Worlds of Fun,United States,Prowler,16
+63,Worlds of Fun,United States,Boomerang,15
+63,Worlds of Fun,United States,Mustang Runner,10
+63,Worlds of Fun,United States,SteelHawk,10
+130,Chimelong Paradise,China,弹射过山车,42
+130,Chimelong Paradise,China,灵度空间,37
+130,Chimelong Paradise,China,碰碰车,35
+130,Chimelong Paradise,China,越狱,30
+130,Chimelong Paradise,China,尸岭古村,26
+130,Chimelong Paradise,China,火箭过山车,26
+130,Chimelong Paradise,China,超级海盗船,24
+130,Chimelong Paradise,China,马戏过山车,24
+130,Chimelong Paradise,China,6号凶座-探灵,21
+130,Chimelong Paradise,China,四维影院,19
+130,Chimelong Paradise,China,异化禁区,19
+130,Chimelong Paradise,China,飞天魔轮,19
+130,Chimelong Paradise,China,飞马家庭过山车,18
+130,Chimelong Paradise,China,星际战舰,17
+130,Chimelong Paradise,China,超级激流,17
+130,Chimelong Paradise,China,飓风飞椅,17
+130,Chimelong Paradise,China,魔力秋千,17
+130,Chimelong Paradise,China,欢乐跳跳,16
+130,Chimelong Paradise,China,滑翔飞翼,15
+130,Chimelong Paradise,China,诡异马戏团,15
+130,Chimelong Paradise,China,超级大摆锤,15
+130,Chimelong Paradise,China,奇妙车队,14
+130,Chimelong Paradise,China,空中警察,14
+130,Chimelong Paradise,China,自由落体,13
+130,Chimelong Paradise,China,飞虎队,13
+130,Chimelong Paradise,China,单身舞会,12
+130,Chimelong Paradise,China,欢乐摩天轮,11
+130,Chimelong Paradise,China,摇摆屋,10
+130,Chimelong Paradise,China,星际决战,10
+130,Chimelong Paradise,China,极速跳跃,10
+130,Chimelong Paradise,China,梦幻转马,10
+130,Chimelong Paradise,China,糖果保卫战,8
+130,Chimelong Paradise,China,桑巴气球,7
+130,Chimelong Paradise,China,梦回兰若,7
+130,Chimelong Paradise,China,蹦跳车,6
+130,Chimelong Paradise,China,迷你海盗船,6
+130,Chimelong Paradise,China,霹雳转车,6
+130,Chimelong Paradise,China,小飞椅,5
+130,Chimelong Paradise,China,旋转小木马,5
+130,Chimelong Paradise,China,迷你飞行器,5
+330,Chimelong Safari Park,China,4D影院,33
+330,Chimelong Safari Park,China,小火车营运,30
+330,Chimelong Safari Park,China,缆车熊猫乐园站（环园线）,23
+330,Chimelong Safari Park,China,缆车熊猫乐园站（天鹅湖线）,17
+330,Chimelong Safari Park,China,缆车天鹅湖站（非洲草原线）,16
+139,Chimelong Water Park,China,风暴双响炮,62
+139,Chimelong Water Park,China,冲天双浪板,47
+139,Chimelong Water Park,China,磁力炮水上过山车,41
+139,Chimelong Water Park,China,摇滚巨轮滑道,33
+139,Chimelong Water Park,China,喷射滑道,26
+139,Chimelong Water Park,China,离心滑道,22
+139,Chimelong Water Park,China,大喇叭滑道,15
+139,Chimelong Water Park,China,巨兽碗滑道,15
+139,Chimelong Water Park,China,小喇叭滑道,12
+139,Chimelong Water Park,China,合家欢大滑板,9
+139,Chimelong Water Park,China,垂直极限滑道,8
+139,Chimelong Water Park,China,夏威夷水城滑道,8
+139,Chimelong Water Park,China,巨蟒滑道,8
+139,Chimelong Water Park,China,急驰竞赛,8
+139,Chimelong Water Park,China,眼镜蛇滑道,7
+139,Chimelong Water Park,China,巨洪峡,5
+276,Bellewaerde,Belgium,Amazonia,26
+276,Bellewaerde,Belgium,Dawson Duel,21
+276,Bellewaerde,Belgium,Huracan,21
+276,Bellewaerde,Belgium,Bengal Rapid River,19
+276,Bellewaerde,Belgium,Rio Do Café,19
+276,Bellewaerde,Belgium,Jungle Mission,17
+276,Bellewaerde,Belgium,Boomerang,14
+276,Bellewaerde,Belgium,Brazilian Buggies,13
+276,Bellewaerde,Belgium,Hampi,13
+276,Bellewaerde,Belgium,Seesaw Swing,13
+276,Bellewaerde,Belgium,Wakala,13
+276,Bellewaerde,Belgium,El Toro,10
+276,Bellewaerde,Belgium,Timber Trail,9
+276,Bellewaerde,Belgium,Het Huis Van Houdini,7
+276,Bellewaerde,Belgium,4D-Cinema,6
+276,Bellewaerde,Belgium,Piratenboot,6
+276,Bellewaerde,Belgium,Rio Do Cacao,6
+276,Bellewaerde,Belgium,Dansende Ballonnen,5
+276,Bellewaerde,Belgium,Expresstrein,5
+276,Bellewaerde,Belgium,Flying Carrousel,5
+276,Bellewaerde,Belgium,Gekke Koets,5
+276,Bellewaerde,Belgium,Hampi Playground,5
+276,Bellewaerde,Belgium,Kikker,5
+276,Bellewaerde,Belgium,Koffietassen,5
+276,Bellewaerde,Belgium,Minirad,5
+276,Bellewaerde,Belgium,Palendorp,5
+276,Bellewaerde,Belgium,Peter Pan,5
+276,Bellewaerde,Belgium,Psssht Station,5
+276,Bellewaerde,Belgium,Tuff-Tuff,5
+276,Bellewaerde,Belgium,Vlinders,5
+322,Familypark,Austria,[Archived]  Rat Mill,20
+322,Familypark,Austria,[Archived]  Leonardo's Flying machine,15
+322,Familypark,Austria,[Archived]  Flying Fish,14
+322,Familypark,Austria,[Archived]  Azurgo,13
+322,Familypark,Austria,[Archived]  Temple slide,13
+322,Familypark,Austria,[Archived]  Beaver lodge,12
+322,Familypark,Austria,[Archived]  Crocodile splash ride,12
+322,Familypark,Austria,[Archived]  Tractor ride,11
+322,Familypark,Austria,[Archived]  Lightning of the gods,10
+322,Familypark,Austria,[Archived]  Stellarium,10
+322,Familypark,Austria,[Archived]  Dragon ride,9
+322,Familypark,Austria,[Archived]  Jumping Frog,9
+322,Familypark,Austria,[Archived]  Forest animal ride,8
+322,Familypark,Austria,[Archived]  Pig ride,8
+322,Familypark,Austria,[Archived]  Roman Tower,8
+322,Familypark,Austria,[Archived]  Alpyodel,7
+322,Familypark,Austria,[Archived]  Balloon carousel,7
+322,Familypark,Austria,[Archived]  Crazy scarecrow,7
+322,Familypark,Austria,[Archived]  Duck parade,7
+322,Familypark,Austria,[Archived]  Lake Dragon,7
+322,Familypark,Austria,[Archived]  Oldtimer Convoy,7
+322,Familypark,Austria,[Archived]  Rooster Chase,7
+322,Familypark,Austria,[Archived]  Apple carousel,6
+322,Familypark,Austria,[Archived]  Forest Express,6
+322,Familypark,Austria,[Archived]  The crazy cyclone,6
+322,Familypark,Austria,[Archived]  Dancing barrel,5
+322,Familypark,Austria,[Archived]  Fairy tale carousel,5
+322,Familypark,Austria,[Archived]  Herkules,5
+322,Familypark,Austria,[Archived]  Turmgucker,3
+322,Familypark,Austria,[Archived]  Turtles carousel,3
+322,Familypark,Austria,[Archived]  Comet,2
+322,Familypark,Austria,[Archived]  Flying eagle,2
+291,Futuroscope,France,Destination Mars,32
+291,Futuroscope,France,The Extraordinary Journey,30
+291,Futuroscope,France,Upside Down House,27
+291,Futuroscope,France,Tornado Chasers,26
+291,Futuroscope,France,Dances with Robots,24
+291,Futuroscope,France,"Arthur, the 4D adventure",23
+291,Futuroscope,France,Dynamic Vienne,22
+291,Futuroscope,France,The Time Machine,18
+291,Futuroscope,France,Dynamic!,17
+291,Futuroscope,France,The Eauculus,17
+291,Futuroscope,France,Etincelle,15
+291,Futuroscope,France,Hydro Dynamo,14
+291,Futuroscope,France,Budding Drivers,11
+291,Futuroscope,France,Futuropolis,8
+291,Futuroscope,France,Pulse ! The Electric Odyssey,7
+291,Futuroscope,France,The Greenhouse of Worlds,6
+9,Parc Astérix,France,By Toutatis!,57
+9,Parc Astérix,France,Thunder 2 Zeus,52
+9,Parc Astérix,France,Osiris Convolvulis,49
+9,Parc Astérix,France,Justforkix,47
+9,Parc Astérix,France,Fulliautomatix,45
+9,Parc Astérix,France,The Pegasus Express,44
+9,Parc Astérix,France,"The ""Hurrah"" Trail",36
+9,Parc Astérix,France,Discobelix,34
+9,Parc Astérix,France,The Tower of Edifis,26
+9,Parc Astérix,France,The Descent of the Nile,25
+9,Parc Astérix,France,Caesar's Spies,23
+9,Parc Astérix,France,The Trojan Horse,21
+9,Parc Astérix,France,Icarus's Flight,18
+9,Parc Astérix,France,Gyrotechnix,14
+9,Parc Astérix,France,SOS Hieroglyphix,13
+9,Parc Astérix,France,Aerodynamix,10
+9,Parc Astérix,France,Beware Menhirs!,9
+9,Parc Astérix,France,Mini Bumper Chariots,7
+9,Parc Astérix,France,The Hydra of Lerna,7
+9,Parc Astérix,France,The Cauldrons,6
+9,Parc Astérix,France,The Flight of Ibis,6
+9,Parc Astérix,France,The Galley,6
+9,Parc Astérix,France,Ace Flying Squadron,5
+9,Parc Astérix,France,Caesar's Carousel,5
+9,Parc Astérix,France,Enigmatix,5
+9,Parc Astérix,France,Inthamix,5
+9,Parc Astérix,France,Mini Dragon Ships,5
+9,Parc Astérix,France,The Mini Storm,5
+9,Parc Astérix,France,The Mini Train,5
+14,Walibi Belgium,Belgium,TIKI-WAKA,30
+14,Walibi Belgium,Belgium,KONDAA,21
+14,Walibi Belgium,Belgium,LOUP-GAROU,21
+14,Walibi Belgium,Belgium,VAMPIRE,21
+14,Walibi Belgium,Belgium,MECALODON,20
+14,Walibi Belgium,Belgium,PULSAR,20
+14,Walibi Belgium,Belgium,CHALLENGE OF TUTANKHAMON,17
+14,Walibi Belgium,Belgium,COBRA,16
+14,Walibi Belgium,Belgium,RADJA RIVER,16
+14,Walibi Belgium,Belgium,TURBINE,15
+14,Walibi Belgium,Belgium,CALAMITY MINE,14
+14,Walibi Belgium,Belgium,FLASH BACK,13
+14,Walibi Belgium,Belgium,POPCORN REVENGE,11
+14,Walibi Belgium,Belgium,DALTON TERROR,10
+14,Walibi Belgium,Belgium,FUN PILOT,9
+14,Walibi Belgium,Belgium,PALAIS DU GÉNIE,7
+53,Walibi Holland,Netherlands,Untamed,36
+53,Walibi Holland,Netherlands,Lost Gravity,31
+53,Walibi Holland,Netherlands,YOY Thrill,26
+53,Walibi Holland,Netherlands,Goliath,25
+53,Walibi Holland,Netherlands,Speed of Sound,24
+53,Walibi Holland,Netherlands,Xpress: Platform 13,24
+53,Walibi Holland,Netherlands,Condor,23
+53,Walibi Holland,Netherlands,Crazy River,18
+53,Walibi Holland,Netherlands,El Rio Grande,18
+53,Walibi Holland,Netherlands,Space Shot,18
+53,Walibi Holland,Netherlands,YOY Chill,16
+53,Walibi Holland,Netherlands,​Eat My Dust,6
+53,Walibi Holland,Netherlands,​La Grande Roue,6
+53,Walibi Holland,Netherlands,Merlin's Magic Castle,6
+53,Walibi Holland,Netherlands,Blast,5
+53,Walibi Holland,Netherlands,​Bubble Swirl,5
+53,Walibi Holland,Netherlands,​Skydiver,5
+301,Walibi Rhône-Alpes,France,Mahuka,27
+301,Walibi Rhône-Alpes,France,Bambooz River,26
+301,Walibi Rhône-Alpes,France,Woodstock Express,25
+301,Walibi Rhône-Alpes,France,Mystic,23
+301,Walibi Rhône-Alpes,France,Gold River,20
+301,Walibi Rhône-Alpes,France,AirBoat,19
+301,Walibi Rhône-Alpes,France,Le Totem,18
+301,Walibi Rhône-Alpes,France,Timber,18
+301,Walibi Rhône-Alpes,France,Generator,16
+301,Walibi Rhône-Alpes,France,Surf Music,16
+301,Walibi Rhône-Alpes,France,Hurricane,11
+301,Walibi Rhône-Alpes,France,La Coccinelle,11
+301,Walibi Rhône-Alpes,France,Festival Station,10
+301,Walibi Rhône-Alpes,France,Repar'Ta Kar,8
+301,Walibi Rhône-Alpes,France,MonORail,7
+301,Walibi Rhône-Alpes,France,Melody Road,6
+301,Walibi Rhône-Alpes,France,On Air,5
+301,Walibi Rhône-Alpes,France,Balloon Race,4
+301,Walibi Rhône-Alpes,France,Dock'N Roll,4
+301,Walibi Rhône-Alpes,France,Le Petit Vapeur,4
+301,Walibi Rhône-Alpes,France,Carrousel,2
+301,Walibi Rhône-Alpes,France,Concert'O,2
+301,Walibi Rhône-Alpes,France,La Chevauchée,2
+301,Walibi Rhône-Alpes,France,Les P'tits Chaudrons,2
+301,Walibi Rhône-Alpes,France,Volt-O-Vent,2
+301,Walibi Rhône-Alpes,France,W.A.B Band Tour,2
+51,Europa-Park,Germany,Voltron Nevera powered by Rimac,37
+51,Europa-Park,Germany,VirtualLine: Voltron Nevera powered by Rimac,34
+51,Europa-Park,Germany,VirtualLine: Water Rollercoaster Poseidon,32
+51,Europa-Park,Germany,VirtualLine: Voletarium,30
+51,Europa-Park,Germany,WODAN - Timburcoaster,29
+51,Europa-Park,Germany,ARTHUR,26
+51,Europa-Park,Germany,Eurosat - CanCan Coaster,25
+51,Europa-Park,Germany,blue fire Megacoaster,24
+51,Europa-Park,Germany,Silver Star,21
+51,Europa-Park,Germany,Voletarium,21
+51,Europa-Park,Germany,Matterhorn-Blitz,20
+51,Europa-Park,Germany,Swiss Bob Run,20
+51,Europa-Park,Germany,Euro-Mir,15
+51,Europa-Park,Germany,Fjord-Rafting,15
+51,Europa-Park,Germany,Alpine Express 'Enzian',14
+51,Europa-Park,Germany,Water rollercoaster Poseidon,14
+51,Europa-Park,Germany,Atlantica SuperSplash,13
+51,Europa-Park,Germany,Eurosat Coastiality,12
+51,Europa-Park,Germany,Pirates in Batavia,11
+51,Europa-Park,Germany,Volo da Vinci,11
+51,Europa-Park,Germany,Pegasus,10
+51,Europa-Park,Germany,Tirol Log Flume,9
+51,Europa-Park,Germany,Euro-Tower,8
+51,Europa-Park,Germany,GRAND PRIX EDventure,7
+51,Europa-Park,Germany,Snorri Touren,7
+51,Europa-Park,Germany,Ba-a-a Express,6
+51,Europa-Park,Germany,'Bellevue' Ferris Wheel,5
+51,Europa-Park,Germany,Arena of Football - Be Part of It!,4
+51,Europa-Park,Germany,Dancing Dingie,4
+51,Europa-Park,Germany,Josefina’s Magical Imperial Journey,4
+51,Europa-Park,Germany,Kolumbusjolle,4
+51,Europa-Park,Germany,Poppy Towers,4
+51,Europa-Park,Germany,Vienna Wave Swing - 'Glückspilz',4
+51,Europa-Park,Germany,Vindjammer,4
+51,Europa-Park,Germany,Jim Button – Journey through Morrowland,3
+51,Europa-Park,Germany,Atlantis Adventure,2
+51,Europa-Park,Germany,Castello dei Medici,2
+51,Europa-Park,Germany,Old Mac Donald's Tractor Fun,2
+51,Europa-Park,Germany,Whale Adventures - Northern Lights,2
+51,Europa-Park,Germany,Cassandra's Curse,1
+51,Europa-Park,Germany,Liechtenstein Balloon Ride,1
+51,Europa-Park,Germany,Madame Freudenreich Curiosités,1
+51,Europa-Park,Germany,Tower Tow,1
+309,Rulantica,Germany,Vinter Rytt,23
+309,Rulantica,Germany,Svalgur Rytt,21
+309,Rulantica,Germany,Snorri Snorkling VR – The New Adventure,15
+309,Rulantica,Germany,Stormvind,14
+309,Rulantica,Germany,Två Fall,11
+309,Rulantica,Germany,Hugin,10
+309,Rulantica,Germany,Munin,10
+309,Rulantica,Germany,Snorri's Saga,8
+309,Rulantica,Germany,Vikingløp,8
+309,Rulantica,Germany,Dugdrob,7
+309,Rulantica,Germany,Isbrekker,7
+309,Rulantica,Germany,Vildfål,7
+309,Rulantica,Germany,Vildstrøm,6
+309,Rulantica,Germany,Tønnevirvel,1
+55,Dollywood,United States,NightFlight Expedition®,44
+55,Dollywood,United States,Dollywood Express Train Depot,38
+55,Dollywood,United States,FireChaser Express ®,30
+55,Dollywood,United States,Lightning Rod ®,30
+55,Dollywood,United States,Big Bear Mountain,25
+55,Dollywood,United States,Dragonflier,24
+55,Dollywood,United States,Smoky Mountain River Rampage,23
+55,Dollywood,United States,Mystery Mine ®,22
+55,Dollywood,United States,Tennessee Tornado,18
+55,Dollywood,United States,Thunderhead ®,17
+55,Dollywood,United States,Blazing Fury,15
+55,Dollywood,United States,Rockin' Roadway,15
+55,Dollywood,United States,Wild Eagle ®,15
+55,Dollywood,United States,Black Bear Trail,14
+55,Dollywood,United States,Firehouse Fun Yard,14
+55,Dollywood,United States,Daredevil Falls,13
+55,Dollywood,United States,Sky Rider,13
+55,Dollywood,United States,Hidden Hollow,12
+55,Dollywood,United States,The Mad Mockingbird,12
+55,Dollywood,United States,Shooting Star,11
+55,Dollywood,United States,The Scrambler,11
+55,Dollywood,United States,Treetop Tower,11
+55,Dollywood,United States,Whistle Punk Chaser®,11
+55,Dollywood,United States,Barnstormer,10
+55,Dollywood,United States,The Amazing Flying Elephants,10
+55,Dollywood,United States,Demolition Derby,9
+55,Dollywood,United States,Great Tree Swing,9
+55,Dollywood,United States,Drop Line®,8
+55,Dollywood,United States,Lemon Twist,8
+55,Dollywood,United States,Lumberjack Lifts,8
+55,Dollywood,United States,Piggy Parade,8
+55,Dollywood,United States,The Waltzing Swinger,8
+55,Dollywood,United States,Frogs & Fireflies,7
+55,Dollywood,United States,Busy Bees,6
+55,Dollywood,United States,Lucky Ducky,6
+55,Dollywood,United States,Village Carousel,6
+10,Silver Dollar City,United States,Mystic River Falls,46
+10,Silver Dollar City,United States,Fire In The Hole,42
+10,Silver Dollar City,United States,PowderKeg,30
+10,Silver Dollar City,United States,Time Traveler,29
+10,Silver Dollar City,United States,Hugo & Mary's Carousel,23
+10,Silver Dollar City,United States,Fireman's Flyers,19
+10,Silver Dollar City,United States,The Giant Barn Swing,19
+10,Silver Dollar City,United States,Grand Exposition Coaster,18
+10,Silver Dollar City,United States,American Plunge,15
+10,Silver Dollar City,United States,Electro Spin,15
+10,Silver Dollar City,United States,Fire Spotter,15
+10,Silver Dollar City,United States,FireFall,15
+10,Silver Dollar City,United States,Magnificent Wave Carousel,15
+10,Silver Dollar City,United States,Thunderation,15
+10,Silver Dollar City,United States,Tom & Huck's RiverBlast,15
+10,Silver Dollar City,United States,Outlaw Run,14
+10,Silver Dollar City,United States,Racing Regatta,14
+10,Silver Dollar City,United States,Elephant March,13
+10,Silver Dollar City,United States,Lucky's Dizzy Dogs,12
+10,Silver Dollar City,United States,Mighty Galleon,12
+10,Silver Dollar City,United States,Royal Tea Party,12
+10,Silver Dollar City,United States,The Flooded Mine,12
+10,Silver Dollar City,United States,WildFire,12
+10,Silver Dollar City,United States,Ladybugs,11
+10,Silver Dollar City,United States,Wings of Wonder,11
+10,Silver Dollar City,United States,Fire Wagon Frenzy,10
+10,Silver Dollar City,United States,Happy Frogs,10
+10,Silver Dollar City,United States,Up The Ladder,9
+323,Avonturenpark Hellendoorn,Netherlands,RidderStrijd,23
+323,Avonturenpark Hellendoorn,Netherlands,Rioolrat,18
+323,Avonturenpark Hellendoorn,Netherlands,Sungai Kalimantan,11
+323,Avonturenpark Hellendoorn,Netherlands,OerLand,10
+323,Avonturenpark Hellendoorn,Netherlands,Wild Waterval,9
+323,Avonturenpark Hellendoorn,Netherlands,Dino Sky Pedalo,8
+323,Avonturenpark Hellendoorn,Netherlands,Donderstenen,8
+323,Avonturenpark Hellendoorn,Netherlands,Fort Knalkruit,7
+323,Avonturenpark Hellendoorn,Netherlands,Balagos,6
+323,Avonturenpark Hellendoorn,Netherlands,Discovery Club,6
+323,Avonturenpark Hellendoorn,Netherlands,Drakennest,6
+323,Avonturenpark Hellendoorn,Netherlands,Jungle Expedition,6
+323,Avonturenpark Hellendoorn,Netherlands,Monorail,6
+323,Avonturenpark Hellendoorn,Netherlands,Dombomolen,5
+323,Avonturenpark Hellendoorn,Netherlands,Galjoen,5
+323,Avonturenpark Hellendoorn,Netherlands,Old Timers,5
+323,Avonturenpark Hellendoorn,Netherlands,Piraat Enterhaak,5
+323,Avonturenpark Hellendoorn,Netherlands,Tarantula Magica,5
+1,Alton Towers,England,The Smiler,46
+1,Alton Towers,England,Wicker Man,46
+1,Alton Towers,England,TH13TEEN,34
+1,Alton Towers,England,Galactica,33
+1,Alton Towers,England,Rita,33
+1,Alton Towers,England,Spinball Whizzer,29
+1,Alton Towers,England,Get Set Go Tree Top Adventure,27
+1,Alton Towers,England,Octonauts Rollercoaster Adventure,25
+1,Alton Towers,England,Runaway Mine Train,24
+1,Alton Towers,England,In The Night Garden Magical Boat Ride,22
+1,Alton Towers,England,Nemesis Reborn,22
+1,Alton Towers,England,Oblivion,22
+1,Alton Towers,England,The Furchester Hotel Live Show,21
+1,Alton Towers,England,Bluey the Ride: Here Come The Grannies!,18
+1,Alton Towers,England,Nemesis Sub-Terra,17
+1,Alton Towers,England,Go Jetters Vroomster Zoom Ride,15
+1,Alton Towers,England,Andy’s Adventures Dinosaur Dig,13
+1,Alton Towers,England,Hex - The Legend of the Towers,13
+1,Alton Towers,England,Toxicator,13
+1,Alton Towers,England,Cuckoo Cars Driving School,11
+1,Alton Towers,England,Peter Rabbit Hippity Hop,11
+1,Alton Towers,England,Justin's House Pie-O-Matic Factory,10
+1,Alton Towers,England,Skyride to Forbidden Valley (from Dark Forest),10
+1,Alton Towers,England,Monorail to Entrance Plaza,9
+1,Alton Towers,England,Skyride to Dark Forest (From Forbidden Valley),9
+1,Alton Towers,England,Skyride to Forbidden Valley (from Towers St.),9
+1,Alton Towers,England,Heave Ho,8
+1,Alton Towers,England,Monorail to Hotels & Car Parks,7
+1,Alton Towers,England,The Curse at Alton Manor,7
+1,Alton Towers,England,Marauder's Mayhem,6
+1,Alton Towers,England,Bugbie-Go-Round,5
+1,Alton Towers,England,JoJo & Gran Gran At Home,5
+1,Alton Towers,England,Sharkbait Reef by SEA LIFE,5
+1,Alton Towers,England,Skyride to Towers St. (From Forbidden Valley),5
+3,Chessington World of Adventures,England,Dragon's Fury,44
+3,Chessington World of Adventures,England,Vampire,42
+3,Chessington World of Adventures,England,Chase's Mountain Mission,38
+3,Chessington World of Adventures,England,Zuma's Hovercraft Adventure,36
+3,Chessington World of Adventures,England,Rattlesnake,29
+3,Chessington World of Adventures,England,Mandrill Mayhem,28
+3,Chessington World of Adventures,England,Skye's Helicopter Heroes,28
+3,Chessington World of Adventures,England,The Gruffalo River Ride Adventure,23
+3,Chessington World of Adventures,England,Tiny Truckers,23
+3,Chessington World of Adventures,England,Tomb Blaster,22
+3,Chessington World of Adventures,England,Ostrich Stampede,19
+3,Chessington World of Adventures,England,Jungle Rangers,18
+3,Chessington World of Adventures,England,Mamba Strike,16
+3,Chessington World of Adventures,England,Blue Barnacle,14
+3,Chessington World of Adventures,England,Elmer's Flying Jumbos,14
+3,Chessington World of Adventures,England,Treetop Hoppers,13
+3,Chessington World of Adventures,England,Marshall's Firetruck Rescue,12
+3,Chessington World of Adventures,England,Room on the Broom - A Magical Journey,11
+3,Chessington World of Adventures,England,Adventure Tree Carousel,7
+3,Chessington World of Adventures,England,Griffin's Galleon,7
+3,Chessington World of Adventures,England,Trawler Trouble,7
+3,Chessington World of Adventures,England,AMAZU: Treetop Adventure,5
+3,Chessington World of Adventures,England,Canopy Capers,5
+3,Chessington World of Adventures,England,Dragon's Playhouse - Soft Play,5
+3,Chessington World of Adventures,England,Sea Dragons,5
+12,Gardaland,Italy,Jumanji - The Adventure,34
+12,Gardaland,Italy,Dragon Rush,31
+12,Gardaland,Italy,Mammut,23
+12,Gardaland,Italy,Fuga da Atlantide,19
+12,Gardaland,Italy,Oblivion The Black Hole,18
+12,Gardaland,Italy,Wolf Legend,18
+12,Gardaland,Italy,Raptor,17
+12,Gardaland,Italy,Blue Tornado,16
+12,Gardaland,Italy,Volaplano,14
+12,Gardaland,Italy,Shaman,13
+12,Gardaland,Italy,Jungle Rapids,12
+12,Gardaland,Italy,Jumanji The Labyrinth,10
+12,Gardaland,Italy,Space Vertigo,10
+12,Gardaland,Italy,Ortobruco Tour,9
+12,Gardaland,Italy,Animal Treasure Island,8
+12,Gardaland,Italy,Cinema 4D Experience: Prezzemolo e l'Enigma Svelato,8
+12,Gardaland,Italy,Magic House,8
+12,Gardaland,Italy,Monorotaia,8
+12,Gardaland,Italy,Flying Island,6
+12,Gardaland,Italy,Baby Pilota,5
+12,Gardaland,Italy,Baby Tour,5
+12,Gardaland,Italy,Doremifarm,5
+12,Gardaland,Italy,L'Albero di Prezzemolo,5
+12,Gardaland,Italy,Peppa Pig Land - La Mongolfiera di Peppa Pig,5
+12,Gardaland,Italy,Peter Pan,5
+12,Gardaland,Italy,Transgardaland Express,5
+12,Gardaland,Italy,Funny Express,4
+12,Gardaland,Italy,Giostra Cavalli,4
+12,Gardaland,Italy,Peppa Pig Land - L'isola dei Pirati,4
+12,Gardaland,Italy,Rocket Factory,4
+12,Gardaland,Italy,Peppa Pig Land - Il Trenino di Nonno Pig,3
+12,Gardaland,Italy,Superbaby,2
+25,Heide Park,Germany,COLOSSOS - KAMPF DER GIGANTEN,32
+25,Heide Park,Germany,FLUG DER DÄMONEN,23
+25,Heide Park,Germany,KRAKE,23
+25,Heide Park,Germany,BOBBAHN,22
+25,Heide Park,Germany,TOXIC GARDEN,19
+25,Heide Park,Germany,WILDWASSERBAHN,19
+25,Heide Park,Germany,DESERT RACE,17
+25,Heide Park,Germany,DÄMONEN GRUFT,16
+25,Heide Park,Germany,BIG LOOP,15
+25,Heide Park,Germany,MONORAIL,15
+25,Heide Park,Germany,GHOSTBUSTERS 5D,14
+25,Heide Park,Germany,HEIDE PARK EXPRESS,14
+25,Heide Park,Germany,GROTTENBLITZ,12
+25,Heide Park,Germany,RAFFNUSS & TAFFNUSS WASSERFLIEGER,12
+25,Heide Park,Germany,SCREAM,12
+25,Heide Park,Germany,INDY-BLITZ,11
+25,Heide Park,Germany,FLOßFAHRT,10
+25,Heide Park,Germany,MOUNTAIN-RAFTING,10
+25,Heide Park,Germany,DRACHENGROTTE,9
+25,Heide Park,Germany,HICKS HIMMELSTÜRMER,9
+25,Heide Park,Germany,WÜSTENFLITZER,9
+25,Heide Park,Germany,BOUNTY,8
+25,Heide Park,Germany,BREAKDANCE,8
+25,Heide Park,Germany,GEORGE'S DINO ADVENTURE,8
+25,Heide Park,Germany,LA OLA,8
+25,Heide Park,Germany,MAGIC,8
+25,Heide Park,Germany,PANORAMABAHN,8
+25,Heide Park,Germany,SCREAMIE,8
+25,Heide Park,Germany,TOPILAULA-SCHLACHT,8
+25,Heide Park,Germany,KÄPT'NS TÖRN,7
+25,Heide Park,Germany,OPA PIGS ZUGFAHRT,7
+25,Heide Park,Germany,WESTERN-RIESENRAD,7
+25,Heide Park,Germany,GROBIANS WOLKENSPRINGER,6
+25,Heide Park,Germany,PEPPAS BOOTSFAHRT,6
+25,Heide Park,Germany,DAMPFKARUSSELL,5
+25,Heide Park,Germany,NOSTALGIEKARUSSELL,5
+25,Heide Park,Germany,PEPPAS BALLONFAHRT,5
+25,Heide Park,Germany,PEPPAS HOUSE,5
+52,Legoland Billund,Denmark,Flying Eagle,22
+52,Legoland Billund,Denmark,Emmet’s Flying Adventure - Masters of Flight,16
+52,Legoland Billund,Denmark,X-treme Racers,14
+52,Legoland Billund,Denmark,The Dragon,13
+52,Legoland Billund,Denmark,Apocalypseburg Sky Battle,12
+52,Legoland Billund,Denmark,NINJAGO The Ride,10
+52,Legoland Billund,Denmark,Ghost – The Haunted House,9
+52,Legoland Billund,Denmark,The TEMPLE,6
+279,Legoland California,United States,Galacticoaster,38
+279,Legoland California,United States,Coastersaurus,36
+279,Legoland California,United States,DUPLO® Little Dino Trail,33
+279,Legoland California,United States,Emmet's Flying Adventure Ride,29
+279,Legoland California,United States,LEGO® NINJAGO® The Ride,26
+279,Legoland California,United States,Unikitty's Disco Drop,24
+279,Legoland California,United States,LEGO® Technic Coaster,23
+279,Legoland California,United States,Dragon Coaster,19
+279,Legoland California,United States,Skipper School,18
+279,Legoland California,United States,Coast Cruise,17
+279,Legoland California,United States,Lost Kingdom Adventure,17
+279,Legoland California,United States,Explorer River Quest,15
+279,Legoland California,United States,LEGO® City: Deep Sea Adventure,14
+279,Legoland California,United States,Royal Joust,14
+279,Legoland California,United States,Captain Cranky's Challenge,12
+279,Legoland California,United States,DUPLO Launch & Land,12
+279,Legoland California,United States,G-Force Test Facility,12
+279,Legoland California,United States,Cargo Ace,10
+279,Legoland California,United States,Junior Driving School,10
+279,Legoland California,United States,Driving School,9
+279,Legoland California,United States,Pirate Reef,8
+279,Legoland California,United States,Queen Watevra’s Carousel,8
+279,Legoland California,United States,BIONICLE® Blaster,7
+279,Legoland California,United States,Dune Raiders,7
+279,Legoland California,United States,Kid Power Tower,7
+279,Legoland California,United States,LEGOLAND® Express,7
+279,Legoland California,United States,Beetle Bounce,6
+278,Legoland Deutschland,Germany,The Great LEGO® Race,26
+278,Legoland Deutschland,Germany,MAXIMUS - The Guardian’s Flight,23
+278,Legoland Deutschland,Germany,Harbour Cruise,21
+278,Legoland Deutschland,Germany,LEGOLAND® ATLANTIS by SEA LIFE,20
+278,Legoland Deutschland,Germany,LEGOLAND® Express,18
+278,Legoland Deutschland,Germany,LEGO® NINJAGO® The Ride,17
+278,Legoland Deutschland,Germany,Power Builder,16
+278,Legoland Deutschland,Germany,Lloyd’s Spinjitzu Spinner,14
+278,Legoland Deutschland,Germany,Desert X-cursion,12
+278,Legoland Deutschland,Germany,Safari Tour,11
+278,Legoland Deutschland,Germany,Fire & Ice Tower,10
+278,Legoland Deutschland,Germany,Pirate School,10
+278,Legoland Deutschland,Germany,LEGO® City Police Station Maze,9
+278,Legoland Deutschland,Germany,LEGO® Factory,9
+278,Legoland Deutschland,Germany,LEGOLAND® Junior Driving School powered by Hyundai,9
+278,Legoland Deutschland,Germany,Airport,8
+278,Legoland Deutschland,Germany,Kids Power Tower,8
+278,Legoland Deutschland,Germany,Observation Tower,8
+278,Legoland Deutschland,Germany,Techno Tea Cups,7
+278,Legoland Deutschland,Germany,Temple X-pedition,7
+280,Legoland Florida,United States,Coast Guard Academy,18
+280,Legoland Florida,United States,AQUAZONE® Wave Racers,15
+280,Legoland Florida,United States,The Great LEGO® Race,15
+280,Legoland Florida,United States,Safari Trek,14
+280,Legoland Florida,United States,THE LEGO® MOVIE™ Masters of Flight,14
+280,Legoland Florida,United States,Coastersaurus,13
+280,Legoland Florida,United States,Galacticoaster,12
+280,Legoland Florida,United States,LEGO® NINJAGO® The Ride,12
+280,Legoland Florida,United States,Technicycle,12
+280,Legoland Florida,United States,The Dragon,11
+280,Legoland Florida,United States,Driving School,10
+280,Legoland Florida,United States,Unikitty’s Disco Drop,10
+280,Legoland Florida,United States,Battle of Bricksburg,9
+280,Legoland Florida,United States,DUPLO® Train,9
+280,Legoland Florida,United States,Beetle Bounce,8
+280,Legoland Florida,United States,Lost Kingdom Adventure,8
+280,Legoland Florida,United States,The Grand Carousel,8
+280,Legoland Florida,United States,DUPLO® Tractor,7
+280,Legoland Florida,United States,Jr. Driving School,7
+280,Legoland Florida,United States,Rescue Academy,7
+280,Legoland Florida,United States,Royal Joust,7
+280,Legoland Florida,United States,Kid Power Towers,6
+280,Legoland Florida,United States,Merlin's Challenge,6
+280,Legoland Florida,United States,Mia's Riding Adventure,6
+285,Legoland Japan,Japan,LEGO ® Factory Tour,15
+285,Legoland Japan,Japan,Coast Guard HQ,14
+285,Legoland Japan,Japan,Dragon's Apprentice,13
+285,Legoland Japan,Japan,Merlin's Flying Machines,11
+285,Legoland Japan,Japan,Flying NINJAGO,9
+285,Legoland Japan,Japan,Kai's Sky Masters,9
+285,Legoland Japan,Japan,Rescue Academy,9
+285,Legoland Japan,Japan,S.Q.U.I.D. Surfer,9
+285,Legoland Japan,Japan,Jr. Driving School,8
+285,Legoland Japan,Japan,Lloyd's Spinjitzu Spinner,8
+285,Legoland Japan,Japan,Observation Tower,8
+285,Legoland Japan,Japan,Submarine Adventure,8
+285,Legoland Japan,Japan,The Dragon,8
+285,Legoland Japan,Japan,Beetle Bounce,7
+285,Legoland Japan,Japan,Brick Party,7
+285,Legoland Japan,Japan,Cat Cloud Busters,7
+285,Legoland Japan,Japan,City Airport,7
+285,Legoland Japan,Japan,Driving School,7
+285,Legoland Japan,Japan,Lost Kingdom Adventure,7
+285,Legoland Japan,Japan,Splash Battle,7
+285,Legoland Japan,Japan,Anchors Away!,6
+285,Legoland Japan,Japan,Cargo Ace,6
+285,Legoland Japan,Japan,DUPLO® Express,6
+285,Legoland Japan,Japan,Merlin's Challenge,6
+285,Legoland Japan,Japan,Imagination Celebration,5
+315,Legoland Korea,South Korea,LEGO® CITY Airport,10
+315,Legoland Korea,South Korea,The Dragon,10
+315,Legoland Korea,South Korea,Anchors Away,9
+315,Legoland Korea,South Korea,LEGOLAND® Express,9
+315,Legoland Korea,South Korea,Masters of Spinjitzu,9
+315,Legoland Korea,South Korea,Driving School,8
+315,Legoland Korea,South Korea,Junior Driving School,6
+315,Legoland Korea,South Korea,LEGO® Factory Adventure Ride,6
+315,Legoland Korea,South Korea,LEGO® NINJAGO® The Ride,6
+315,Legoland Korea,South Korea,LEGOLAND® Lookout,6
+315,Legoland Korea,South Korea,Monkey Climb,6
+315,Legoland Korea,South Korea,Brick Party,5
+315,Legoland Korea,South Korea,DJ's Dizzy Disco Spin,5
+299,Legoland New York,United States,The Dragon's Apprentice,22
+299,Legoland New York,United States,Fire Academy,19
+299,Legoland New York,United States,Merlin's Flying Machines,17
+299,Legoland New York,United States,Anchors Away!,16
+299,Legoland New York,United States,LEGO® NINJAGO® The Ride,14
+299,Legoland New York,United States,The Dragon,14
+299,Legoland New York,United States,Tower Climb Tournament,14
+299,Legoland New York,United States,Junior Driving School,13
+299,Legoland New York,United States,Minifigure Skyflyer - Brick Street Station,12
+299,Legoland New York,United States,DUPLO® Express,11
+299,Legoland New York,United States,Brick Party,10
+299,Legoland New York,United States,LEGO® Factory Adventure Ride,10
+299,Legoland New York,United States,Minifigure Skyflyer - LEGO® Pirates Station,10
+299,Legoland New York,United States,Driving School,9
+299,Legoland New York,United States,Jay's Gravity Force Trainer,9
+299,Legoland New York,United States,Ocean Explorer,9
+27,Legoland Windsor,England,Flight of the Sky Lion,38
+27,Legoland Windsor,England,Laser Raiders,29
+27,Legoland Windsor,England,LEGO® NINJAGO® The Ride,29
+27,Legoland Windsor,England,DUPLO® Dino Coaster,25
+27,Legoland Windsor,England,LEGO® City Driving School,25
+27,Legoland Windsor,England,The Dragon,25
+27,Legoland Windsor,England,Dragon's Apprentice,23
+27,Legoland Windsor,England,Destiny's Bounty,20
+27,Legoland Windsor,England,LEGO® City Deep Sea Adventure,19
+27,Legoland Windsor,England,LEGOLAND® Express,18
+27,Legoland Windsor,England,DUPLO® Airport,17
+27,Legoland Windsor,England,Autumn's Riding Adventure,16
+27,Legoland Windsor,England,Haunted House Monster Party,14
+27,Legoland Windsor,England,L-Drivers,14
+27,Legoland Windsor,England,Merlin's Challenge,10
+27,Legoland Windsor,England,Spinning Spider,9
+27,Legoland Windsor,England,Scarab Bouncers,8
+27,Legoland Windsor,England,Thunder Blazer,7
+27,Legoland Windsor,England,Desert Chase,6
+27,Legoland Windsor,England,Hill Train,5
+316,Peppa Pig Theme Park Florida,United States,Daddy Pig's Roller Coaster,9
+316,Peppa Pig Theme Park Florida,United States,Grampy Rabbit's Dinosaur Adventure,7
+316,Peppa Pig Theme Park Florida,United States,Mr. Bull's High Striker,7
+316,Peppa Pig Theme Park Florida,United States,Grandad Dog’s Pirate Boat Ride,6
+316,Peppa Pig Theme Park Florida,United States,Peppa Pig’s Balloon Ride,6
+2,Thorpe Park,England,Hyperia,63
+2,Thorpe Park,England,SAW - The Ride,40
+2,Thorpe Park,England,Colossus,39
+2,Thorpe Park,England,Ghost Train,37
+2,Thorpe Park,England,Nemesis Inferno,35
+2,Thorpe Park,England,Storm Surge,33
+2,Thorpe Park,England,The Swarm,32
+2,Thorpe Park,England,Stealth,30
+2,Thorpe Park,England,Rush,22
+2,Thorpe Park,England,The Walking Dead©: The Ride,22
+2,Thorpe Park,England,Samurai,21
+2,Thorpe Park,England,Depth Charge,18
+2,Thorpe Park,England,Tidal Wave,18
+2,Thorpe Park,England,Detonator,14
+2,Thorpe Park,England,Big Easy Bumpers,10
+2,Thorpe Park,England,Flying Fish,9
+2,Thorpe Park,England,Quantum,9
+2,Thorpe Park,England,High Striker,7
+2,Thorpe Park,England,Dobble Tea Party,6
+2,Thorpe Park,England,Mr Monkey's Banana Ride,6
+319,Beto Carrero World,Brazil,Madagascar Crazy River Adventure!,63
+319,Beto Carrero World,Brazil,Tchibum,52
+319,Beto Carrero World,Brazil,Big Drop,49
+319,Beto Carrero World,Brazil,SPIN BLAST,45
+319,Beto Carrero World,Brazil,Tigor Mountain,44
+319,Beto Carrero World,Brazil,FireWhip,39
+319,Beto Carrero World,Brazil,Rebuliço,34
+319,Beto Carrero World,Brazil,Roda-Gigante,33
+319,Beto Carrero World,Brazil,Ferrovia DinoMagic,30
+319,Beto Carrero World,Brazil,NERF Arcade!,23
+319,Beto Carrero World,Brazil,Autopista (bate-bate),21
+319,Beto Carrero World,Brazil,Baby Elefante,18
+319,Beto Carrero World,Brazil,Montanha-russa Dum Dum,17
+319,Beto Carrero World,Brazil,Barco Pirata,15
+319,Beto Carrero World,Brazil,SUPER SOAKER SPLASH,12
+319,Beto Carrero World,Brazil,Xícaras Malucas,8
+319,Beto Carrero World,Brazil,Carrossel Veneziano,7
+273,Blackpool Pleasure Beach,England,Big One,28
+273,Blackpool Pleasure Beach,England,Aviktas,26
+273,Blackpool Pleasure Beach,England,Valhalla,26
+273,Blackpool Pleasure Beach,England,ICON,24
+273,Blackpool Pleasure Beach,England,Avalanche,22
+273,Blackpool Pleasure Beach,England,Big Dipper,20
+273,Blackpool Pleasure Beach,England,Infusion,20
+273,Blackpool Pleasure Beach,England,Launch Pad,19
+273,Blackpool Pleasure Beach,England,Nickelodeon Streak,18
+273,Blackpool Pleasure Beach,England,Ghost Train,17
+273,Blackpool Pleasure Beach,England,Grand National,16
+273,Blackpool Pleasure Beach,England,Steeplechase,16
+273,Blackpool Pleasure Beach,England,Alice in Wonderland,15
+273,Blackpool Pleasure Beach,England,Pleasure Beach Express,13
+273,Blackpool Pleasure Beach,England,Revolution,13
+273,Blackpool Pleasure Beach,England,Wallace & Gromit's Thrill-o-Matic,13
+273,Blackpool Pleasure Beach,England,Avatar Airbender,10
+273,Blackpool Pleasure Beach,England,Flying Machines,10
+273,Blackpool Pleasure Beach,England,Blue Flyer,8
+273,Blackpool Pleasure Beach,England,Derby Racer,8
+273,Blackpool Pleasure Beach,England,Rugrats Lost River,8
+273,Blackpool Pleasure Beach,England,Impossible,7
+273,Blackpool Pleasure Beach,England,Fairy World Taxi Spin,6
+273,Blackpool Pleasure Beach,England,Backyardigans Pirate Treasure,4
+273,Blackpool Pleasure Beach,England,Diego's Rainforest Rescue,4
+273,Blackpool Pleasure Beach,England,Dora's World Voyage,4
+273,Blackpool Pleasure Beach,England,Krusty Krab Order Up,4
+273,Blackpool Pleasure Beach,England,SpongeBob's Splash Bash,4
+273,Blackpool Pleasure Beach,England,Bikini Bottom Bus tour,3
+273,Blackpool Pleasure Beach,England,Wonderpets Big Circus Bounce,3
+290,Djurs Sommerland,Denmark,GræskarFabrikken,25
+290,Djurs Sommerland,Denmark,DrageKongen,21
+290,Djurs Sommerland,Denmark,HekseSkolen,21
+290,Djurs Sommerland,Denmark,Juvelen,19
+290,Djurs Sommerland,Denmark,Fossilvaskeren,17
+290,Djurs Sommerland,Denmark,Rio Grande Rafting,17
+290,Djurs Sommerland,Denmark,Piraten,16
+290,Djurs Sommerland,Denmark,Thors Hammer,16
+290,Djurs Sommerland,Denmark,Den Vilde Hønsejagt,14
+290,Djurs Sommerland,Denmark,Dino Xpedition,12
+290,Djurs Sommerland,Denmark,Skatteøen,12
+290,Djurs Sommerland,Denmark,T-Rex Family Coaster,12
+290,Djurs Sommerland,Denmark,Tigeren,12
+290,Djurs Sommerland,Denmark,Long Cun Expedition,11
+290,Djurs Sommerland,Denmark,Solguden,11
+290,Djurs Sommerland,Denmark,El Grito Drop Tower,10
+290,Djurs Sommerland,Denmark,SpinOsaurus,10
+290,Djurs Sommerland,Denmark,Camino del Sol,9
+290,Djurs Sommerland,Denmark,Motorbike Derby,8
+290,Djurs Sommerland,Denmark,Drageskibet,7
+290,Djurs Sommerland,Denmark,Søulken,7
+290,Djurs Sommerland,Denmark,Wild West Karrusellen,7
+290,Djurs Sommerland,Denmark,Jungle Rally,6
+160,Efteling,Netherlands,Danse Macabre Single-rider,33
+160,Efteling,Netherlands,Danse Macabre,30
+160,Efteling,Netherlands,De Vliegende Hollander,28
+160,Efteling,Netherlands,Joris en de Draak,28
+160,Efteling,Netherlands,Baron 1898,26
+160,Efteling,Netherlands,Symbolica,26
+160,Efteling,Netherlands,Stoomtrein Ruigrijk,24
+160,Efteling,Netherlands,Droomvlucht,22
+160,Efteling,Netherlands,Stoomtrein Marerijk,22
+160,Efteling,Netherlands,Python,19
+160,Efteling,Netherlands,Piraña,18
+160,Efteling,Netherlands,Python Single-rider,18
+160,Efteling,Netherlands,De Oude Tufferbaan,17
+160,Efteling,Netherlands,Joris en de Draak Single-rider,17
+160,Efteling,Netherlands,Hooghmoed,16
+160,Efteling,Netherlands,Volkvanlaaf,16
+160,Efteling,Netherlands,Gondoletta,15
+160,Efteling,Netherlands,Monorail,15
+160,Efteling,Netherlands,Carnaval Festival,14
+160,Efteling,Netherlands,Max & Moritz,14
+160,Efteling,Netherlands,Vogel Rok,14
+160,Efteling,Netherlands,Fata Morgana,12
+160,Efteling,Netherlands,Halve Maen,12
+160,Efteling,Netherlands,Fabula,11
+160,Efteling,Netherlands,Kinderspoor,11
+160,Efteling,Netherlands,Stoomcarrousel,10
+160,Efteling,Netherlands,Villa Volta,10
+160,Efteling,Netherlands,Max & Moritz Single-rider,9
+160,Efteling,Netherlands,Sirocco,8
+160,Efteling,Netherlands,Symbolica Single-rider,8
+160,Efteling,Netherlands,The Six Swans,8
+160,Efteling,Netherlands,Pagode,6
+160,Efteling,Netherlands,Vermolenmolen,5
+317,Energylandia,Poland,Mini Track’ Tour Ride (220),144
+317,Energylandia,Poland,WRC Auto Zderzaki (28),67
+317,Energylandia,Poland,Latające Huśtawki (33),44
+317,Energylandia,Poland,Viking Ride (95),24
+317,Energylandia,Poland,Psychoteria,20
+317,Energylandia,Poland,Dragon (34),19
+317,Energylandia,Poland,Space Booster (49),19
+317,Energylandia,Poland,Abyssus (184),18
+317,Energylandia,Poland,Obsessive House,18
+317,Energylandia,Poland,Zadra (154),18
+317,Energylandia,Poland,Formula (73),17
+317,Energylandia,Poland,Hyperion (141),17
+317,Energylandia,Poland,Kopalnia Zlota (40),17
+317,Energylandia,Poland,Speed (80),17
+317,Energylandia,Poland,Aztec Swing (47),14
+317,Energylandia,Poland,Boomerang (98),14
+317,Energylandia,Poland,Energuś (23),14
+317,Energylandia,Poland,Atlantis (42),13
+317,Energylandia,Poland,Choco Chip Creek (215),13
+317,Energylandia,Poland,Dragon Adventure (153),13
+317,Energylandia,Poland,Light Explorers (182),13
+317,Energylandia,Poland,Mayan (43),13
+317,Energylandia,Poland,Monster House (36),13
+317,Energylandia,Poland,Tidal Wave Twister (179),13
+317,Energylandia,Poland,Viking (45),13
+317,Energylandia,Poland,Anaconda (97),12
+317,Energylandia,Poland,Draken (155),12
+317,Energylandia,Poland,Frida (157),12
+317,Energylandia,Poland,Frutti Loop (39),12
+317,Energylandia,Poland,Grotto Expedition (181),12
+317,Energylandia,Poland,Magic Fly (86),12
+317,Energylandia,Poland,Samoloty (38),12
+317,Energylandia,Poland,Space Gun (48),12
+317,Energylandia,Poland,Swiss Water Cups (99),12
+317,Energylandia,Poland,Tsunami Drop (44),12
+317,Energylandia,Poland,Farma Krasnali (24),11
+317,Energylandia,Poland,Formuła Autodrom (35),11
+317,Energylandia,Poland,Honey Harbor (224),11
+317,Energylandia,Poland,Jungle Adventure (96),11
+317,Energylandia,Poland,Mars (37),11
+317,Energylandia,Poland,Splash Battle (41),11
+317,Energylandia,Poland,Wonder Wheel (208),11
+317,Energylandia,Poland,Apocalypto (46),10
+317,Energylandia,Poland,Jeep Safari (32),10
+317,Energylandia,Poland,Pyramid Cinema 7D (56),10
+18,Fårup Sommerland,Denmark,Flagermusen,12
+18,Fårup Sommerland,Denmark,FØNIX,10
+18,Fårup Sommerland,Denmark,Fårup Rafting,9
+18,Fårup Sommerland,Denmark,Heste,9
+18,Fårup Sommerland,Denmark,Lynet,8
+18,Fårup Sommerland,Denmark,Orkanen,8
+18,Fårup Sommerland,Denmark,Saven,7
+18,Fårup Sommerland,Denmark,Flodraketten,6
+18,Fårup Sommerland,Denmark,Stormfloden,6
+18,Fårup Sommerland,Denmark,Træstammerne,6
+18,Fårup Sommerland,Denmark,Wild River,6
+18,Fårup Sommerland,Denmark,Egerntårnet,5
+18,Fårup Sommerland,Denmark,Falken,5
+18,Fårup Sommerland,Denmark,Fårup Bådene,5
+18,Fårup Sommerland,Denmark,Hvirvelvinden,5
+18,Fårup Sommerland,Denmark,Mine-Expressen,5
+18,Fårup Sommerland,Denmark,Surf Hill,5
+18,Fårup Sommerland,Denmark,Vandkanonen,5
+18,Fårup Sommerland,Denmark,Vandslangen,5
+18,Fårup Sommerland,Denmark,Pindsvinet,4
+18,Fårup Sommerland,Denmark,Færdselsskolen,3
+18,Fårup Sommerland,Denmark,Mini Færdselsskolen,3
+18,Fårup Sommerland,Denmark,Motorbøllen,3
+18,Fårup Sommerland,Denmark,Nøddesvinget,3
+18,Fårup Sommerland,Denmark,SKOVTUREN,3
+18,Fårup Sommerland,Denmark,Vingesus,3
+18,Fårup Sommerland,Denmark,Racing Team,2
+18,Fårup Sommerland,Denmark,RUNDREJSEN,2
+18,Fårup Sommerland,Denmark,Skovsuset,2
+18,Fårup Sommerland,Denmark,Snurretræet,2
+18,Fårup Sommerland,Denmark,Tønderne,2
+300,Flamingoland,England,Mumbo Jumbo,46
+300,Flamingoland,England,Flamingo 1,39
+300,Flamingoland,England,Hero,37
+300,Flamingoland,England,Kumali,30
+300,Flamingoland,England,Velocity,28
+300,Flamingoland,England,Mischief Mansion,26
+300,Flamingoland,England,Splash Battle,24
+300,Flamingoland,England,Twistosaurus,24
+300,Flamingoland,England,Pterodactyl,22
+300,Flamingoland,England,Zooom,22
+300,Flamingoland,England,Cliff Hanger,20
+300,Flamingoland,England,Sik,19
+300,Flamingoland,England,Runaway Train,13
+300,Flamingoland,England,Voodoo,11
+300,Flamingoland,England,Helitoys,10
+300,Flamingoland,England,Cyclosoar,8
+300,Flamingoland,England,Navigator,8
+300,Flamingoland,England,Little Monsters Wacky Races,7
+300,Flamingoland,England,Muddy Duck Tractor Ride,6
+300,Flamingoland,England,Balloon Race,5
+300,Flamingoland,England,Frog Hopper,5
+300,Flamingoland,England,Gallopers,5
+300,Flamingoland,England,Vortex,5
+337,Fuji-Q Highland,Japan,ZOKKON,63
+337,Fuji-Q Highland,Japan,Attack on Titan THE RIDE,51
+337,Fuji-Q Highland,Japan,Takabisha - Steepest Roller Coaster,46
+337,Fuji-Q Highland,Japan,Eejanaika - 4th Dimension Hypercoaster,45
+337,Fuji-Q Highland,Japan,Nagashimasuka - Shoot the Chute,39
+337,Fuji-Q Highland,Japan,Fujiyama - King of Coasters,37
+337,Fuji-Q Highland,Japan,Lisa and Gaspard Dairy of Sky Journey,36
+337,Fuji-Q Highland,Japan,Tekkotsubanchou - Sky Tower Swinger,36
+337,Fuji-Q Highland,Japan,Ultimate Fort　-IMPOSSIBLE GAMES-,32
+337,Fuji-Q Highland,Japan,Tentekomai - Sky Roller,27
+337,Fuji-Q Highland,Japan,Fuji Airways - 4D Ride,23
+337,Fuji-Q Highland,Japan,Tondemina - Super Pendulum,23
+337,Fuji-Q Highland,Japan,Kirarinko,15
+337,Fuji-Q Highland,Japan,Panic Clock,15
+337,Fuji-Q Highland,Japan,Naruto X Boruto Ninja Voltage 3D Shooting Ride,14
+337,Fuji-Q Highland,Japan,Wave Swinger,13
+337,Fuji-Q Highland,Japan,Rilakkuma's Makumaku Sweets Viking,12
+337,Fuji-Q Highland,Japan,Thomas's Bubbly Splash,12
+337,Fuji-Q Highland,Japan,Almost Like a Roller Coaster V,11
+337,Fuji-Q Highland,Japan,Phantom theater,11
+337,Fuji-Q Highland,Japan,Shining Flower Ferris Wheel,11
+337,Fuji-Q Highland,Japan,Sumikkogurashi's Balloon Cupcake,11
+337,Fuji-Q Highland,Japan,Thomas and Percy's Fun Ride,11
+337,Fuji-Q Highland,Japan,Thomas' Treasure Hunt,11
+337,Fuji-Q Highland,Japan,3D-Maze Thomas Circus,10
+337,Fuji-Q Highland,Japan,Eiffel Tower Carousel,10
+337,Fuji-Q Highland,Japan,FUJIYAMA SKYDECK,10
+337,Fuji-Q Highland,Japan,Game Arcade Ninjutsu Carnival,10
+337,Fuji-Q Highland,Japan,GO! GO! Bulstrode,10
+337,Fuji-Q Highland,Japan,Hopping Winston,10
+337,Fuji-Q Highland,Japan,Lisa and Gaspard amazing mirror,10
+337,Fuji-Q Highland,Japan,Mischievous Cranky,10
+337,Fuji-Q Highland,Japan,Nia and Animal Coaster,10
+337,Fuji-Q Highland,Japan,Ninjutsu Training Museum - NARUTO NINJUTSU PHOTO STUDIO -,10
+337,Fuji-Q Highland,Japan,Par-tea Cup,10
+337,Fuji-Q Highland,Japan,Thomas and the Dancing Party,10
+337,Fuji-Q Highland,Japan,Thomas' Dokidoki Playground,10
+337,Fuji-Q Highland,Japan,Thomas' Happy Smile,10
+340,Genting SkyWorlds,Malaysia,Terraform Tower Challenge,29
+340,Genting SkyWorlds,Malaysia,Samba Gliders,22
+340,Genting SkyWorlds,Malaysia,Acorn Adventure,18
+340,Genting SkyWorlds,Malaysia,Independence Day: Defiance,18
+340,Genting SkyWorlds,Malaysia,Invasion of the Planet of the Apes,15
+340,Genting SkyWorlds,Malaysia,Rivet Town Roller,15
+340,Genting SkyWorlds,Malaysia,Ice Age: Expedition Thin Ice,13
+340,Genting SkyWorlds,Malaysia,Epic Hummingbird Flyers,11
+340,Genting SkyWorlds,Malaysia,Epic Voyage To Moonhaven,10
+340,Genting SkyWorlds,Malaysia,ESD Global Defender,10
+340,Genting SkyWorlds,Malaysia,Alpha Fighter Pilots,8
+340,Genting SkyWorlds,Malaysia,Rio Carnaval Chaos!,7
+340,Genting SkyWorlds,Malaysia,Bigweld's Zeppelins,6
+340,Genting SkyWorlds,Malaysia,Blue Sky Carousel,5
+340,Genting SkyWorlds,Malaysia,Boot Camp Training,5
+166,Grona Lund,Sweden,[Archived]  Snake,48
+166,Grona Lund,Sweden,[Archived]  Motel Hell/o,39
+166,Grona Lund,Sweden,[Archived]  Pettson och Findus Spökhus,37
+166,Grona Lund,Sweden,[Archived]  Skeppet,33
+166,Grona Lund,Sweden,[Archived]  Zombie Zone,33
+166,Grona Lund,Sweden,[Archived]  Olustiga Huset,32
+166,Grona Lund,Sweden,[Archived]  Virus,30
+166,Grona Lund,Sweden,[Archived]  Sekten,29
+166,Grona Lund,Sweden,[Archived]  House of Even Worse Nightmares,25
+166,Grona Lund,Sweden,[Archived]  I en mördares huvud,20
+166,Grona Lund,Sweden,[Archived]  Kvasten,20
+166,Grona Lund,Sweden,[Archived]  Twister,20
+166,Grona Lund,Sweden,[Archived]  Vilda Musen,20
+166,Grona Lund,Sweden,[Archived]  Obscura 🎻🚪,19
+166,Grona Lund,Sweden,[Archived]  Pettson o Findus Spökhus,19
+166,Grona Lund,Sweden,[Archived]  Eclipse,18
+166,Grona Lund,Sweden,[Archived]  Pumpen,18
+166,Grona Lund,Sweden,[Archived]  Spindeln - Nyhet,17
+166,Grona Lund,Sweden,[Archived]  Nyckelpigan,16
+166,Grona Lund,Sweden,[Archived]  Pettson och Findus värld,16
+166,Grona Lund,Sweden,[Archived]  Zombiesta,16
+166,Grona Lund,Sweden,[Archived]  Ikaros,15
+166,Grona Lund,Sweden,[Archived]  Insane,15
+166,Grona Lund,Sweden,[Archived]  Lustiga Huset,15
+166,Grona Lund,Sweden,[Archived]  Pop-Expressen,15
+166,Grona Lund,Sweden,[Archived]  Spindeln,15
+166,Grona Lund,Sweden,[Archived]  Spindelpigan,15
+166,Grona Lund,Sweden,[Archived]  Blå Tåget,14
+166,Grona Lund,Sweden,[Archived]  Cirkuskarusellen,14
+166,Grona Lund,Sweden,[Archived]  Katapulten,14
+166,Grona Lund,Sweden,[Archived]  Monster,14
+166,Grona Lund,Sweden,[Archived]  O-turen,14
+166,Grona Lund,Sweden,[Archived]  Flygande Elefanterna,13
+166,Grona Lund,Sweden,[Archived]  Flygande Mattan,13
+166,Grona Lund,Sweden,[Archived]  Fritt Fall,13
+166,Grona Lund,Sweden,[Archived]  Kärlekstunneln,13
+166,Grona Lund,Sweden,[Archived]  Mumieelefanterna,13
+166,Grona Lund,Sweden,[Archived]  Radiobilarna,13
+166,Grona Lund,Sweden,[Archived]  Fritt Fall & Fritt Fall Tilt,12
+166,Grona Lund,Sweden,[Archived]  Fritt Fall Tilt,12
+166,Grona Lund,Sweden,[Archived]  House of Nightmares,12
+166,Grona Lund,Sweden,[Archived]  Jetline,12
+166,Grona Lund,Sweden,[Archived]  Lyktan,12
+166,Grona Lund,Sweden,[Archived]  Spökbilarna,12
+166,Grona Lund,Sweden,[Archived]  Barnradiobilarna,11
+166,Grona Lund,Sweden,[Archived]  Bläckfisken,11
+166,Grona Lund,Sweden,[Archived]  K-Pop Bumpers - Nyhet,11
+166,Grona Lund,Sweden,[Archived]  Kättingflygaren,11
+166,Grona Lund,Sweden,[Archived]  Rock-Jet,11
+166,Grona Lund,Sweden,[Archived]  Tekopparna,11
+166,Grona Lund,Sweden,[Archived]  Tuff-Tuff tåget,11
+166,Grona Lund,Sweden,[Archived]  Veteranbilarna,11
+166,Grona Lund,Sweden,[Archived]  Häxkitteln,10
+166,Grona Lund,Sweden,[Archived]  K-Pop Bumpers ✨,10
+166,Grona Lund,Sweden,[Archived]  Lilla Pariserhjulet,10
+15,Hersheypark,United States,Reese's Cupfusion,57
+15,Hersheypark,United States,Holly Jolly Laff Trakk - Featuring Christmas Candylane Overlay,46
+15,Hersheypark,United States,Candymonium,44
+15,Hersheypark,United States,Fahrenheit,40
+15,Hersheypark,United States,Great Bear,35
+15,Hersheypark,United States,Comet - Dark Coaster,34
+15,Hersheypark,United States,Storm Runner,32
+15,Hersheypark,United States,Twizzlers Twisted Gravity,29
+15,Hersheypark,United States,Skyrush,27
+15,Hersheypark,United States,Jolly Rancher Remix  - Featuring Christmas Candylane Overlay,25
+15,Hersheypark,United States,Monorail,22
+15,Hersheypark,United States,Wildcat's Revenge,22
+15,Hersheypark,United States,Mix'd Flavored By Jolly Rancher,19
+15,Hersheypark,United States,Fender Bender,18
+15,Hersheypark,United States,Cocoa Cruiser,17
+15,Hersheypark,United States,Twin Turnpike - Classic Cars presented by Sunoco - Featuring Christmas Candylane Overlay,16
+15,Hersheypark,United States,Pirate,15
+15,Hersheypark,United States,Starship America,15
+15,Hersheypark,United States,Ferris Wheel,14
+15,Hersheypark,United States,Lightning Racer- Dark Coaster,14
+15,Hersheypark,United States,Scrambler,14
+15,Hersheypark,United States,The Claw,14
+15,Hersheypark,United States,Trailblazer - Closes at 5PM,14
+15,Hersheypark,United States,Wild Mouse,14
+15,Hersheypark,United States,Tilt-A-Whirl,13
+15,Hersheypark,United States,Twin Turnpike - Speedway presented by Sunoco - Featuring Christmas Candylane Overlay,13
+15,Hersheypark,United States,The Howler,12
+15,Hersheypark,United States,Carrousel,11
+15,Hersheypark,United States,Hershey Triple Tower - Hershey's Tower,11
+15,Hersheypark,United States,Liberty Flyers,11
+15,Hersheypark,United States,Dry Gulch Railroad  - Featuring Christmas Candylane Overlay,10
+15,Hersheypark,United States,Kissing Tower,10
+15,Hersheypark,United States,Wave Swinger,9
+15,Hersheypark,United States,Balloon Flite,7
+15,Hersheypark,United States,Music Express,7
+15,Hersheypark,United States,Convoy,6
+15,Hersheypark,United States,Frog Hopper,6
+15,Hersheypark,United States,Helicopters presented by Penn State Health,6
+15,Hersheypark,United States,Mini Himalaya,6
+15,Hersheypark,United States,Mini Pirate,6
+15,Hersheypark,United States,Minty Bees,6
+15,Hersheypark,United States,Misfit Bug,6
+15,Hersheypark,United States,Space Age,6
+15,Hersheypark,United States,Sweet Swing,6
+15,Hersheypark,United States,Swing Thing,6
+15,Hersheypark,United States,Tea Cups,6
+15,Hersheypark,United States,Traffic Jam,6
+15,Hersheypark,United States,Dizzy Drums,5
+15,Hersheypark,United States,Granny Bugs,5
+15,Hersheypark,United States,Livery Stables,5
+15,Hersheypark,United States,Mini Scrambler,5
+15,Hersheypark,United States,Pony Parade,5
+15,Hersheypark,United States,Red Baron,5
+15,Hersheypark,United States,Tiny Tracks,5
+314,Knoebels,United States,Flying Turns,26
+314,Knoebels,United States,Impulse,17
+314,Knoebels,United States,Motor Boats,16
+314,Knoebels,United States,Phoenix,13
+314,Knoebels,United States,Bumper Cars,12
+314,Knoebels,United States,Giant Flume,11
+314,Knoebels,United States,Kozmo's Kurves,11
+314,Knoebels,United States,Pioneer Train,11
+314,Knoebels,United States,Twister,11
+314,Knoebels,United States,Antique Cars,10
+314,Knoebels,United States,Black Diamond,10
+314,Knoebels,United States,Giant Wheel,10
+314,Knoebels,United States,Looper,10
+314,Knoebels,United States,Flyer,9
+314,Knoebels,United States,Galleon,9
+314,Knoebels,United States,Grand Carousel,9
+314,Knoebels,United States,Haunted Mansion,9
+314,Knoebels,United States,Ole Smokey,9
+314,Knoebels,United States,Power Surge,9
+314,Knoebels,United States,Tilt-A-Whirl,9
+314,Knoebels,United States,Merry Mixer,8
+314,Knoebels,United States,Paratrooper,8
+314,Knoebels,United States,Satellite,8
+314,Knoebels,United States,Whipper,8
+314,Knoebels,United States,Cosmotron,7
+314,Knoebels,United States,Downdraft,7
+314,Knoebels,United States,Fandango,7
+314,Knoebels,United States,Italian Trapeze,7
+314,Knoebels,United States,Panther Cars,7
+314,Knoebels,United States,Roto Jets,7
+314,Knoebels,United States,Sklooosh,7
+314,Knoebels,United States,StratosFear,7
+314,Knoebels,United States,Tea Cups,7
+314,Knoebels,United States,Tornado,7
+314,Knoebels,United States,Balloon Race,6
+314,Knoebels,United States,Crazy Sub,6
+314,Knoebels,United States,Flying Tigers,6
+314,Knoebels,United States,Hand Cars,6
+314,Knoebels,United States,Helicopters,6
+314,Knoebels,United States,Kiddie Firetrucks,6
+314,Knoebels,United States,Kiddie Wheel,6
+314,Knoebels,United States,Kiddie Whip,6
+314,Knoebels,United States,Pete's Fleet,6
+314,Knoebels,United States,Pony Carts,6
+314,Knoebels,United States,Ribbit,6
+314,Knoebels,United States,Rock-O-Plane,6
+314,Knoebels,United States,S&G Carousel,6
+314,Knoebels,United States,Scenic Skyway,6
+314,Knoebels,United States,Tumbling Timbers,6
+314,Knoebels,United States,Umbrella Ride,6
+314,Knoebels,United States,Goin' Buggy,5
+314,Knoebels,United States,Jet Skyfighter,5
+314,Knoebels,United States,Kiddie Boats,5
+314,Knoebels,United States,Kiddie Bumper Cars,5
+314,Knoebels,United States,Kiddie Himalaya,5
+314,Knoebels,United States,Paradrop,5
+314,Knoebels,United States,Red Baron,5
+314,Knoebels,United States,Spanish Bambini,5
+303,Le Pal,France,Down the Colorado River,26
+303,Le Pal,France,Yukon Quad,24
+303,Le Pal,France,The Canadian River,23
+303,Le Pal,France,Fjord Explorer,21
+303,Le Pal,France,The Adventurers' Train,21
+303,Le Pal,France,Azteka,20
+303,Le Pal,France,Champi'folies,18
+303,Le Pal,France,The Siberian Tiger,17
+303,Le Pal,France,The Sun Disc,16
+303,Le Pal,France,Voyage over the World,15
+303,Le Pal,France,The Twist,12
+303,Le Pal,France,Alligator Bay,10
+303,Le Pal,France,The Beaver River,10
+303,Le Pal,France,The Rapido,10
+303,Le Pal,France,The Swing Ride,9
+303,Le Pal,France,The Yukon Wings,9
+303,Le Pal,France,King Kong,8
+303,Le Pal,France,African Journey,7
+303,Le Pal,France,The Frogs' Roundabout,7
+303,Le Pal,France,The Goldhunters' Lake,7
+303,Le Pal,France,The Pirate Ship,7
+303,Le Pal,France,The Le PAL Stud Farm,6
+303,Le Pal,France,The Oriental Balloons,6
+303,Le Pal,France,The Yukon Trucks,6
+303,Le Pal,France,Desert Squadron,5
+303,Le Pal,France,The Caravels,5
+303,Le Pal,France,The Magic Cups,5
+303,Le Pal,France,The Merry-Go-Round,5
+303,Le Pal,France,The Mystery Tower,5
+327,Le Parc du Petit Prince,France,Thunder Stone,28
+327,Le Parc du Petit Prince,France,Underwater Planet,18
+327,Le Parc du Petit Prince,France,South Atlantik,17
+327,Le Parc du Petit Prince,France,Z'Hopla,17
+327,Le Parc du Petit Prince,France,The Snake,14
+327,Le Parc du Petit Prince,France,Troublion,14
+327,Le Parc du Petit Prince,France,The Fox Burrow,13
+327,Le Parc du Petit Prince,France,The little train - Volcano Station,13
+327,Le Parc du Petit Prince,France,Trampoline Park,13
+327,Le Parc du Petit Prince,France,Little Prince and Friends,11
+327,Le Parc du Petit Prince,France,The Aerobar of the Drinker,11
+327,Le Parc du Petit Prince,France,The Flying Chairs,11
+327,Le Parc du Petit Prince,France,Aerousel,8
+327,Le Parc du Petit Prince,France,Tyrolean Traverse,7
+11,Liseberg,Sweden,[Archived]  Skogen,39
+11,Liseberg,Sweden,[Archived]  Tomtebyn,31
+11,Liseberg,Sweden,[Archived]  Zombie,31
+11,Liseberg,Sweden,[Archived]  Gasten,27
+11,Liseberg,Sweden,[Archived]  Helix,26
+11,Liseberg,Sweden,[Archived]  Spökhotellet Gasten,26
+11,Liseberg,Sweden,[Archived]  The Experiment,25
+11,Liseberg,Sweden,[Archived]  Tomtehuset,25
+11,Liseberg,Sweden,[Archived]  Zombie - Nyhet!,25
+11,Liseberg,Sweden,[Archived]  Shocker,22
+11,Liseberg,Sweden,[Archived]  Valkyria,21
+11,Liseberg,Sweden,[Archived]  Vinden,21
+11,Liseberg,Sweden,[Archived]  7,19
+11,Liseberg,Sweden,[Archived]  Vinden - Nyhet 2017,19
+11,Liseberg,Sweden,[Archived]  Balder,18
+11,Liseberg,Sweden,[Archived]  Loke,18
+11,Liseberg,Sweden,[Archived]  Mechanica,17
+11,Liseberg,Sweden,[Archived]  Kraftverket,16
+11,Liseberg,Sweden,[Archived]  Rabalder,16
+11,Liseberg,Sweden,[Archived]  Stormvåg,16
+11,Liseberg,Sweden,[Archived]  Farfars Bil,15
+11,Liseberg,Sweden,[Archived]  FlumeRide,15
+11,Liseberg,Sweden,[Archived]  Skepp o'skoj,15
+11,Liseberg,Sweden,[Archived]  AtmosFear,14
+11,Liseberg,Sweden,[Archived]  Lisebergbanan,14
+11,Liseberg,Sweden,[Archived]  Tempus,14
+11,Liseberg,Sweden,[Archived]  Kaninlandsbanan,13
+11,Liseberg,Sweden,[Archived]  JukeBox,12
+11,Liseberg,Sweden,[Archived]  Kållerado,12
+11,Liseberg,Sweden,[Archived]  Lisebergshjulet,12
+11,Liseberg,Sweden,[Archived]  Luna,12
+11,Liseberg,Sweden,[Archived]  Skepp o skoj,12
+11,Liseberg,Sweden,[Archived]  Valkyria Singelkö,12
+11,Liseberg,Sweden,[Archived]  Hanghai,11
+11,Liseberg,Sweden,[Archived]  Hissningen,11
+11,Liseberg,Sweden,[Archived]  Högspänningen,10
+11,Liseberg,Sweden,[Archived]  Morotsresan,10
+11,Liseberg,Sweden,[Archived]  Underlandet,10
+11,Liseberg,Sweden,[Archived]  Kaninresan,9
+11,Liseberg,Sweden,[Archived]  Stampbanan,9
+11,Liseberg,Sweden,[Archived]  Uppswinget,9
+11,Liseberg,Sweden,[Archived]  AeroSpin,8
+11,Liseberg,Sweden,[Archived]  Hoppalång,8
+11,Liseberg,Sweden,[Archived]  Radiobilarna,8
+11,Liseberg,Sweden,[Archived]  Turbo,8
+11,Liseberg,Sweden,[Archived]  Virvelvinden,8
+11,Liseberg,Sweden,[Archived]  Cyklonen,7
+11,Liseberg,Sweden,[Archived]  Fisketuren,7
+11,Liseberg,Sweden,[Archived]  Flygis,7
+11,Liseberg,Sweden,[Archived]  Kaffekoppen,7
+11,Liseberg,Sweden,[Archived]  Slänggungan,7
+11,Liseberg,Sweden,[Archived]  Blomsterkarusellen,6
+11,Liseberg,Sweden,[Archived]  Kristallsalongen,6
+11,Liseberg,Sweden,[Archived]  Lilla Lots,6
+11,Liseberg,Sweden,[Archived]  Sagoskogen,6
+11,Liseberg,Sweden,[Archived]  Tuta & Kör,6
+11,Liseberg,Sweden,[Archived]  Ahlgrens gondol,5
+11,Liseberg,Sweden,[Archived]  Barnens paradis,5
+11,Liseberg,Sweden,[Archived]  Bushållplatsen,5
+11,Liseberg,Sweden,[Archived]  Doritos-gondolen,5
+11,Liseberg,Sweden,[Archived]  Flygande elefanter,5
+333,Lotte World,South Korea,Undersea Kingdom,89
+333,Lotte World,South Korea,Kidstoria,88
+333,Lotte World,South Korea,Atlantis,87
+333,Lotte World,South Korea,Children's Story Theater,82
+333,Lotte World,South Korea,Pharaoh’s Fury,81
+333,Lotte World,South Korea,Comet Express,80
+333,Lotte World,South Korea,Balloon Ride,78
+333,Lotte World,South Korea,Flume Ride,74
+333,Lotte World,South Korea,French Revolution,67
+333,Lotte World,South Korea,Bumper Car (Adventure),65
+333,Lotte World,South Korea,The Conquistador,63
+333,Lotte World,South Korea,Gyro Swing,59
+333,Lotte World,South Korea,Kartrider Racing World,59
+333,Lotte World,South Korea,The Adventure of Sindbad,55
+333,Lotte World,South Korea,PUBG World Agent,54
+333,Lotte World,South Korea,Gyro Spin,48
+333,Lotte World,South Korea,Fantasy Dream,45
+333,Lotte World,South Korea,Gyro Drop,44
+333,Lotte World,South Korea,Wild Valley,44
+333,Lotte World,South Korea,Flyventure,42
+333,Lotte World,South Korea,Wild Jungle,40
+333,Lotte World,South Korea,Wild Wing,40
+333,Lotte World,South Korea,World Monorail (Indoor Operation),38
+333,Lotte World,South Korea,Dream Boat,37
+333,Lotte World,South Korea,Stone Express,37
+333,Lotte World,South Korea,Spinning Basket,36
+333,Lotte World,South Korea,Dragons Wild Shooting,34
+333,Lotte World,South Korea,Kids Bumper Car,32
+333,Lotte World,South Korea,Petit Beep Beep,32
+333,Lotte World,South Korea,4D Shooting Theater,31
+333,Lotte World,South Korea,Jumping Fish,31
+333,Lotte World,South Korea,3D Desperados 2,30
+333,Lotte World,South Korea,Across Dark,30
+333,Lotte World,South Korea,Brother Moon and Sister sun,30
+333,Lotte World,South Korea,Camelot Carrousel,30
+333,Lotte World,South Korea,Eureka,30
+333,Lotte World,South Korea,LOTTY train,30
+333,Lotte World,South Korea,Magic Boong Boong Car,30
+333,Lotte World,South Korea,Swing Pang Pang,30
+333,Lotte World,South Korea,Eos Tower,17
+333,Lotte World,South Korea,Arcana Ride,15
+336,Nigloland,France,Circuit de Nigloland,24
+336,Nigloland,France,Noisette Express,23
+336,Nigloland,France,Air Meeting,20
+336,Nigloland,France,GoldMine Train,19
+336,Nigloland,France,Grizzli,18
+336,Nigloland,France,Krampus Expédition,18
+336,Nigloland,France,Manoir Hanté,18
+336,Nigloland,France,Spatiale Experience - Grand-Huit,18
+336,Nigloland,France,Africa Cruise,17
+336,Nigloland,France,Tour des Petits Fantômes,17
+336,Nigloland,France,Alpina Blitz,16
+336,Nigloland,France,Descente en Schlitt',16
+336,Nigloland,France,L'Envol des Papillons,14
+336,Nigloland,France,Ferme d'Antonin,13
+336,Nigloland,France,Zabeilles,13
+336,Nigloland,France,Juke Box,11
+336,Nigloland,France,Maison de Niglo - Rencontre avec les personnages,11
+336,Nigloland,France,Rivière Canadienne,10
+336,Nigloland,France,Rivière des Fées,10
+336,Nigloland,France,Tacots 1900,10
+336,Nigloland,France,Balade des Hérissons,9
+336,Nigloland,France,Grande Roue,9
+336,Nigloland,France,King Of Mississippi,9
+336,Nigloland,France,Apple Flight,8
+336,Nigloland,France,Chevauchée Fantastique,8
+336,Nigloland,France,Donjon de l'Extrême,8
+336,Nigloland,France,Le Voyage en Montgolfières,8
+336,Nigloland,France,Chemin de Fer,7
+336,Nigloland,France,Galion Pirate,7
+336,Nigloland,France,Caravelles de Jacques Cartier,6
+336,Nigloland,France,P’tit Poucet,6
+336,Nigloland,France,Ronde des Canards,6
+336,Nigloland,France,Route 66,6
+336,Nigloland,France,Dinosaures Aventure,5
+128,Ocean Park,Hong Kong,Whirly Bird,13
+128,Ocean Park,Hong Kong,Arctic Blast,9
+128,Ocean Park,Hong Kong,Bumper Blaster,9
+128,Ocean Park,Hong Kong,Rev Booster,8
+128,Ocean Park,Hong Kong,The Grand Aquarium,8
+128,Ocean Park,Hong Kong,The Flash,6
+128,Ocean Park,Hong Kong,Balloons Up-Up-And-Away,5
+128,Ocean Park,Hong Kong,Cable Car (The Summit),5
+128,Ocean Park,Hong Kong,Cable Car (The Waterfront),5
+128,Ocean Park,Hong Kong,Ferris Wheel,5
+128,Ocean Park,Hong Kong,Flying Swing,5
+128,Ocean Park,Hong Kong,Hair Raiser,5
+128,Ocean Park,Hong Kong,Ocean Park Tower,5
+128,Ocean Park,Hong Kong,Sea Life Carousel,5
+128,Ocean Park,Hong Kong,The Rapids,5
+320,PanoraMagique,France,Balloon,8
+49,Paultons Park,England,Miss Rabbit's Helicopter Flight,17
+49,Paultons Park,England,George's Dinosaur Adventure,16
+49,Paultons Park,England,Grampy Rabbit's Sailing Club,15
+49,Paultons Park,England,The Queen's Flying Coach Ride,13
+49,Paultons Park,England,Buffalo Falls,12
+49,Paultons Park,England,Daddy Pig's Car Ride,12
+49,Paultons Park,England,Drakon,12
+49,Paultons Park,England,Flight of the Pterosaur,12
+49,Paultons Park,England,Splash Lagoon,12
+49,Paultons Park,England,Peppa's Big Balloon Ride,11
+49,Paultons Park,England,Raven,11
+49,Paultons Park,England,Windy Castle,10
+49,Paultons Park,England,Al's Auto Academy,9
+49,Paultons Park,England,Cat-O-Pillar Coaster,9
+49,Paultons Park,England,Christmas Grotto,9
+49,Paultons Park,England,Ghostly Manor,9
+49,Paultons Park,England,The Dinosaur Tour Co.,9
+49,Paultons Park,England,Vild Swing,9
+49,Paultons Park,England,Additional Peppa Pig World Characters Meet & Greet,8
+49,Paultons Park,England,Cyclonator,8
+49,Paultons Park,England,Grandpa Pig's Little Train,8
+49,Paultons Park,England,Rio Grande Train Ride,8
+49,Paultons Park,England,The Sky Swinger,8
+49,Paultons Park,England,Trekking Tractors,8
+49,Paultons Park,England,Velociraptor,8
+49,Paultons Park,England,Alive! Dinosaur Encounter,7
+49,Paultons Park,England,Farmyard Flyer,7
+49,Paultons Park,England,Grandpa Pig's Boat Trip,7
+49,Paultons Park,England,Kontiki,7
+49,Paultons Park,England,Storm Chaser,7
+49,Paultons Park,England,Boulder Dash,6
+49,Paultons Park,England,Dino Chase,6
+49,Paultons Park,England,EDGE,6
+49,Paultons Park,England,Pirate Ship,6
+49,Paultons Park,England,Professor Blast's Expedition Express,6
+49,Paultons Park,England,Seal Falls,6
+49,Paultons Park,England,The Victorian Carousel,6
+49,Paultons Park,England,Viking Boats,6
+49,Paultons Park,England,Windmill Towers,6
+49,Paultons Park,England,Digger Ride,5
+49,Paultons Park,England,Indoor Play Area,5
+49,Paultons Park,England,Teacup Ride,5
+56,Phantasialand,Germany,Taron,35
+56,Phantasialand,Germany,F.L.Y.,31
+56,Phantasialand,Germany,River Quest,26
+56,Phantasialand,Germany,Crazy Bats,25
+56,Phantasialand,Germany,Winja‘s Fear,21
+56,Phantasialand,Germany,Winja‘s Force,21
+56,Phantasialand,Germany,Black Mamba,20
+56,Phantasialand,Germany,Colorado Adventure,20
+56,Phantasialand,Germany,Maus au Chocolat,18
+56,Phantasialand,Germany,Raik,18
+56,Phantasialand,Germany,Chiapas - DIE Wasserbahn,17
+56,Phantasialand,Germany,Wakobato,14
+56,Phantasialand,Germany,Das verrückte Hotel Tartüff,13
+56,Phantasialand,Germany,Mystery Castle,12
+56,Phantasialand,Germany,Talocan,11
+56,Phantasialand,Germany,Feng Ju Palace,10
+56,Phantasialand,Germany,Wellenflug,9
+56,Phantasialand,Germany,Tikal,8
+56,Phantasialand,Germany,Würmling Express,8
+56,Phantasialand,Germany,Berliner Eislaufen,7
+56,Phantasialand,Germany,Ice skate hire,7
+56,Phantasialand,Germany,Wözl‘s Wassertreter,7
+56,Phantasialand,Germany,Deep in Africa – Adventure Trail,6
+56,Phantasialand,Germany,Avoras,5
+56,Phantasialand,Germany,Bolles Flugschule,5
+56,Phantasialand,Germany,Bolles Riesenrad,5
+56,Phantasialand,Germany,Bumper Klumpen,5
+56,Phantasialand,Germany,Der lustige Papagei,5
+56,Phantasialand,Germany,Die fröhliche Bienchenjagd,5
+56,Phantasialand,Germany,Geister Rikscha,5
+56,Phantasialand,Germany,Pferdekarussell,5
+56,Phantasialand,Germany,Tittle Tattle Tree,5
+56,Phantasialand,Germany,Wirtl‘s Taubenturm,5
+56,Phantasialand,Germany,Wözl‘s Duck Washer,5
+56,Phantasialand,Germany,Wupi‘s Wabi Wipper,5
+305,Toverland,Netherlands,Booster Bike,17
+305,Toverland,Netherlands,Expedition Zork,17
+305,Toverland,Netherlands,Pixarus,14
+305,Toverland,Netherlands,Djengu River,13
+305,Toverland,Netherlands,Troy,12
+305,Toverland,Netherlands,Dwervelwind,11
+305,Toverland,Netherlands,Fēnix,10
+305,Toverland,Netherlands,Drakenslangen,8
+305,Toverland,Netherlands,Dragonwatch,7
+305,Toverland,Netherlands,Merlin's Quest,7
+305,Toverland,Netherlands,Toos-Express,7
+305,Toverland,Netherlands,Garden Tour,6
+305,Toverland,Netherlands,Jumping Juna,6
+305,Toverland,Netherlands,Villa Fiasko,6
+305,Toverland,Netherlands,Alpenrutsche,5
+305,Toverland,Netherlands,Coco Bolo,5
+305,Toverland,Netherlands,Djinn,5
+305,Toverland,Netherlands,Karussell,5
+305,Toverland,Netherlands,Kletterabenteuer,5
+305,Toverland,Netherlands,Klokhuis,5
+305,Toverland,Netherlands,Morrels Truckjes,5
+305,Toverland,Netherlands,Paarden van Ithaka,5
+305,Toverland,Netherlands,Scorpios,5
+305,Toverland,Netherlands,Theekopjes,5
+305,Toverland,Netherlands,Tolly Molly,5
+305,Toverland,Netherlands,Villa Toverhoed,5
+305,Toverland,Netherlands,Vliegend Tapijt,5
+305,Toverland,Netherlands,Wirbelbaum,5
+304,Vulcania,France,[Archived]  Mission Vulcania : Opération sauvetage,14
+304,Vulcania,France,[Archived]  Regards sur les volcans,14
+304,Vulcania,France,[Archived]  Réveil des Géants d’Auvergne,9
+304,Vulcania,France,[Archived]  Abyss explorer,7
+304,Vulcania,France,[Archived]  Namazu,7
+304,Vulcania,France,[Archived]  Volcans sacrés,7
+304,Vulcania,France,[Archived]  Dragon Ride 2,6
+304,Vulcania,France,[Archived]  Premier Envol,6
+304,Vulcania,France,[Archived]  Terre en Colère,6
+324,Adventureland Resort,United States,Monster,26
+324,Adventureland Resort,United States,The Underground,22
+324,Adventureland Resort,United States,Flying Viking,18
+324,Adventureland Resort,United States,Phoenix,18
+324,Adventureland Resort,United States,Space Shot,15
+324,Adventureland Resort,United States,Dragon Slayer,11
+324,Adventureland Resort,United States,Spell Keeper,10
+324,Adventureland Resort,United States,Storm Chaser,8
+311,Bobbejaanland,Belgium,Dreamcatcher,21
+311,Bobbejaanland,Belgium,Fury,21
+311,Bobbejaanland,Belgium,Naga Bay,21
+311,Bobbejaanland,Belgium,Revolution,18
+311,Bobbejaanland,Belgium,Terra Magma,18
+311,Bobbejaanland,Belgium,Typhoon,18
+311,Bobbejaanland,Belgium,Wild Water Slide,16
+311,Bobbejaanland,Belgium,Bob Express,14
+311,Bobbejaanland,Belgium,Speedy Bob,14
+311,Bobbejaanland,Belgium,Next of Kin,13
+311,Bobbejaanland,Belgium,Oki Doki,12
+311,Bobbejaanland,Belgium,El Rio,11
+311,Bobbejaanland,Belgium,The El Paso Special,9
+311,Bobbejaanland,Belgium,Sledge Hammer,6
+311,Bobbejaanland,Belgium,Kettingmolen,5
+311,Bobbejaanland,Belgium,King Kong,5
+311,Bobbejaanland,Belgium,Reuzenrad,5
+312,Kennywood,United States,Exterminator,39
+312,Kennywood,United States,Raging Rapids,31
+312,Kennywood,United States,Steel Curtain,31
+312,Kennywood,United States,Black Widow,23
+312,Kennywood,United States,Jack Rabbit,21
+312,Kennywood,United States,Phantom's Revenge,21
+312,Kennywood,United States,Old Mill,18
+312,Kennywood,United States,Racer,18
+312,Kennywood,United States,Ghostwood Estate: Open House,17
+312,Kennywood,United States,Sky Rocket,17
+312,Kennywood,United States,Gingerbread Express,14
+312,Kennywood,United States,Spinvasion,12
+312,Kennywood,United States,Thunderbolt,12
+312,Kennywood,United States,Turtle,12
+312,Kennywood,United States,Kangaroo,11
+312,Kennywood,United States,Noah’s Ark,11
+312,Kennywood,United States,Rudolph the Red-Nosed Reindeer Experience,10
+312,Kennywood,United States,Aero 360,8
+312,Kennywood,United States,SwingShot,8
+313,Lake Compounce,United States,[Archived]  North Pole Express,26
+313,Lake Compounce,United States,[Archived]  Wildcat,26
+313,Lake Compounce,United States,[Archived]  Project Nightmare,24
+313,Lake Compounce,United States,[Archived]  Boulder Dash,23
+313,Lake Compounce,United States,[Archived]  mAlice in Wonderland,21
+313,Lake Compounce,United States,[Archived]  Ghost Hunt,19
+313,Lake Compounce,United States,[Archived]  Venus Vortex,19
+313,Lake Compounce,United States,[Archived]  Bloodcraft,18
+313,Lake Compounce,United States,[Archived]  Sawmill Plunge,18
+313,Lake Compounce,United States,[Archived]  Malignant,17
+313,Lake Compounce,United States,[Archived]  MediEvil,17
+313,Lake Compounce,United States,[Archived]  Rev-O-Lution,14
+313,Lake Compounce,United States,[Archived]  Thunder Rapids,14
+313,Lake Compounce,United States,[Archived]  Phobia Phear Coaster,11
+313,Lake Compounce,United States,[Archived]  Riptide Racer,10
+313,Lake Compounce,United States,[Archived]  Storm Surge,10
+313,Lake Compounce,United States,[Archived]  Zoomerang,10
+313,Lake Compounce,United States,[Archived]  Croc-O-Nile,9
+310,Movie Park Germany,Germany,Van Helsing’s Factory,26
+310,Movie Park Germany,Germany,Movie Park Studio Tour,20
+310,Movie Park Germany,Germany,Star Trek™: Operation Enterprise,20
+310,Movie Park Germany,Germany,The Bandit,20
+310,Movie Park Germany,Germany,​Dora’s Big River Adventure,18
+310,Movie Park Germany,Germany,Iron Claw,17
+310,Movie Park Germany,Germany,Time Riders,17
+310,Movie Park Germany,Germany,​Ghost Chasers,16
+310,Movie Park Germany,Germany,The Lost Temple,16
+310,Movie Park Germany,Germany,​Excalibur - Secrets of the Dark Forest,15
+310,Movie Park Germany,Germany,​Area 51 - Top Secret,14
+310,Movie Park Germany,Germany,​Backyardigans Mission to Mars,13
+310,Movie Park Germany,Germany,​Jimmy Neutron Atomic Flyer,13
+310,Movie Park Germany,Germany,​Avatar Air Glider,11
+310,Movie Park Germany,Germany,​Splat-O-Sphere,11
+310,Movie Park Germany,Germany,​Crazy Surfer,9
+310,Movie Park Germany,Germany,​NYC Transformer,9
+310,Movie Park Germany,Germany,​PAW Patrol Adventure Tour,8
+310,Movie Park Germany,Germany,​SpongeBob Splash Bash,8
+310,Movie Park Germany,Germany,The ​High Fall,8
+310,Movie Park Germany,Germany,Journey to the Forbidden Chamber,7
+310,Movie Park Germany,Germany,​Santa Monica Wheel,7
+310,Movie Park Germany,Germany,A Quiet Place,6
+310,Movie Park Germany,Germany,​Side-Kick,6
+310,Movie Park Germany,Germany,​Skye's High Flyer,6
+310,Movie Park Germany,Germany,​Zuma's Zoomers,6
+310,Movie Park Germany,Germany,​Fairy World Spin,5
+310,Movie Park Germany,Germany,​Pier Side Carousel,5
+310,Movie Park Germany,Germany,​Rescue 112,5
+310,Movie Park Germany,Germany,​Sea Swing,5
+310,Movie Park Germany,Germany,​Stormy Cruise,5
+321,Parque de Atracciones Madrid,Spain,Abismo,37
+321,Parque de Atracciones Madrid,Spain,Vértigo,37
+321,Parque de Atracciones Madrid,Spain,Tarántula,31
+321,Parque de Atracciones Madrid,Spain,TNT - Tren de la Mina,27
+321,Parque de Atracciones Madrid,Spain,Patrulla Canina,24
+321,Parque de Atracciones Madrid,Spain,Tornado,22
+321,Parque de Atracciones Madrid,Spain,Los Rápidos,21
+321,Parque de Atracciones Madrid,Spain,Magneto de Jimmy Neutron,21
+321,Parque de Atracciones Madrid,Spain,Lanzadera,20
+321,Parque de Atracciones Madrid,Spain,Los Fiordos,19
+321,Parque de Atracciones Madrid,Spain,Hero Spin,17
+321,Parque de Atracciones Madrid,Spain,La Jungla,17
+321,Parque de Atracciones Madrid,Spain,Star Flyer,17
+321,Parque de Atracciones Madrid,Spain,Aserradero,14
+321,Parque de Atracciones Madrid,Spain,Padrinos Voladores,11
+321,Parque de Atracciones Madrid,Spain,La Aventura de Dora,9
+321,Parque de Atracciones Madrid,Spain,Tifón,9
+321,Parque de Atracciones Madrid,Spain,La Máquina,7
+321,Parque de Atracciones Madrid,Spain,Cazamedusas de Patricio,6
+321,Parque de Atracciones Madrid,Spain,Nickelodeon Express,6
+321,Parque de Atracciones Madrid,Spain,Rotor,6
+321,Parque de Atracciones Madrid,Spain,Sillas Voladoras,6
+321,Parque de Atracciones Madrid,Spain,Splash Bash,6
+321,Parque de Atracciones Madrid,Spain,Top Spin,6
+321,Parque de Atracciones Madrid,Spain,Tiovivo,5
+298,Parque Warner Madrid,Spain,EL TALLER DE PAPÁ NOEL,41
+298,Parque Warner Madrid,Spain,NEW 2027,40
+298,Parque Warner Madrid,Spain,BATMAN GOTHAM CITY ESCAPE,27
+298,Parque Warner Madrid,Spain,LA AVENTURA DE SCOOBY-DOO,27
+298,Parque Warner Madrid,Spain,RÁPIDOS ACME,24
+298,Parque Warner Madrid,Spain,COASTER EXPRESS,20
+298,Parque Warner Madrid,Spain,RÍO BRAVO,19
+298,Parque Warner Madrid,Spain,SUPERMAN LA ATRACCIÓN DE ACERO,19
+298,Parque Warner Madrid,Spain,CORRECAMINOS BIP BIP,18
+298,Parque Warner Madrid,Spain,LOS REYES MAGOS,18
+298,Parque Warner Madrid,Spain,[HSN] THE HUNT CLUB,15
+298,Parque Warner Madrid,Spain,EXPEDIENTES WARREN,15
+298,Parque Warner Madrid,Spain,TOM & JERRY PICNIC EN EL PARQUE,15
+298,Parque Warner Madrid,Spain,LA VENGANZA DEL ENIGMA,14
+298,Parque Warner Madrid,Spain,SHADOWS OF ARKHAM,14
+298,Parque Warner Madrid,Spain,THE JOKER COCHES DE CHOQUE,14
+298,Parque Warner Madrid,Spain,IT EXPERIENCE,13
+298,Parque Warner Madrid,Spain,CATARATAS SALVAJES,12
+298,Parque Warner Madrid,Spain,HOTEL EMBRUJADO,12
+298,Parque Warner Madrid,Spain,OSO YOGUI,12
+298,Parque Warner Madrid,Spain,STUNT FALL,12
+298,Parque Warner Madrid,Spain,CINE TOUR,11
+298,Parque Warner Madrid,Spain,LA MONJA,11
+298,Parque Warner Madrid,Spain,MR. FREEZE FÁBRICA DE HIELO,10
+298,Parque Warner Madrid,Spain,ACADEMIA DE PILOTOS BABY LOONEY TUNES,9
+298,Parque Warner Madrid,Spain,LA CAPTURA DE GOSSAMER,9
+298,Parque Warner Madrid,Spain,LOS CARROS DE LA MINA,8
+298,Parque Warner Madrid,Spain,CARTOON CAROUSEL,7
+298,Parque Warner Madrid,Spain,LOONEY TUNES CORREO AÉREO,7
+298,Parque Warner Madrid,Spain,CRIME ALLEY: NIGHT OF CHAOS,6
+298,Parque Warner Madrid,Spain,Escuela de Conducción Yabba-Dabba-Doo,6
+298,Parque Warner Madrid,Spain,LEX LUTHOR INVERTATRON,6
+298,Parque Warner Madrid,Spain,A TODA MÁQUINA,5
+298,Parque Warner Madrid,Spain,Convoy de Camiones,5
+298,Parque Warner Madrid,Spain,Emergencias Pato Lucas,5
+298,Parque Warner Madrid,Spain,He Visto un Lindo Gatito,5
+298,Parque Warner Madrid,Spain,Marvin el Marciano Cohetes Espaciales,5
+298,Parque Warner Madrid,Spain,Pato Lucas Coches Locos,5
+298,Parque Warner Madrid,Spain,Piolín y Silvestre Paseo en Autobús,5
+298,Parque Warner Madrid,Spain,Scooby-Doo's Tea Party Mistery,5
+298,Parque Warner Madrid,Spain,Wile E. Coyote Zona de Explosión,5
+54,Plopsaland Belgium,Belgium,Plop's Woods,22
+54,Plopsaland Belgium,Belgium,Heidi The Ride,21
+54,Plopsaland Belgium,Belgium,The Dancing Fountains,17
+54,Plopsaland Belgium,Belgium,DinoSplash,16
+54,Plopsaland Belgium,Belgium,K3 Roller Skater,16
+54,Plopsaland Belgium,Belgium,SuperSplash,14
+54,Plopsaland Belgium,Belgium,The Ride to Happiness by Tomorrowland,14
+54,Plopsaland Belgium,Belgium,Anubis The Ride,13
+54,Plopsaland Belgium,Belgium,Bumba's World Trip,11
+54,Plopsaland Belgium,Belgium,Draconis,11
+54,Plopsaland Belgium,Belgium,#LikeMe Coaster,10
+54,Plopsaland Belgium,Belgium,The Big Wave,10
+54,Plopsaland Belgium,Belgium,Wickie The Battle,10
+54,Plopsaland Belgium,Belgium,Balloon Race,9
+54,Plopsaland Belgium,Belgium,Merry-go-Round,9
+54,Plopsaland Belgium,Belgium,Nachtwacht-Flyer,9
+54,Plopsaland Belgium,Belgium,The Flowery Merry-go-Round,9
+54,Plopsaland Belgium,Belgium,The Frogs,9
+54,Plopsaland Belgium,Belgium,The Rabbits,9
+54,Plopsaland Belgium,Belgium,Mega Mindy Jet-ski,8
+54,Plopsaland Belgium,Belgium,Storm At Sea,8
+54,Plopsaland Belgium,Belgium,The Coffee Cups,8
+54,Plopsaland Belgium,Belgium,The Flying Bikes,8
+54,Plopsaland Belgium,Belgium,Vic's Whirlwind,8
+54,Plopsaland Belgium,Belgium,Bumballoon,7
+54,Plopsaland Belgium,Belgium,Safari,7
+54,Plopsaland Belgium,Belgium,The Bumper Cars,7
+54,Plopsaland Belgium,Belgium,The Ducks,7
+54,Plopsaland Belgium,Belgium,The Swinging Tree,7
+54,Plopsaland Belgium,Belgium,The Tractors,7
+54,Plopsaland Belgium,Belgium,The Water Lilies,7
+54,Plopsaland Belgium,Belgium,Wienerwalz,7
+54,Plopsaland Belgium,Belgium,The Animal Carousel,6
+54,Plopsaland Belgium,Belgium,The Crazy Bus,6
+54,Plopsaland Belgium,Belgium,The Falling Tower,6
+54,Plopsaland Belgium,Belgium,The Pedal Boats,6
+54,Plopsaland Belgium,Belgium,The Spider's Web,6
+54,Plopsaland Belgium,Belgium,The Traffic Park,6
+54,Plopsaland Belgium,Belgium,Tik Tak,6
+54,Plopsaland Belgium,Belgium,The Chute,5
+54,Plopsaland Belgium,Belgium,The Pirate Ship,5
+54,Plopsaland Belgium,Belgium,The Animal Farm,4
+54,Plopsaland Belgium,Belgium,The Ball Bath,4
+54,Plopsaland Belgium,Belgium,Big's Garden,3
+54,Plopsaland Belgium,Belgium,Plop's Garden,3
+54,Plopsaland Belgium,Belgium,The Big & Betsy Farm,3
+54,Plopsaland Belgium,Belgium,The Climbing Tree,3
+54,Plopsaland Belgium,Belgium,The Raft,3
+54,Plopsaland Belgium,Belgium,Bumba's Playground,2
+54,Plopsaland Belgium,Belgium,The Suspension Bridge,2
+54,Plopsaland Belgium,Belgium,Tumbi's Ball Pool,2
+54,Plopsaland Belgium,Belgium,Willy's Playground,2
+54,Plopsaland Belgium,Belgium,Poppa's Climbing Tower,1
+54,Plopsaland Belgium,Belgium,The Bucket,1
+302,Plopsaland Deutschland,Germany,Wickie Playground,28
+302,Plopsaland Deutschland,Germany,Wickie Splash,19
+302,Plopsaland Deutschland,Germany,100% Wolf – The family roller coaster,12
+302,Plopsaland Deutschland,Germany,The Big Wave,11
+302,Plopsaland Deutschland,Germany,bigFM Expedition GeForce,9
+302,Plopsaland Deutschland,Germany,Flower Tower,8
+302,Plopsaland Deutschland,Germany,Sky Fly,8
+302,Plopsaland Deutschland,Germany,Tabaluga’s Rollercoaster,7
+302,Plopsaland Deutschland,Germany,Beach Rescue,6
+302,Plopsaland Deutschland,Germany,Flip the Grasshopper,6
+302,Plopsaland Deutschland,Germany,Free Fall Tower,6
+302,Plopsaland Deutschland,Germany,Maya’s Flower Mill,6
+302,Plopsaland Deutschland,Germany,DinoSplash,5
+302,Plopsaland Deutschland,Germany,Mia’s Elf Flight,5
+302,Plopsaland Deutschland,Germany,Splash Battle,5
+302,Plopsaland Deutschland,Germany,Lighthouse Tower,4
+302,Plopsaland Deutschland,Germany,Bee Whirl,3
+302,Plopsaland Deutschland,Germany,Blinky's Soapboxes,3
+302,Plopsaland Deutschland,Germany,Butterfly Flight,3
+302,Plopsaland Deutschland,Germany,Lara's Ladybug Flight,3
+302,Plopsaland Deutschland,Germany,Sky Scream,3
+302,Plopsaland Deutschland,Germany,The Swinging Tree,3
+302,Plopsaland Deutschland,Germany,Wellenflug,3
+302,Plopsaland Deutschland,Germany,Willy's Raft Circuit,3
+302,Plopsaland Deutschland,Germany,Blinky's Outback Expedition,2
+302,Plopsaland Deutschland,Germany,Red Baron,2
+302,Plopsaland Deutschland,Germany,The Frogs,2
+302,Plopsaland Deutschland,Germany,The Smurfs' Adventure,2
+302,Plopsaland Deutschland,Germany,Balloon Race,1
+302,Plopsaland Deutschland,Germany,Farm Carousel,1
+302,Plopsaland Deutschland,Germany,Greenville Bus,1
+302,Plopsaland Deutschland,Germany,Historical Carousel,1
+302,Plopsaland Deutschland,Germany,Mini-Cars,1
+302,Plopsaland Deutschland,Germany,The Fishing Boats,1
+277,Ferrari Land,Spain,Ferrari Land Gallery,57
+277,Ferrari Land,Spain,Red Force,55
+277,Ferrari Land,Spain,Flying Dreams,41
+277,Ferrari Land,Spain,Maranello Grand Race,38
+277,Ferrari Land,Spain,Thrill Towers,31
+277,Ferrari Land,Spain,Racing Legends,24
+277,Ferrari Land,Spain,Kid's Tower,14
+277,Ferrari Land,Spain,Crazy Pistons,13
+277,Ferrari Land,Spain,Junior Championship,12
+277,Ferrari Land,Spain,Junior Red Force,12
+277,Ferrari Land,Spain,Champions Race,11
+277,Ferrari Land,Spain,Flying Race,9
+19,PortAventura Park,Spain,Uncharted,68
+19,PortAventura Park,Spain,Furius Baco,51
+19,PortAventura Park,Spain,Shambhala,39
+19,PortAventura Park,Spain,Hurakan Condor,37
+19,PortAventura Park,Spain,Silver River Flume,36
+19,PortAventura Park,Spain,Dragon Khan,34
+19,PortAventura Park,Spain,Stampida,34
+19,PortAventura Park,Spain,Tutuki Splash,32
+19,PortAventura Park,Spain,Templo del Fuego,31
+19,PortAventura Park,Spain,Street Mission,28
+19,PortAventura Park,Spain,Tomahawk,26
+19,PortAventura Park,Spain,El Diablo - Tren De La Mina,25
+19,PortAventura Park,Spain,Grand Canyon Rapids,24
+19,PortAventura Park,Spain,Coco Piloto,18
+19,PortAventura Park,Spain,Tami - Tami,16
+19,PortAventura Park,Spain,Angkor,15
+19,PortAventura Park,Spain,El Secreto de los Mayas,13
+19,PortAventura Park,Spain,Magic Fish,13
+19,PortAventura Park,Spain,La Granja de Elmo,12
+19,PortAventura Park,Spain,Makamanu Summit,12
+19,PortAventura Park,Spain,Armadillos,11
+19,PortAventura Park,Spain,Crazy Barrels,11
+19,PortAventura Park,Spain,Mariposas Saltarinas,11
+19,PortAventura Park,Spain,Wild Buffalos,11
+19,PortAventura Park,Spain,El Salto de Blas,10
+19,PortAventura Park,Spain,Kontiki,10
+19,PortAventura Park,Spain,Serpiente Emplumada,10
+19,PortAventura Park,Spain,Kiddie Balloons,9
+19,PortAventura Park,Spain,Kiddie Kities,9
+19,PortAventura Park,Spain,VolPaiute,9
+19,PortAventura Park,Spain,Buffalo Rodeo,8
+19,PortAventura Park,Spain,Canoes,8
+19,PortAventura Park,Spain,Cobra imperial,7
+19,PortAventura Park,Spain,Los Potrillos,7
+19,PortAventura Park,Spain,Tea Cups,7
+19,PortAventura Park,Spain,Waikiki,7
+19,PortAventura Park,Spain,Yucatán,7
+19,PortAventura Park,Spain,Carousel,6
+19,PortAventura Park,Spain,Kiddie Dragons,6
+329,Caribbean Bay,South Korea,Wild Blaster,82
+329,Caribbean Bay,South Korea,Mega Storm,68
+329,Caribbean Bay,South Korea,Tower Boomerango,66
+329,Caribbean Bay,South Korea,Tube Ride,53
+329,Caribbean Bay,South Korea,Water Bobsleigh,51
+329,Caribbean Bay,South Korea,Tower Raft,49
+329,Caribbean Bay,South Korea,Quick Ride Tube,37
+329,Caribbean Bay,South Korea,Aqualoop,30
+329,Caribbean Bay,South Korea,Surfing Ride,27
+329,Caribbean Bay,South Korea,Pool Side Slide,22
+329,Caribbean Bay,South Korea,Quick Ride Body,14
+125,Everland,South Korea,Safari World :The Wild,53
+125,Everland,South Korea,monimo-RUSH,52
+125,Everland,South Korea,Thunder Falls,35
+125,Everland,South Korea,Amazon Express,34
+125,Everland,South Korea,Rolling X-Train,27
+125,Everland,South Korea,Space Tour (4D Attraction),26
+125,Everland,South Korea,Panda World,24
+125,Everland,South Korea,Panda 2nd House,23
+125,Everland,South Korea,Bumper Car,21
+125,Everland,South Korea,Dragon Coaster,21
+125,Everland,South Korea,Let’s Twist,21
+125,Everland,South Korea,Peter Pan,21
+125,Everland,South Korea,Hurricane,20
+125,Everland,South Korea,Shooting Ghost,18
+125,Everland,South Korea,Double Rock Spin,16
+125,Everland,South Korea,Racing Coaster,16
+125,Everland,South Korea,Sky Way(Bottom),16
+125,Everland,South Korea,Festival train,15
+125,Everland,South Korea,Flying Elephant,15
+125,Everland,South Korea,Magic Swing,15
+125,Everland,South Korea,Royal Jubilee Carousel,15
+125,Everland,South Korea,Columbus Adventure,14
+125,Everland,South Korea,Human Sky(Top),14
+125,Everland,South Korea,Sky Cruise(Bottom),14
+125,Everland,South Korea,Championship Rodeo,13
+125,Everland,South Korea,Flash Pang Pang,13
+125,Everland,South Korea,Boong Boong Car,11
+125,Everland,South Korea,Human Sky(Bottom),11
+125,Everland,South Korea,Lenny's Magic School,11
+125,Everland,South Korea,Sky Cruise(Top),11
+125,Everland,South Korea,Sky Dancing,11
+125,Everland,South Korea,Top Jet,11
+125,Everland,South Korea,Wild Savanna Expedition,11
+125,Everland,South Korea,Flying Rescue,10
+125,Everland,South Korea,Kingdom of Cars,10
+125,Everland,South Korea,Lily Dance,10
+125,Everland,South Korea,Magic Cookie House,10
+125,Everland,South Korea,Robot Car,10
+125,Everland,South Korea,Sky Way(Top),10
+94,Aquatica Orlando,United States,[Archived]  Walhalla Wave,13
+94,Aquatica Orlando,United States,[Archived]  KareKare Curl,12
+94,Aquatica Orlando,United States,[Archived]  Riptide Race,12
+94,Aquatica Orlando,United States,[Archived]  Ihu's Breakaway Falls,10
+94,Aquatica Orlando,United States,[Archived]  Taumata Racer,10
+306,Aquatica San Antonio,United States,[Archived]  Stingray Falls,21
+306,Aquatica San Antonio,United States,[Archived]  Taumata Racer,9
+24,Busch Gardens Tampa,United States,Skyride (Egypt Station),57
+24,Busch Gardens Tampa,United States,Skyride (Jungala Station),40
+24,Busch Gardens Tampa,United States,Cheetah Hunt,37
+24,Busch Gardens Tampa,United States,Cobra's Curse,31
+24,Busch Gardens Tampa,United States,Iron Gwazi,29
+24,Busch Gardens Tampa,United States,Serengeti Express (Nairobi Station),29
+24,Busch Gardens Tampa,United States,Ubanga-Banga Bumper Cars,26
+24,Busch Gardens Tampa,United States,Congo River Rapids,21
+24,Busch Gardens Tampa,United States,Grand Caravan Carousel,18
+24,Busch Gardens Tampa,United States,Phoenix Rising,17
+24,Busch Gardens Tampa,United States,SheiKra,17
+24,Busch Gardens Tampa,United States,Tigris,16
+24,Busch Gardens Tampa,United States,Montu,14
+24,Busch Gardens Tampa,United States,Serengeti Flyer,14
+24,Busch Gardens Tampa,United States,Falcon's Fury,12
+24,Busch Gardens Tampa,United States,Air Grover,6
+24,Busch Gardens Tampa,United States,Holly Jolly™ Express,6
+24,Busch Gardens Tampa,United States,Big Bird's Whirly Birdie,5
+24,Busch Gardens Tampa,United States,Elmo's Safari Go-Round,5
+24,Busch Gardens Tampa,United States,Gwazi Gliders,5
+24,Busch Gardens Tampa,United States,Snuffy's Elephant Romp,5
+24,Busch Gardens Tampa,United States,The Count's Zambezi Rally,5
+24,Busch Gardens Tampa,United States,Zoe-Patra's Hippos of the Nile,5
+23,Busch Gardens Williamsburg,United States,Skyride (England Station),137
+23,Busch Gardens Williamsburg,United States,Skyride (France Station),137
+23,Busch Gardens Williamsburg,United States,Skyride (Germany Station),137
+23,Busch Gardens Williamsburg,United States,Le Catapult,72
+23,Busch Gardens Williamsburg,United States,The Big Bad Wolf: The Wolf’s Revenge,67
+23,Busch Gardens Williamsburg,United States,DarKoaster®,39
+23,Busch Gardens Williamsburg,United States,Pantheon,36
+23,Busch Gardens Williamsburg,United States,Verbolten: Forbidden Turn,21
+23,Busch Gardens Williamsburg,United States,Griffon,16
+23,Busch Gardens Williamsburg,United States,InvadR,14
+23,Busch Gardens Williamsburg,United States,Loch Ness Monster: The Legend Lives On,14
+23,Busch Gardens Williamsburg,United States,Alpengeist,12
+23,Busch Gardens Williamsburg,United States,Tempesto,12
+23,Busch Gardens Williamsburg,United States,Finnegan's Flyer,11
+23,Busch Gardens Williamsburg,United States,Apollo's Chariot,10
+23,Busch Gardens Williamsburg,United States,The Battering Ram,7
+21,Seaworld Orlando,United States,ALL NEW! Expedition Odyssey Fire & Ice,35
+21,Seaworld Orlando,United States,Penguin Trek,33
+21,Seaworld Orlando,United States,Infinity Falls®,28
+21,Seaworld Orlando,United States,Pipeline: The Surf Coaster,26
+21,Seaworld Orlando,United States,Ice Breaker,22
+21,Seaworld Orlando,United States,Journey to Atlantis,21
+21,Seaworld Orlando,United States,Manta,18
+21,Seaworld Orlando,United States,Mako®,13
+21,Seaworld Orlando,United States,Sky Tower,13
+21,Seaworld Orlando,United States,Sunny Day Carousel,12
+21,Seaworld Orlando,United States,Kraken®,10
+21,Seaworld Orlando,United States,Abby's Flower Tower,9
+21,Seaworld Orlando,United States,Elmo's Choo Choo Train,9
+21,Seaworld Orlando,United States,Super Grover's Box Car Derby,9
+21,Seaworld Orlando,United States,Cookie Drop,8
+21,Seaworld Orlando,United States,Flamingo Paddle Boats,8
+21,Seaworld Orlando,United States,Slimey's Slider,8
+22,Seaworld San Antonio,United States,Rio Loco,27
+22,Seaworld San Antonio,United States,Spinning Reef,16
+22,Seaworld San Antonio,United States,Journey to Atlantis,15
+22,Seaworld San Antonio,United States,Wave Breaker,14
+22,Seaworld San Antonio,United States,Dolphin Dive,13
+22,Seaworld San Antonio,United States,Texas Stingray,10
+22,Seaworld San Antonio,United States,Tidal Surge,10
+22,Seaworld San Antonio,United States,Great White,8
+22,Seaworld San Antonio,United States,Steel Eel,7
+22,Seaworld San Antonio,United States,Riptide Rescue,6
+22,Seaworld San Antonio,United States,Sea Swinger,6
+20,Seaworld San Diego,United States,Shipwreck Rapids,23
+20,Seaworld San Diego,United States,Arctic Rescue,22
+20,Seaworld San Diego,United States,Journey to Atlantis,21
+20,Seaworld San Diego,United States,Manta,19
+20,Seaworld San Diego,United States,Electric Eel,16
+20,Seaworld San Diego,United States,Tentacle Twirl,14
+20,Seaworld San Diego,United States,Bayside Skyride,13
+20,Seaworld San Diego,United States,Emperor,12
+20,Seaworld San Diego,United States,SkyTower,10
+20,Seaworld San Diego,United States,Octarock,8
+20,Seaworld San Diego,United States,Rescue Riders,8
+20,Seaworld San Diego,United States,Sea Dragon Drop,7
+20,Seaworld San Diego,United States,Rescue Rafter,6
+20,Seaworld San Diego,United States,Tidepool Twist,6
+29,Sesame Place,United States,Captain Cookie's High C's Adventure,7
+29,Sesame Place,United States,Elmo's Cloud Chaser,7
+29,Sesame Place,United States,Flyin' Fish,6
+29,Sesame Place,United States,Monster Mix-Up,6
+29,Sesame Place,United States,Oscar's Rotten Rusty Rockets,6
+29,Sesame Place,United States,Sunny Day Carousel,6
+29,Sesame Place,United States,Vapor Trail Coaster,6
+29,Sesame Place,United States,123 Playground,5
+29,Sesame Place,United States,Big Bird's Tour Bus,5
+282,Frontier City,United States,Renegade Rapids,15
+282,Frontier City,United States,Silver Bullet,13
+282,Frontier City,United States,Gunslinger,12
+282,Frontier City,United States,Steel Lasso,12
+282,Frontier City,United States,Wildcat,12
+282,Frontier City,United States,Grand Centennial Ferris Wheel,11
+282,Frontier City,United States,Mystery River Log Flume,11
+282,Frontier City,United States,Diamondback,10
+282,Frontier City,United States,Rolling Thunder,10
+282,Frontier City,United States,Quick Draw,8
+282,Frontier City,United States,Sidewinder,8
+282,Frontier City,United States,Winged Warrior,8
+282,Frontier City,United States,Prairie Schooner,7
+282,Frontier City,United States,Tornado,7
+282,Frontier City,United States,Frankie's Mine Train,6
+282,Frontier City,United States,Rodeo Round Up,6
+282,Frontier City,United States,Tin Lizzy's,6
+282,Frontier City,United States,Billy's Frog Hopper,5
+282,Frontier City,United States,Bubba's Honey Swings,5
+282,Frontier City,United States,Casino,5
+282,Frontier City,United States,Grand Carousel,5
+282,Frontier City,United States,Rocky's Ranger Planes,5
+282,Frontier City,United States,Soaring Eagle,5
+282,Frontier City,United States,Tina's Tea Cup Twirl,5
+45,Great Escape,United States,[Archived]  Alpine Bobsled,46
+45,Great Escape,United States,[Archived]  Swan Boats,29
+45,Great Escape,United States,[Archived]  Adirondack Outlaw,24
+45,Great Escape,United States,[Archived]  Desperado Plunge,21
+45,Great Escape,United States,[Archived]  The Bobcat,21
+45,Great Escape,United States,[Archived]  Raging River,19
+45,Great Escape,United States,[Archived]  Thunder Alley,19
+45,Great Escape,United States,[Archived]  Blizzard,18
+45,Great Escape,United States,[Archived]  Storytown Train,17
+45,Great Escape,United States,[Archived]  Canyon Blaster,14
+45,Great Escape,United States,[Archived]  Boomerang,13
+45,Great Escape,United States,[Archived]  Screamin' Eagles,13
+45,Great Escape,United States,[Archived]  Sky Ride,12
+45,Great Escape,United States,[Archived]  Flashback,11
+45,Great Escape,United States,[Archived]  Comet,10
+45,Great Escape,United States,[Archived]  Extreme Supernova,10
+45,Great Escape,United States,[Archived]  Greezed Lightnin',10
+45,Great Escape,United States,[Archived]  Pandemonium,10
+45,Great Escape,United States,[Archived]  Sasquatch,10
+45,Great Escape,United States,[Archived]  Marshal's Stampede Indoor Bumper Cars,7
+45,Great Escape,United States,[Archived]  Balloon Race,6
+45,Great Escape,United States,[Archived]  Cannonball Express,6
+45,Great Escape,United States,[Archived]  Condor,6
+45,Great Escape,United States,[Archived]  Grand Carousel,6
+45,Great Escape,United States,[Archived]  Flying Trapeze,5
+45,Great Escape,United States,[Archived]  Frankie’s Mine Train,5
+45,Great Escape,United States,[Archived]  Oakley’s Honey Swings,5
+45,Great Escape,United States,[Archived]  Spruce’s Wilderness Bus Tours,5
+45,Great Escape,United States,[Archived]  Hootie’s Treehouse,4
+45,Great Escape,United States,[Archived]  Ranger Randy's Scenic Railway,4
+45,Great Escape,United States,[Archived]  Sheldon's Speedway,4
+45,Great Escape,United States,[Archived]  Steamin’ Demon,4
+45,Great Escape,United States,[Archived]  Convoy,3
+48,"La Ronde, Montreal",Canada,[Archived]  Monstre - Voie 2,61
+48,"La Ronde, Montreal",Canada,[Archived]  Le Monstre,48
+48,"La Ronde, Montreal",Canada,[Archived]  Toboggan Nordique,45
+48,"La Ronde, Montreal",Canada,[Archived]  Splash,31
+48,"La Ronde, Montreal",Canada,[Archived]  Titan,31
+48,"La Ronde, Montreal",Canada,[Archived]  Dragon,29
+48,"La Ronde, Montreal",Canada,[Archived]  Super Manège,29
+48,"La Ronde, Montreal",Canada,[Archived]  Les Explorateurs,26
+48,"La Ronde, Montreal",Canada,[Archived]  Chaos,21
+48,"La Ronde, Montreal",Canada,[Archived]  Boomerang,20
+48,"La Ronde, Montreal",Canada,[Archived]  Goliath,20
+48,"La Ronde, Montreal",Canada,[Archived]  La Marche du Mille-pattes,20
+48,"La Ronde, Montreal",Canada,[Archived]  Minirail,20
+48,"La Ronde, Montreal",Canada,[Archived]  Le Safari,19
+48,"La Ronde, Montreal",Canada,[Archived]  Orbite,18
+48,"La Ronde, Montreal",Canada,[Archived]  Vampire,18
+48,"La Ronde, Montreal",Canada,[Archived]  Autos Tamponneuses,17
+48,"La Ronde, Montreal",Canada,[Archived]  Ednör,17
+48,"La Ronde, Montreal",Canada,[Archived]  Bateau Pirate,16
+48,"La Ronde, Montreal",Canada,[Archived]  Disco Ronde,16
+48,"La Ronde, Montreal",Canada,[Archived]  Joyeux Moussaillons,16
+48,"La Ronde, Montreal",Canada,[Archived]  Phoenix,16
+48,"La Ronde, Montreal",Canada,[Archived]  Démon,14
+48,"La Ronde, Montreal",Canada,[Archived]  Manitou,14
+48,"La Ronde, Montreal",Canada,[Archived]  Vol Ultime,14
+48,"La Ronde, Montreal",Canada,[Archived]  Catapulte,13
+48,"La Ronde, Montreal",Canada,[Archived]  Condor,13
+48,"La Ronde, Montreal",Canada,[Archived]  Grande Roue,13
+48,"La Ronde, Montreal",Canada,[Archived]  Gravitor,13
+48,"La Ronde, Montreal",Canada,[Archived]  Marais Enchanté,13
+48,"La Ronde, Montreal",Canada,[Archived]  Tchou Tchou,13
+48,"La Ronde, Montreal",Canada,[Archived]  Tourbillon,13
+48,"La Ronde, Montreal",Canada,[Archived]  La Danse des Bestioles,12
+48,"La Ronde, Montreal",Canada,[Archived]  La Grande Envolée,12
+48,"La Ronde, Montreal",Canada,[Archived]  Pommes d’Api,11
+48,"La Ronde, Montreal",Canada,[Archived]  Tour de Ville,11
+48,"La Ronde, Montreal",Canada,[Archived]  Vertigo,11
+48,"La Ronde, Montreal",Canada,[Archived]  Grand Carousel,10
+48,"La Ronde, Montreal",Canada,[Archived]  Monsieur L'Arbre,10
+48,"La Ronde, Montreal",Canada,[Archived]  Ourson Fripon,10
+48,"La Ronde, Montreal",Canada,[Archived]  Air Papillon,9
+48,"La Ronde, Montreal",Canada,[Archived]  Aqua Twist,9
+48,"La Ronde, Montreal",Canada,[Archived]  Le Galopant,9
+36,Mid America Adventure,United States,CATWOMAN™ Whip,58
+36,Mid America Adventure,United States,Thunder River,28
+36,Mid America Adventure,United States,Tommy G. Robertson Railroad,28
+36,Mid America Adventure,United States,BATMAN™: The Ride,21
+36,Mid America Adventure,United States,Pandemonium,19
+36,Mid America Adventure,United States,The Boss,18
+36,Mid America Adventure,United States,Boomerang,15
+36,Mid America Adventure,United States,Rookie Racer,14
+36,Mid America Adventure,United States,Screamin’ Eagle,14
+36,Mid America Adventure,United States,American Thunder,13
+36,Mid America Adventure,United States,River King Mine Train,13
+36,Mid America Adventure,United States,Fireball,12
+36,Mid America Adventure,United States,Log Flume,12
+36,Mid America Adventure,United States,Ninja,11
+36,Mid America Adventure,United States,SUPERGIRL™ Sky Flyer,11
+36,Mid America Adventure,United States,Colossus,10
+36,Mid America Adventure,United States,SkyScreamer,10
+36,Mid America Adventure,United States,Spinsanity,10
+36,Mid America Adventure,United States,SHAZAM!™,9
+36,Mid America Adventure,United States,Grand Ole Carousel,7
+36,Mid America Adventure,United States,Bugs Bunny Fort Fun,6
+36,Mid America Adventure,United States,Bugs Bunny Ranger Pilots,6
+36,Mid America Adventure,United States,Daffy Duck Stars on Parade,6
+36,Mid America Adventure,United States,Elmer Fudd Weather Balloons,6
+36,Mid America Adventure,United States,Foghorn Leghorn National Park Railway,6
+36,Mid America Adventure,United States,Marvin the Martian Camp Invasion,6
+36,Mid America Adventure,United States,Yosemite Sam Tugboat Tailspin,6
+339,Schlitterbahn NB,United States,Master Blaster Uphill Water Coaster,86
+339,Schlitterbahn NB,United States,Wolfpack Raft Slide,67
+339,Schlitterbahn NB,United States,Hillside Tube Chute,56
+339,Schlitterbahn NB,United States,Dragon's Revenge,54
+339,Schlitterbahn NB,United States,Raging River Tube Chute,54
+339,Schlitterbahn NB,United States,Whitewater Tube Chute,50
+339,Schlitterbahn NB,United States,Congo River Expedition,47
+339,Schlitterbahn NB,United States,Cliffhanger Tube Chute,31
+339,Schlitterbahn NB,United States,Black Knight,30
+339,Schlitterbahn NB,United States,Bahnzai Pipeline,27
+339,Schlitterbahn NB,United States,The Falls,23
+339,Schlitterbahn NB,United States,Bow Wow Blaster,21
+339,Schlitterbahn NB,United States,Wasserbahn Racers,21
+339,Schlitterbahn NB,United States,Double Loop Body Slides,19
+339,Schlitterbahn NB,United States,Boogie Bahn Surfing Ride,15
+339,Schlitterbahn NB,United States,Soda Straw Body Slide,15
+339,Schlitterbahn NB,United States,Downhill Racer,12
+281,Six Flags Darien Lake,United States,Brain Drain,37
+281,Six Flags Darien Lake,United States,Wahoo Wave,37
+281,Six Flags Darien Lake,United States,Swirl City Slide Complex,32
+281,Six Flags Darien Lake,United States,Tornado,28
+281,Six Flags Darien Lake,United States,Ride of Steel,25
+281,Six Flags Darien Lake,United States,Viper,24
+281,Six Flags Darien Lake,United States,Mind Eraser,22
+281,Six Flags Darien Lake,United States,Predator,21
+281,Six Flags Darien Lake,United States,Sky Screamer,18
+281,Six Flags Darien Lake,United States,RipCurl Racer,17
+281,Six Flags Darien Lake,United States,Tantrum,17
+281,Six Flags Darien Lake,United States,Blast Off,16
+281,Six Flags Darien Lake,United States,Motocoaster,15
+281,Six Flags Darien Lake,United States,Moose on the Loose,13
+281,Six Flags Darien Lake,United States,Shipwreck Falls,13
+281,Six Flags Darien Lake,United States,Slingshot,12
+281,Six Flags Darien Lake,United States,Flotation Station,10
+281,Six Flags Darien Lake,United States,Pirate,10
+281,Six Flags Darien Lake,United States,Rolling Thunder,10
+281,Six Flags Darien Lake,United States,Scrambler,10
+281,Six Flags Darien Lake,United States,Bear Valley Bumper Buggies,9
+281,Six Flags Darien Lake,United States,Boomerang,9
+281,Six Flags Darien Lake,United States,Corn Popper,9
+281,Six Flags Darien Lake,United States,Grand Prix Speedway,9
+281,Six Flags Darien Lake,United States,Lasso,8
+281,Six Flags Darien Lake,United States,Silver Bullet,8
+281,Six Flags Darien Lake,United States,Sleighride,8
+281,Six Flags Darien Lake,United States,Haymaker,7
+281,Six Flags Darien Lake,United States,Tree Stump Turnpike,6
+281,Six Flags Darien Lake,United States,Beaver Dam Explorer,3
+281,Six Flags Darien Lake,United States,Critter Chase,2
+281,Six Flags Darien Lake,United States,Darien Lake Railway,2
+281,Six Flags Darien Lake,United States,Raccoon Rally,2
+33,Six Flags Discovery Kingdom,United States,THE JOKER,36
+33,Six Flags Discovery Kingdom,United States,Sidewinder Safari,33
+33,Six Flags Discovery Kingdom,United States,BATMAN: The Ride,28
+33,Six Flags Discovery Kingdom,United States,SUPERMAN Ultimate Flight,27
+33,Six Flags Discovery Kingdom,United States,WONDER WOMAN Lasso of Truth,25
+33,Six Flags Discovery Kingdom,United States,Monsoon Falls,22
+33,Six Flags Discovery Kingdom,United States,Medusa,21
+33,Six Flags Discovery Kingdom,United States,White Water Safari,20
+33,Six Flags Discovery Kingdom,United States,Kong,18
+33,Six Flags Discovery Kingdom,United States,Boomerang Coast-to-Coaster,15
+33,Six Flags Discovery Kingdom,United States,THE FLASH Vertical Velocity,15
+33,Six Flags Discovery Kingdom,United States,SkyScreamer,13
+33,Six Flags Discovery Kingdom,United States,Cobra,10
+33,Six Flags Discovery Kingdom,United States,Ark,7
+33,Six Flags Discovery Kingdom,United States,Boardwalk Bumper Buggies,7
+33,Six Flags Discovery Kingdom,United States,Scat-A-Bout,7
+33,Six Flags Discovery Kingdom,United States,Road Runner Express,6
+33,Six Flags Discovery Kingdom,United States,Thrilla Gorilla,6
+33,Six Flags Discovery Kingdom,United States,Monkey Business,5
+33,Six Flags Discovery Kingdom,United States,Wave Swinger,5
+33,Six Flags Discovery Kingdom,United States,Air Penguins,4
+33,Six Flags Discovery Kingdom,United States,Seaside Railway,3
+33,Six Flags Discovery Kingdom,United States,Acme Fun Factory,2
+39,Six Flags Fiesta Texas,United States,Iron Rattler,37
+39,Six Flags Fiesta Texas,United States,The Gully Washer,35
+39,Six Flags Fiesta Texas,United States,WONDER WOMAN™ Golden Lasso Coaster,35
+39,Six Flags Fiesta Texas,United States,JOKER™: Carnival of Chaos,34
+39,Six Flags Fiesta Texas,United States,Boomerang Coast To Coaster,27
+39,Six Flags Fiesta Texas,United States,Bugs' White Water Rapids,26
+39,Six Flags Fiesta Texas,United States,Road Runner Express,24
+39,Six Flags Fiesta Texas,United States,Poltergeist,23
+39,Six Flags Fiesta Texas,United States,CYBORG™: Cyber Revolution,22
+39,Six Flags Fiesta Texas,United States,Dare Devil Dive Flying Machines,22
+39,Six Flags Fiesta Texas,United States,SUPERMAN™ KRYPTON Coaster,22
+39,Six Flags Fiesta Texas,United States,Dr. Diabolical's Cliffhanger,20
+39,Six Flags Fiesta Texas,United States,SUPERGIRL™ Sky Flight,20
+39,Six Flags Fiesta Texas,United States,BATMAN™ The Ride,19
+39,Six Flags Fiesta Texas,United States,Pandemonium,18
+39,Six Flags Fiesta Texas,United States,Chupacabra,16
+39,Six Flags Fiesta Texas,United States,Pirates of the Deep Sea,15
+39,Six Flags Fiesta Texas,United States,Scream!,13
+39,Six Flags Fiesta Texas,United States,METROPOLIS™ Transit Authority,12
+39,Six Flags Fiesta Texas,United States,Crow’s Nest,8
+39,Six Flags Fiesta Texas,United States,Fireball,7
+39,Six Flags Fiesta Texas,United States,Hurricane Force 5,7
+39,Six Flags Fiesta Texas,United States,Spinsanity,5
+39,Six Flags Fiesta Texas,United States,Texas Tumble,5
+39,Six Flags Fiesta Texas,United States,Thunder Rapids Water Coaster,5
+39,Six Flags Fiesta Texas,United States,Tornado,5
+39,Six Flags Fiesta Texas,United States,Wave Runner,5
+39,Six Flags Fiesta Texas,United States,Bahama Blaster,4
+39,Six Flags Fiesta Texas,United States,Bamboo Chutes,4
+39,Six Flags Fiesta Texas,United States,Bermuda Triangle,4
+39,Six Flags Fiesta Texas,United States,Circuit Breaker Grand Prix - Electric Go-Karts,4
+39,Six Flags Fiesta Texas,United States,Foghorn Leghorn’s Barnyard Railway,4
+39,Six Flags Fiesta Texas,United States,Hustler,4
+39,Six Flags Fiesta Texas,United States,Kinderstein,4
+39,Six Flags Fiesta Texas,United States,Taz's Tornado,4
+39,Six Flags Fiesta Texas,United States,Texas Treehouse,4
+39,Six Flags Fiesta Texas,United States,Yosemite Sam Wacky Wagons,4
+39,Six Flags Fiesta Texas,United States,DC™ Super-Villains Swing,3
+39,Six Flags Fiesta Texas,United States,Lone Star Lagoon,3
+39,Six Flags Fiesta Texas,United States,Paradise Cove,3
+39,Six Flags Fiesta Texas,United States,Splashwater Springs,3
+39,Six Flags Fiesta Texas,United States,White Water Canyon,3
+39,Six Flags Fiesta Texas,United States,Fiesta Texas Railroad,2
+39,Six Flags Fiesta Texas,United States,Grand Carousel,2
+39,Six Flags Fiesta Texas,United States,Riptide Runner,2
+37,Six Flags Great Adventure,United States,The Conjuring Universe,59
+37,Six Flags Great Adventure,United States,Asylum,55
+37,Six Flags Great Adventure,United States,THE FLASH™: Vertical Velocity,50
+37,Six Flags Great Adventure,United States,Big Top Terror,46
+37,Six Flags Great Adventure,United States,Barrels O’ Fun,37
+37,Six Flags Great Adventure,United States,WONDER WOMAN™ Lasso of Truth,35
+37,Six Flags Great Adventure,United States,Army of the Dead,34
+37,Six Flags Great Adventure,United States,SUPERMAN™: Ultimate Flight,30
+37,Six Flags Great Adventure,United States,Safari Off-Road Adventure,29
+37,Six Flags Great Adventure,United States,Roaring Rapids,25
+37,Six Flags Great Adventure,United States,El Toro,23
+37,Six Flags Great Adventure,United States,Hypno Twister,23
+37,Six Flags Great Adventure,United States,Jersey Devil Coaster,23
+37,Six Flags Great Adventure,United States,Nitro,23
+37,Six Flags Great Adventure,United States,THE JOKER™,23
+37,Six Flags Great Adventure,United States,Saw Mill Log Flume,22
+37,Six Flags Great Adventure,United States,JUSTICE LEAGUE™: Battle for METROPOLIS,20
+37,Six Flags Great Adventure,United States,Medusa,19
+37,Six Flags Great Adventure,United States,SkyScreamer,19
+37,Six Flags Great Adventure,United States,BATMAN™ The Ride,18
+37,Six Flags Great Adventure,United States,Giant Wheel,16
+37,Six Flags Great Adventure,United States,Skull Mountain,15
+37,Six Flags Great Adventure,United States,Houdini’s Great Escape,14
+37,Six Flags Great Adventure,United States,THE DARK KNIGHT™ Coaster,14
+37,Six Flags Great Adventure,United States,HARLEY QUINN™ Crazy Train,12
+37,Six Flags Great Adventure,United States,Buccaneer,9
+37,Six Flags Great Adventure,United States,Runaway Train,9
+37,Six Flags Great Adventure,United States,Fender Benders,8
+37,Six Flags Great Adventure,United States,Lil' Devil Coaster,8
+37,Six Flags Great Adventure,United States,Slingshot,7
+37,Six Flags Great Adventure,United States,Carousel,6
+37,Six Flags Great Adventure,United States,Enchanted Teacups,6
+37,Six Flags Great Adventure,United States,Super Round Up,6
+37,Six Flags Great Adventure,United States,Air Jumbo,5
+37,Six Flags Great Adventure,United States,Jolly Roger,5
+37,Six Flags Great Adventure,United States,Tango,5
+37,Six Flags Great Adventure,United States,Air Safari,4
+38,Six Flags Great America,United States,Blair Witch: No Signal,57
+38,Six Flags Great America,United States,The Conjuring Universe,52
+38,Six Flags Great America,United States,Maxx Force,49
+38,Six Flags Great America,United States,SUPERMAN™: Ultimate Flight,46
+38,Six Flags Great America,United States,Wrath of Rakshasa,44
+38,Six Flags Great America,United States,Goliath,39
+38,Six Flags Great America,United States,Logger's Run,36
+38,Six Flags Great America,United States,Sky Striker,35
+38,Six Flags Great America,United States,Nightmares,34
+38,Six Flags Great America,United States,Raging Bull,34
+38,Six Flags Great America,United States,THE DARK KNIGHT™ Coaster,34
+38,Six Flags Great America,United States,AQUAMAN™ Splashdown,33
+38,Six Flags Great America,United States,X Flight,32
+38,Six Flags Great America,United States,JUSTICE LEAGUE™: Battle for METROPOLIS,31
+38,Six Flags Great America,United States,Roaring Rapids,30
+38,Six Flags Great America,United States,Whizzer,30
+38,Six Flags Great America,United States,THE JOKER™ Free-Fly Coaster,29
+38,Six Flags Great America,United States,BATMAN™: The Ride,27
+38,Six Flags Great America,United States,THE FLASH™: Vertical Velocity,25
+38,Six Flags Great America,United States,American Eagle,22
+38,Six Flags Great America,United States,Viper,21
+38,Six Flags Great America,United States,The Estate at Wretched Meadows,17
+38,Six Flags Great America,United States,American Eagle Red Side,16
+38,Six Flags Great America,United States,Giant Drop,16
+38,Six Flags Great America,United States,Demon,14
+38,Six Flags Great America,United States,SAW Legacy of Terror,11
+38,Six Flags Great America,United States,The Lobster,10
+38,Six Flags Great America,United States,Rue Le Dodge,8
+38,Six Flags Great America,United States,Chubasco,7
+44,Six Flags Hurricane Harbor New Jersey,United States,[Archived]  Big Bambu and Reef Runner,32
+44,Six Flags Hurricane Harbor New Jersey,United States,[Archived]  Tornado,29
+44,Six Flags Hurricane Harbor New Jersey,United States,[Archived]  Taak It Eez Ee Creek,25
+44,Six Flags Hurricane Harbor New Jersey,United States,[Archived]  Hurricane Mountain,22
+44,Six Flags Hurricane Harbor New Jersey,United States,"[Archived]  Bada Bing, Bada Bang, Bada Boom!",19
+44,Six Flags Hurricane Harbor New Jersey,United States,"[Archived]  Boreas, Eurus, Zephyrus and Nortus",18
+44,Six Flags Hurricane Harbor New Jersey,United States,[Archived]  Big Wave Racer,16
+44,Six Flags Hurricane Harbor New Jersey,United States,"[Archived]  Cannonball, Wahini and Jurahnimo Falls",12
+293,"Six Flags Hurricane Harbor, Concord",United States,Typhoon Slide Complex,58
+293,"Six Flags Hurricane Harbor, Concord",United States,Honolulu Halfpipe,30
+32,Six Flags Magic Mountain,United States,West Coast Racers,40
+32,Six Flags Magic Mountain,United States,Final Destination: Death's Playground,37
+32,Six Flags Magic Mountain,United States,Tatsu,37
+32,Six Flags Magic Mountain,United States,Full Throttle,36
+32,Six Flags Magic Mountain,United States,Roaring Rapids,36
+32,Six Flags Magic Mountain,United States,Twisted Colossus,35
+32,Six Flags Magic Mountain,United States,CraZanity,30
+32,Six Flags Magic Mountain,United States,Goliath,30
+32,Six Flags Magic Mountain,United States,WONDER WOMAN™ Flight of Courage,30
+32,Six Flags Magic Mountain,United States,Apocalypse,26
+32,Six Flags Magic Mountain,United States,Carnage presented by M&M'S®,22
+32,Six Flags Magic Mountain,United States,Jet Stream,22
+32,Six Flags Magic Mountain,United States,Ninja,21
+32,Six Flags Magic Mountain,United States,The Conjuring Universe,21
+32,Six Flags Magic Mountain,United States,Vault: 666 Unlocked,19
+32,Six Flags Magic Mountain,United States,THE RIDDLER™’s Revenge,18
+32,Six Flags Magic Mountain,United States,The Great American Revolution,17
+32,Six Flags Magic Mountain,United States,BATMAN™ The Ride,15
+32,Six Flags Magic Mountain,United States,JUSTICE LEAGUE™: Battle for Metropolis,15
+32,Six Flags Magic Mountain,United States,LEX LUTHOR™: Drop of Doom,15
+32,Six Flags Magic Mountain,United States,SCREAM,15
+32,Six Flags Magic Mountain,United States,Trick 'r Treat,13
+32,Six Flags Magic Mountain,United States,Viper,10
+32,Six Flags Magic Mountain,United States,Wolves' Blood,10
+32,Six Flags Magic Mountain,United States,Gold Rusher,8
+32,Six Flags Magic Mountain,United States,Dive Devil,7
+32,Six Flags Magic Mountain,United States,Jammin' Bumpers,7
+32,Six Flags Magic Mountain,United States,Buccaneer,5
+32,Six Flags Magic Mountain,United States,Circuit Breaker Grand Prix,5
+32,Six Flags Magic Mountain,United States,Swashbuckler,5
+32,Six Flags Magic Mountain,United States,Willoughby's: Resurrected,5
+32,Six Flags Magic Mountain,United States,Camp Bus,4
+32,Six Flags Magic Mountain,United States,Canyon Cruiser,4
+32,Six Flags Magic Mountain,United States,Daffy’s Forest Four-Wheelers,4
+32,Six Flags Magic Mountain,United States,Funny Flyers,4
+32,Six Flags Magic Mountain,United States,Grand American Carousel,4
+32,Six Flags Magic Mountain,United States,Looney Ballooneys,4
+32,Six Flags Magic Mountain,United States,Merrie Melodies Merrie Go Round,4
+32,Six Flags Magic Mountain,United States,Road Runner Express,4
+32,Six Flags Magic Mountain,United States,Sylvester’s Pounce and Bounce,4
+32,Six Flags Magic Mountain,United States,Magic Mover,3
+32,Six Flags Magic Mountain,United States,Taz’s Tazmanian Train Tours,3
+32,Six Flags Magic Mountain,United States,TEEN TITANS™ Turbo Spin,3
+32,Six Flags Magic Mountain,United States,Camp Duck Amuck Fun Fort,2
+47,Six Flags Mexico,Mexico,Crazanity,38
+47,Six Flags Mexico,Mexico,Medusa Steel Coaster,35
+47,Six Flags Mexico,Mexico,The Joker,32
+47,Six Flags Mexico,Mexico,Superman El Último Escape,30
+47,Six Flags Mexico,Mexico,Batman The Ride,27
+47,Six Flags Mexico,Mexico,Triple Torre Kilahuea,25
+47,Six Flags Mexico,Mexico,JUSTICE LEAGUE™: Battle for Metropolis,21
+47,Six Flags Mexico,Mexico,BATGIRL™ Batarang,20
+47,Six Flags Mexico,Mexico,The Dark Knight Coaster,20
+47,Six Flags Mexico,Mexico,Wonder Woman Coaster,19
+47,Six Flags Mexico,Mexico,Supergirl,18
+47,Six Flags Mexico,Mexico,Superman Krypton Coaster,11
+47,Six Flags Mexico,Mexico,Speedway Stunt Coaster,10
+47,Six Flags Mexico,Mexico,Tsunami,10
+47,Six Flags Mexico,Mexico,Expreso Musical,9
+47,Six Flags Mexico,Mexico,X-Flight,9
+47,Six Flags Mexico,Mexico,DC Super Hero Girls,7
+47,Six Flags Mexico,Mexico,El Pingüino,7
+47,Six Flags Mexico,Mexico,Hollywood Speedway Go Karts,7
+47,Six Flags Mexico,Mexico,Le Grand Carrousel,7
+47,Six Flags Mexico,Mexico,Los Supervillanos de Gotham City,7
+47,Six Flags Mexico,Mexico,Rock & Roll,7
+47,Six Flags Mexico,Mexico,Ruleta,7
+47,Six Flags Mexico,Mexico,The Joker y Harley Quinn,7
+47,Six Flags Mexico,Mexico,ACME Trucking Company,6
+47,Six Flags Mexico,Mexico,Batman Baticopteros,6
+47,Six Flags Mexico,Mexico,El Campo de Aventuras de Looney Tunes,6
+47,Six Flags Mexico,Mexico,El Tornado de Taz,6
+47,Six Flags Mexico,Mexico,Fiesta de las Tazas,6
+47,Six Flags Mexico,Mexico,La Escuela de Vuelo de Sam Bigotes,6
+47,Six Flags Mexico,Mexico,Looney Tunes Circo Express,6
+47,Six Flags Mexico,Mexico,Marvin el Marciano: Aventura Espacial,6
+47,Six Flags Mexico,Mexico,Pato Lucas Blaster,6
+47,Six Flags Mexico,Mexico,Sling Shot,6
+43,Six Flags New England,United States,Quantum Accelerator,37
+43,Six Flags New England,United States,Pandemonium,28
+43,Six Flags New England,United States,HARLEY QUINN™ Spinsanity,25
+43,Six Flags New England,United States,Thunderbolt,24
+43,Six Flags New England,United States,Blizzard River,23
+43,Six Flags New England,United States,THE RIDDLER™ Revenge,23
+43,Six Flags New England,United States,SUPERMAN™ The Ride,22
+43,Six Flags New England,United States,Wicked Cyclone,19
+43,Six Flags New England,United States,BATMAN THE DARK KNIGHT™,18
+43,Six Flags New England,United States,New England SkyScreamer,18
+43,Six Flags New England,United States,GOTHAM CITY GAUNTLET ESCAPE FROM ARKHAM ASYLUM™,16
+43,Six Flags New England,United States,Scream,16
+43,Six Flags New England,United States,THE JOKER™ 4D Free Fly Coaster,15
+43,Six Flags New England,United States,CYBORG™ Hyper Drive,13
+43,Six Flags New England,United States,Dino Off Road Adventure,12
+43,Six Flags New England,United States,Scrambler,9
+43,Six Flags New England,United States,Stampede Bumper Cars  Remix,9
+43,Six Flags New England,United States,Tea Cups,9
+43,Six Flags New England,United States,Flashback,8
+43,Six Flags New England,United States,SUPERGIRL™ Sky Flyer,8
+43,Six Flags New England,United States,CATWOMAN™ Whip,7
+43,Six Flags New England,United States,The Great Chase,7
+43,Six Flags New England,United States,Balloon Race,6
+43,Six Flags New England,United States,GOTHAM CITY™ Crime Wave,6
+43,Six Flags New England,United States,Houdini - The Great Escape,6
+43,Six Flags New England,United States,New England Express,6
+43,Six Flags New England,United States,1909 Illions Grand Carousel,5
+43,Six Flags New England,United States,Animation Department,5
+43,Six Flags New England,United States,Daffy Duck Hollywood Tours,5
+43,Six Flags New England,United States,Rock N Rodeo,5
+43,Six Flags New England,United States,Ships Ahoy!,5
+43,Six Flags New England,United States,Taz Prop Delivery Company,5
+43,Six Flags New England,United States,Tweety's Clubhouse,5
+43,Six Flags New England,United States,Krazy Kars,4
+43,Six Flags New England,United States,Krazy Kups,4
+43,Six Flags New England,United States,Wacky Wagons,4
+43,Six Flags New England,United States,Wile E. Coyote Speed Trap,4
+43,Six Flags New England,United States,Zinger Swings,4
+43,Six Flags New England,United States,Zoom Jets,4
+35,Six Flags Over Georgia,United States,Dare Devil Dive,35
+35,Six Flags Over Georgia,United States,Twisted Cyclone,28
+35,Six Flags Over Georgia,United States,SUPERMAN™: Ultimate Flight,27
+35,Six Flags Over Georgia,United States,Goliath,24
+35,Six Flags Over Georgia,United States,Thunder River,23
+35,Six Flags Over Georgia,United States,JUSTICE LEAGUE™: Battle for Metropolis,22
+35,Six Flags Over Georgia,United States,BATMAN™ The Ride,20
+35,Six Flags Over Georgia,United States,Georgia Scorcher,18
+35,Six Flags Over Georgia,United States,Monster Mansion,18
+35,Six Flags Over Georgia,United States,THE RIDDLER Mindbender,17
+35,Six Flags Over Georgia,United States,CATWOMAN Whip,16
+35,Six Flags Over Georgia,United States,Pandemonium,16
+35,Six Flags Over Georgia,United States,THE JOKER™ Funhouse Coaster,15
+35,Six Flags Over Georgia,United States,Georgia Gold Rusher,14
+35,Six Flags Over Georgia,United States,Hanson Cars,14
+35,Six Flags Over Georgia,United States,The Great American Scream Machine,14
+35,Six Flags Over Georgia,United States,Dahlonega Mine Train,13
+35,Six Flags Over Georgia,United States,Blue Hawk,12
+35,Six Flags Over Georgia,United States,SkyScreamer,12
+35,Six Flags Over Georgia,United States,Acrophobia,11
+35,Six Flags Over Georgia,United States,Log Jamboree,11
+35,Six Flags Over Georgia,United States,Marthasville Railroad Station,11
+35,Six Flags Over Georgia,United States,HARLEY QUINN™ Wild Whirl,10
+35,Six Flags Over Georgia,United States,Rabun Gap Railroad Station,10
+35,Six Flags Over Georgia,United States,POISON IVY Toxic Spin,9
+35,Six Flags Over Georgia,United States,SUPERMAN™:Tower of Power,8
+35,Six Flags Over Georgia,United States,Daffy Duck Bucket Blasters,6
+35,Six Flags Over Georgia,United States,Looney Tunes Adventure Camp,6
+35,Six Flags Over Georgia,United States,Riverview Carousel,6
+35,Six Flags Over Georgia,United States,Rockin’ Tug,6
+35,Six Flags Over Georgia,United States,The BATCOPTERS™,6
+35,Six Flags Over Georgia,United States,"Up, Up and Away",6
+35,Six Flags Over Georgia,United States,Yosemite Sam Wacky Wagons,6
+35,Six Flags Over Georgia,United States,WONDER WOMAN™ Flight School,5
+35,Six Flags Over Georgia,United States,DC SUPER-VILLAINS™ Swing,2
+34,Six Flags Over Texas,United States,New Texas Giant,36
+34,Six Flags Over Texas,United States,Tormenta Rampaging Run,36
+34,Six Flags Over Texas,United States,The Conjuring Universe,31
+34,Six Flags Over Texas,United States,THE RIDDLER™'s Revenge,31
+34,Six Flags Over Texas,United States,MR. FREEZE,29
+34,Six Flags Over Texas,United States,Pandemonium,28
+34,Six Flags Over Texas,United States,JUSTICE LEAGUE™: Battle for METROPOLIS,26
+34,Six Flags Over Texas,United States,AQUAMAN: Power Wave,23
+34,Six Flags Over Texas,United States,Runaway Mountain,23
+34,Six Flags Over Texas,United States,Dino Off Road Adventure,22
+34,Six Flags Over Texas,United States,The Strangers: No Escape,22
+34,Six Flags Over Texas,United States,SUPERMAN: Tower of Power,21
+34,Six Flags Over Texas,United States,BATMAN™ The Ride,20
+34,Six Flags Over Texas,United States,Roaring Rapids,20
+34,Six Flags Over Texas,United States,THE JOKER,20
+34,Six Flags Over Texas,United States,El Aserradero,19
+34,Six Flags Over Texas,United States,Texas SkyScreamer,18
+34,Six Flags Over Texas,United States,Eversmile Industries,17
+34,Six Flags Over Texas,United States,Titan,17
+34,Six Flags Over Texas,United States,Pirates of Speelunker Cave,15
+34,Six Flags Over Texas,United States,Runaway Mine Train,13
+34,Six Flags Over Texas,United States,Terror at the Polynesian Palm,12
+34,Six Flags Over Texas,United States,SAW: Legacy of Terror,11
+34,Six Flags Over Texas,United States,Shock Wave,11
+34,Six Flags Over Texas,United States,CATWOMAN Whip,10
+34,Six Flags Over Texas,United States,Casa Magnetica,9
+34,Six Flags Over Texas,United States,Judge Roy Scream,9
+34,Six Flags Over Texas,United States,Mini Mine Train,8
+34,Six Flags Over Texas,United States,Dive Bomber Alley,7
+34,Six Flags Over Texas,United States,El Sombrero,6
+34,Six Flags Over Texas,United States,Gunslinger,6
+34,Six Flags Over Texas,United States,Oil Derrick,6
+34,Six Flags Over Texas,United States,Rodeo,6
+34,Six Flags Over Texas,United States,Six Flags Speedway Go Karts,6
+34,Six Flags Over Texas,United States,Wile E. Coyote’s Grand Canyon Blaster,6
+34,Six Flags Over Texas,United States,BATWING,5
+34,Six Flags Over Texas,United States,Boot Scootin,5
+34,Six Flags Over Texas,United States,Bugs Bunny Cloud Bouncer,5
+34,Six Flags Over Texas,United States,Caddo Lake Barge,5
+34,Six Flags Over Texas,United States,Daffy Duck Bucket Blasters,5
+34,Six Flags Over Texas,United States,La Fiesta de las Tazas,5
+34,Six Flags Over Texas,United States,Marvin the Martian Space Rockets,5
+34,Six Flags Over Texas,United States,Sidewinder,5
+34,Six Flags Over Texas,United States,Silver Star Carousel,5
+34,Six Flags Over Texas,United States,Speedy Gonzales’ Truckin’ Across America,5
+34,Six Flags Over Texas,United States,Taz Tornado Swings,5
+34,Six Flags Over Texas,United States,Cloud Bouncer,4
+34,Six Flags Over Texas,United States,Looney Tunes Adventure Camp,4
+34,Six Flags Over Texas,United States,Sylvester and Tweety Pounce and Bounce,4
+335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,26
+335,Six Flags Qiddiya City,Saudi Arabia,Sirocco Tower,14
+335,Six Flags Qiddiya City,Saudi Arabia,Colossus,12
+335,Six Flags Qiddiya City,Saudi Arabia,Gyrospin,12
+335,Six Flags Qiddiya City,Saudi Arabia,Iron Rattler,11
+335,Six Flags Qiddiya City,Saudi Arabia,Sea Stallion,11
+335,Six Flags Qiddiya City,Saudi Arabia,Big Splash,10
+335,Six Flags Qiddiya City,Saudi Arabia,Spitfire,9
+335,Six Flags Qiddiya City,Saudi Arabia,Sprockenator,9
+335,Six Flags Qiddiya City,Saudi Arabia,Adrena-Line,8
+335,Six Flags Qiddiya City,Saudi Arabia,Skywatch,8
+335,Six Flags Qiddiya City,Saudi Arabia,Zoomaflooma,8
+335,Six Flags Qiddiya City,Saudi Arabia,Expo Flyer,7
+335,Six Flags Qiddiya City,Saudi Arabia,Roundabout,7
+335,Six Flags Qiddiya City,Saudi Arabia,Saw Mill Falls,7
+335,Six Flags Qiddiya City,Saudi Arabia,Steel Stampede,7
+335,Six Flags Qiddiya City,Saudi Arabia,Into the Deep,6
+335,Six Flags Qiddiya City,Saudi Arabia,Kaleidoscope Balloons,6
+335,Six Flags Qiddiya City,Saudi Arabia,Aquatopia,5
+335,Six Flags Qiddiya City,Saudi Arabia,Arabian Carousel,5
+335,Six Flags Qiddiya City,Saudi Arabia,Canyon Charters,5
+335,Six Flags Qiddiya City,Saudi Arabia,The Enchanted Greenhouse,5
+335,Six Flags Qiddiya City,Saudi Arabia,Twilight Express,5
+335,Six Flags Qiddiya City,Saudi Arabia,Water Wheel,5
+335,Six Flags Qiddiya City,Saudi Arabia,Windrider,5
+335,Six Flags Qiddiya City,Saudi Arabia,Treasure Trail,3
+335,Six Flags Qiddiya City,Saudi Arabia,Amirat Al Buhayra,2
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Run-A-Way River,34
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Tornado,30
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Dive Bomber,25
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Python Plunge,23
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Bahama Bob Slide,22
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Dragon’s Tail,19
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Gulf Coast Screamer,19
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Tidal Wave,19
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Typhoon Twister,19
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Black River Falls,16
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Wahoo Racer,16
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Body Flumes,15
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Three-Slide Body Flume,15
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Bermuda Triangle,13
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Caribbean Plunge,13
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Lilypad Crossing,11
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Lizard’s Tail,10
+46,"Six Flags White Water, Atlanta",United States,[Archived]  Mutiny Chute,9
+334,Epic Universe,United States,Harry Potter and the Battle at the Ministry™,101
+334,Epic Universe,United States,Mine-Cart Madness™,91
+334,Epic Universe,United States,Mario Kart™: Bowser's Challenge,65
+334,Epic Universe,United States,Meet Toothless and Friends,62
+334,Epic Universe,United States,Hiccup's Wing Gliders,33
+334,Epic Universe,United States,Curse of the Werewolf,31
+334,Epic Universe,United States,Dragon Racer's Rally,25
+334,Epic Universe,United States,Yoshi's Adventure™,24
+334,Epic Universe,United States,Stardust Racers,23
+334,Epic Universe,United States,Fyre Drill,20
+334,Epic Universe,United States,Monsters Unchained: The Frankenstein Experiment,17
+334,Epic Universe,United States,Constellation Carousel,14
+334,Epic Universe,United States,Bowser Jr. Challenge,6
+64,Islands Of Adventure At Universal Orlando,United States,Hagrid's Magical Creatures Motorbike Adventure™,94
+64,Islands Of Adventure At Universal Orlando,United States,Jurassic World VelociCoaster,56
+64,Islands Of Adventure At Universal Orlando,United States,Skull Island: Reign of Kong,35
+64,Islands Of Adventure At Universal Orlando,United States,Flight of the Hippogriff™,34
+64,Islands Of Adventure At Universal Orlando,United States,Harry Potter and the Forbidden Journey™,32
+64,Islands Of Adventure At Universal Orlando,United States,Pteranodon Flyers,32
+64,Islands Of Adventure At Universal Orlando,United States,The Incredible Hulk Coaster®,32
+64,Islands Of Adventure At Universal Orlando,United States,The Amazing Adventures of Spider-Man®,29
+64,Islands Of Adventure At Universal Orlando,United States,Dudley Do-Right's Ripsaw Falls®,27
+64,Islands Of Adventure At Universal Orlando,United States,Hogwarts Express™ - Hogsmeade™ Station,22
+64,Islands Of Adventure At Universal Orlando,United States,Jurassic Park River Adventure,22
+64,Islands Of Adventure At Universal Orlando,United States,The High in the Sky Seuss Trolley Train Ride!™,20
+64,Islands Of Adventure At Universal Orlando,United States,Doctor Doom's Fearfall®,15
+64,Islands Of Adventure At Universal Orlando,United States,"One Fish, Two Fish, Red Fish, Blue Fish™",13
+64,Islands Of Adventure At Universal Orlando,United States,Popeye & Bluto's Bilge-Rat Barges®,13
+64,Islands Of Adventure At Universal Orlando,United States,Ollivanders™ Experience in Hogsmeade™,12
+64,Islands Of Adventure At Universal Orlando,United States,The Cat in The Hat™,9
+64,Islands Of Adventure At Universal Orlando,United States,Caro-Seuss-el™,6
+64,Islands Of Adventure At Universal Orlando,United States,Storm Force Accelatron®,6
+65,Universal Studios At Universal Orlando,United States,Harry Potter and the Escape from Gringotts™,45
+65,Universal Studios At Universal Orlando,United States,Despicable Me Minion Mayhem™,39
+65,Universal Studios At Universal Orlando,United States,Hogwarts Express™ - King's Cross Station,32
+65,Universal Studios At Universal Orlando,United States,Revenge of the Mummy,31
+65,Universal Studios At Universal Orlando,United States,TRANSFORMERS™: The Ride-3D,28
+65,Universal Studios At Universal Orlando,United States,The Simpsons Ride™,25
+65,Universal Studios At Universal Orlando,United States,E.T. Adventure,24
+65,Universal Studios At Universal Orlando,United States,MEN IN BLACK™ Alien Attack!,21
+65,Universal Studios At Universal Orlando,United States,Trolls Trollercoaster,18
+65,Universal Studios At Universal Orlando,United States,Kang & Kodos' Twirl 'n' Hurl,16
+65,Universal Studios At Universal Orlando,United States,Race Through New York Starring Jimmy Fallon,15
+65,Universal Studios At Universal Orlando,United States,Illumination's Villain-Con Minion Blast,12
+65,Universal Studios At Universal Orlando,United States,Hogwarts™ Express - First Train,11
+65,Universal Studios At Universal Orlando,United States,Ollivanders™ Experience in Diagon Alley™,6
+328,Universal Studios Beijing,China,Jurassic Flyers,63
+328,Universal Studios Beijing,China,Harry Potter and the Forbidden Journey™,58
+328,Universal Studios Beijing,China,Flight of the Hippogriff™,53
+328,Universal Studios Beijing,China,Transformers: Battle for the AllSpark,49
+328,Universal Studios Beijing,China,Jurassic World Adventure,47
+328,Universal Studios Beijing,China,Loop-Dee Doop-Dee,42
+328,Universal Studios Beijing,China,Despicable Me Minion Mayhem,39
+328,Universal Studios Beijing,China,Decepticoaster,29
+328,Universal Studios Beijing,China,Raptor Encounter,28
+328,Universal Studios Beijing,China,Lanterns of Legendary Legends,21
+328,Universal Studios Beijing,China,Ollivanders™,19
+328,Universal Studios Beijing,China,Super Swirly,19
+328,Universal Studios Beijing,China,Bumblebee Boogie,17
+328,Universal Studios Beijing,China,Kung Fu Panda Journey of the Dragon Warrior,10
+328,Universal Studios Beijing,China,Carousel of Kung Fu Heroes,8
+328,Universal Studios Beijing,China,Lights Camera Action!,5
+66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,92
+66,Universal Studios Hollywood,United States,Mario Kart™: Bowser’s Challenge,45
+66,Universal Studios Hollywood,United States,The Simpsons Ride™,37
+66,Universal Studios Hollywood,United States,TRANSFORMERS™: The Ride-3D,34
+66,Universal Studios Hollywood,United States,Jurassic World - The Ride,30
+66,Universal Studios Hollywood,United States,The Secret Life of Pets: Off the Leash,30
+66,Universal Studios Hollywood,United States,Despicable Me Minion Mayhem,28
+66,Universal Studios Hollywood,United States,Revenge of the Mummy – The Ride,28
+66,Universal Studios Hollywood,United States,Harry Potter and the Forbidden Journey™,25
+66,Universal Studios Hollywood,United States,Studio Tour,23
+66,Universal Studios Hollywood,United States,Ollivanders™,19
+66,Universal Studios Hollywood,United States,Flight of the Hippogriff™,18
+66,Universal Studios Hollywood,United States,Kung Fu Panda Adventure,15
+66,Universal Studios Hollywood,United States,Silly Swirly,11
+66,Universal Studios Hollywood,United States,Bowser Jr. Challenge,5
+284,Universal Studios Japan,Japan,Mine Cart Madness™,142
+284,Universal Studios Japan,Japan,Mario Kart: Koopa's Challenge™,98
+284,Universal Studios Japan,Japan,Hollywood Dream -The Ride - Backdrop-,80
+284,Universal Studios Japan,Japan,Flight of the Hippogriff™,76
+284,Universal Studios Japan,Japan,Hollywood Dream - The Ride,66
+284,Universal Studios Japan,Japan,Yoshi's Adventure™,64
+284,Universal Studios Japan,Japan,Harry Potter and the Forbidden Journey™,61
+284,Universal Studios Japan,Japan,The Flying Dinosaur,59
+284,Universal Studios Japan,Japan,ジョーズ,57
+284,Universal Studios Japan,Japan,Despicable Me Minion Mayhem,51
+284,Universal Studios Japan,Japan,Space Fantasy – The Ride,43
+284,Universal Studios Japan,Japan,Snoopy's Flying Ace Adventure,42
+284,Universal Studios Japan,Japan,JAWS™,40
+284,Universal Studios Japan,Japan,Sadako's Curse: Dark Horror Ride.,40
+284,Universal Studios Japan,Japan,The Flying Snoopy,40
+284,Universal Studios Japan,Japan,Detective Conan: The World,39
+284,Universal Studios Japan,Japan,Jurassic Park – The Ride™,38
+284,Universal Studios Japan,Japan,Hello Kitty's Ribbon Collection,35
+284,Universal Studios Japan,Japan,Freeze Ray Sliders,31
+284,Universal Studios Japan,Japan,Illumination's Villain-con Minion Blast,31
+284,Universal Studios Japan,Japan,Shrek’s 4-D Adventure™,26
+284,Universal Studios Japan,Japan,Ollivanders™,21
+284,Universal Studios Japan,Japan,Sesame Street 4-D Movie Magic™,20
+284,Universal Studios Japan,Japan,SING ON TOUR,15
+284,Universal Studios Japan,Japan,Playing with Curious George™,14
+284,Universal Studios Japan,Japan,Hello Kitty's Cupcake Dream,10
+284,Universal Studios Japan,Japan,葬送のフリーレン×ストーリー・ライド ～鳥の魔物と馬車の旅～,8
+67,Universal Volcano Bay,United States,[Archived]  Krakatau Aqua Coaster,27
+67,Universal Volcano Bay,United States,[Archived]  Kala & Tai Nui Serpentine Body Slides,21
+67,Universal Volcano Bay,United States,[Archived]  Ohno of Ohyah & Ohno Drop Slides,18
+67,Universal Volcano Bay,United States,[Archived]  Honu of Honu ika Moana,14
+67,Universal Volcano Bay,United States,[Archived]  Ko'okiri Body Plunge,13
+67,Universal Volcano Bay,United States,[Archived]  Puka Uli Lagoon,12
+67,Universal Volcano Bay,United States,[Archived]  Ohyah of Ohyah & Ohno Drop Slides,11
+67,Universal Volcano Bay,United States,[Archived]  Punga Racers,11
+67,Universal Volcano Bay,United States,[Archived]  ika Moana of Honu ika Moana,10
+67,Universal Volcano Bay,United States,[Archived]  Puihi of Maku Puihi Round Raft Rides™,10
+67,Universal Volcano Bay,United States,[Archived]  Maku of Maku Puihi Round Raft Rides™,7
+67,Universal Volcano Bay,United States,[Archived]  Kopiko Wai Winding River,6
+67,Universal Volcano Bay,United States,[Archived]  Taniwha Tubes™,6
+338,Sea World Gold Coast,Australia,Trident,23
+338,Sea World Gold Coast,Australia,SpongeBob's Boating School Blast,18
+338,Sea World Gold Coast,Australia,Boots’ Banana Boogie,17
+338,Sea World Gold Coast,Australia,Leviathan,13
+338,Sea World Gold Coast,Australia,Storm Coaster,13
+338,Sea World Gold Coast,Australia,Jet Rescue Coaster,11
+338,Sea World Gold Coast,Australia,Donatello’s Ninja Flyers,10
+338,Sea World Gold Coast,Australia,Ride It Backwards - Leviathan,10
+338,Sea World Gold Coast,Australia,Bikini Bottom Crosstown Express,8
+338,Sea World Gold Coast,Australia,Castaway Bay - Battle Boats,8
+338,Sea World Gold Coast,Australia,Dora’s Fiesta Carousel,6
+338,Sea World Gold Coast,Australia,Patrick's Jellyfish Frenzy,6
+338,Sea World Gold Coast,Australia,Castaway Bay - The Reef,5
+338,Sea World Gold Coast,Australia,Vortex,5
+342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,42
+342,Warner Bros. Movie World,Australia,SCOOBY-DOO! Spooky Coaster,42
+342,Warner Bros. Movie World,Australia,Wild West Falls Adventure Ride,31
+342,Warner Bros. Movie World,Australia,SUPERMAN Escape,29
+342,Warner Bros. Movie World,Australia,Flight of the Wicked Witch,25
+342,Warner Bros. Movie World,Australia,GREEN LANTERN Coaster,20
+342,Warner Bros. Movie World,Australia,BATWING Spaceshot,18
+342,Warner Bros. Movie World,Australia,The Flash: Speed Force,18
+342,Warner Bros. Movie World,Australia,JUSTICE LEAGUE 3D - The Ride,15
+342,Warner Bros. Movie World,Australia,Junior Driving School,14
+342,Warner Bros. Movie World,Australia,Marvin the Martian: Cosmic Boom,14
+342,Warner Bros. Movie World,Australia,Road Runner Rollercoaster,14
+342,Warner Bros. Movie World,Australia,Yosemite Sam Railroad,10
+342,Warner Bros. Movie World,Australia,Kansas Twister,9
+342,Warner Bros. Movie World,Australia,Speedy Gonzales' Tijuana Taxis,7
+342,Warner Bros. Movie World,Australia,Looney Tunes Carousel,6
+342,Warner Bros. Movie World,Australia,Sylvester & Tweety Cages,6
+342,Warner Bros. Movie World,Australia,Ride It Backwards - DC Rivals Hypercoaster,5
+146,Wet 'n' Wild Gold Coast,Australia,Black Hole,23
+146,Wet 'n' Wild Gold Coast,Australia,Constrictor,22
+146,Wet 'n' Wild Gold Coast,Australia,KABOOM!,22
+146,Wet 'n' Wild Gold Coast,Australia,Zoom Zone,20
+146,Wet 'n' Wild Gold Coast,Australia,Kamikaze,19
+146,Wet 'n' Wild Gold Coast,Australia,Mammoth Falls,19
+146,Wet 'n' Wild Gold Coast,Australia,River Rapids,19
+146,Wet 'n' Wild Gold Coast,Australia,Double Barrel,18
+146,Wet 'n' Wild Gold Coast,Australia,Super 8 Aqua Racer,18
+146,Wet 'n' Wild Gold Coast,Australia,Tornado,18
+146,Wet 'n' Wild Gold Coast,Australia,Super Ripper,17
+146,Wet 'n' Wild Gold Coast,Australia,Calypso Beach,10
+146,Wet 'n' Wild Gold Coast,Australia,Whirlpool Springs,10
+146,Wet 'n' Wild Gold Coast,Australia,H2OASIS,9
+146,Wet 'n' Wild Gold Coast,Australia,Giant Wave Pool,8
+146,Wet 'n' Wild Gold Coast,Australia,Wet'n'Wild Junior Slides,8
+8,Animal Kingdom,United States,Avatar Flight of Passage,80
+8,Animal Kingdom,United States,Na'vi River Journey,45
+8,Animal Kingdom,United States,Kilimanjaro Safaris,38
+8,Animal Kingdom,United States,Meet Favorite Disney Pals at Adventurers Outpost,34
+8,Animal Kingdom,United States,Kali River Rapids,30
+8,Animal Kingdom,United States,Expedition Everest - Legend of the Forbidden Mountain,25
+8,Animal Kingdom,United States,Bluey's Wild World at Conservation Station,22
+8,Animal Kingdom,United States,Zootopia: Better Zoogether!,12
+8,Animal Kingdom,United States,Wildlife Express Train,8
+8,Animal Kingdom,United States,Gorilla Falls Exploration Trail,5
+28,Disney Adventure World Paris,France,Crush's Coaster,65
+28,Disney Adventure World Paris,France,Frozen Ever After,63
+28,Disney Adventure World Paris,France,Crush's Coaster Single Rider,49
+28,Disney Adventure World Paris,France,Ratatouille : L’Aventure Totalement Toquée de Rémy,43
+28,Disney Adventure World Paris,France,Spider-Man W.E.B. Adventure,43
+28,Disney Adventure World Paris,France,Toy Soldiers Parachute Drop,36
+28,Disney Adventure World Paris,France,RC Racer,35
+28,Disney Adventure World Paris,France,Meet Spider Man,34
+28,Disney Adventure World Paris,France,Frozen Ever After Single Rider,32
+28,Disney Adventure World Paris,France,The Twilight Zone Tower of Terror,31
+28,Disney Adventure World Paris,France,RC Racer Single Rider,26
+28,Disney Adventure World Paris,France,Avengers Assemble: Flight Force,19
+28,Disney Adventure World Paris,France,Spider-Man W.E.B. Adventure Single Rider,16
+28,Disney Adventure World Paris,France,Avengers Assemble: Flight Force Single Rider,12
+28,Disney Adventure World Paris,France,Cars Quatre Roues Rallye,12
+28,Disney Adventure World Paris,France,Cars ROAD TRIP,12
+28,Disney Adventure World Paris,France,Les Tapis Volants - Flying Carpets Over Agrabah®,12
+28,Disney Adventure World Paris,France,Raiponce Tangled Spin,11
+28,Disney Adventure World Paris,France,Slinky® Dog Zigzag Spin,11
+28,Disney Adventure World Paris,France,Toy Soldiers Parachute Drop Single Rider,11
+28,Disney Adventure World Paris,France,Art of Disney Animation,9
+28,Disney Adventure World Paris,France,Ratatouille: The Adventure Single Rider,9
+17,Disney California Adventure,United States,Radiator Springs Racers,75
+17,Disney California Adventure,United States,Guardians of the Galaxy - Mission: BREAKOUT!,46
+17,Disney California Adventure,United States,Toy Story Midway Mania!,44
+17,Disney California Adventure,United States,WEB SLINGERS: A Spider-Man Adventure,34
+17,Disney California Adventure,United States,Soarin’ Across America,31
+17,Disney California Adventure,United States,Goofy's Sky School,28
+17,Disney California Adventure,United States,Incredicoaster,27
+17,Disney California Adventure,United States,Pixar Pal-A-Round - Swinging,25
+17,Disney California Adventure,United States,Grizzly River Run,24
+17,Disney California Adventure,United States,Luigi's Joy to the Whirl,23
+17,Disney California Adventure,United States,Pixar Pal-A-Round – Non-Swinging,23
+17,Disney California Adventure,United States,"Monsters, Inc. Mike & Sulley to the Rescue!",22
+17,Disney California Adventure,United States,Inside Out Emotional Whirlwind,16
+17,Disney California Adventure,United States,Mater's Jingle Jamboree,16
+17,Disney California Adventure,United States,Jumpin' Jellyfish,10
+17,Disney California Adventure,United States,Mickey's PhilharMagic,10
+17,Disney California Adventure,United States,Silly Symphony Swings,10
+17,Disney California Adventure,United States,The Little Mermaid - Ariel's Undersea Adventure,10
+17,Disney California Adventure,United States,Golden Zephyr,7
+17,Disney California Adventure,United States,Jessie's Critter Carousel,6
+17,Disney California Adventure,United States,Animation Academy,5
+17,Disney California Adventure,United States,Games of Pixar Pier,5
+17,Disney California Adventure,United States,Redwood Creek Challenge Trail,5
+17,Disney California Adventure,United States,Turtle Talk with Crush,5
+7,Disney Hollywood Studios,United States,Slinky Dog Dash,70
+7,Disney Hollywood Studios,United States,Star Wars: Rise of the Resistance,69
+7,Disney Hollywood Studios,United States,The Little Mermaid – A Musical Adventure,49
+7,Disney Hollywood Studios,United States,The Twilight Zone™ Tower of Terror,46
+7,Disney Hollywood Studios,United States,Mickey & Minnie's Runaway Railway,42
+7,Disney Hollywood Studios,United States,Rock ’n’ Roller Coaster Starring The Muppets,42
+7,Disney Hollywood Studios,United States,Toy Story Mania!,42
+7,Disney Hollywood Studios,United States,Meet Stitch at Celebrity Spotlight at Disney Jollywood Nights,40
+7,Disney Hollywood Studios,United States,Millennium Falcon: Smugglers Run,39
+7,Disney Hollywood Studios,United States,Meet Disney Stars at Red Carpet Dreams,36
+7,Disney Hollywood Studios,United States,Alien Swirling Saucers,23
+7,Disney Hollywood Studios,United States,Meet Olaf at Celebrity Spotlight,18
+7,Disney Hollywood Studios,United States,Star Tours – The Adventures Continue,15
+7,Disney Hollywood Studios,United States,Walt Disney Presents,15
+7,Disney Hollywood Studios,United States,Meet Edna Mode at the Edna Mode Experience,14
+7,Disney Hollywood Studios,United States,Vacation Fun - An Original Animated Short with Mickey & Minnie,10
+6,Disney Magic Kingdom,United States,Seven Dwarfs Mine Train,67
+6,Disney Magic Kingdom,United States,TRON Lightcycle / Run,60
+6,Disney Magic Kingdom,United States,Peter Pan's Flight,51
+6,Disney Magic Kingdom,United States,Space Mountain,42
+6,Disney Magic Kingdom,United States,Big Thunder Mountain Railroad,36
+6,Disney Magic Kingdom,United States,Jingle Cruise,36
+6,Disney Magic Kingdom,United States,Haunted Mansion,33
+6,Disney Magic Kingdom,United States,Meet Visiting Princesses at Princess Fairytale Hall,33
+6,Disney Magic Kingdom,United States,Tiana's Bayou Adventure,32
+6,Disney Magic Kingdom,United States,Meet Ariel at Her Grotto,31
+6,Disney Magic Kingdom,United States,Meet Cinderella and Princess Tiana at Princess Fairytale Hall,31
+6,Disney Magic Kingdom,United States,Meet Mickey at Town Square Theater,30
+6,Disney Magic Kingdom,United States,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,29
+6,Disney Magic Kingdom,United States,Meet Santa Jack and Sally at Mickey’s Very Merry Christmas Party,28
+6,Disney Magic Kingdom,United States,The Many Adventures of Winnie the Pooh,27
+6,Disney Magic Kingdom,United States,Buzz Lightyear’s Space Ranger Spin,26
+6,Disney Magic Kingdom,United States,Enchanted Tales with Belle,26
+6,Disney Magic Kingdom,United States,Pirates of the Caribbean,26
+6,Disney Magic Kingdom,United States,Astro Orbiter,22
+6,Disney Magic Kingdom,United States,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,22
+6,Disney Magic Kingdom,United States,"""it's a small world""",17
+6,Disney Magic Kingdom,United States,Tomorrowland Speedway,17
+6,Disney Magic Kingdom,United States,The Magic Carpets of Aladdin,16
+6,Disney Magic Kingdom,United States,Walt Disney World Railroad - Fantasyland,16
+6,Disney Magic Kingdom,United States,The Barnstormer,15
+6,Disney Magic Kingdom,United States,Under the Sea - Journey of The Little Mermaid,15
+6,Disney Magic Kingdom,United States,Dumbo the Flying Elephant,14
+6,Disney Magic Kingdom,United States,"Monsters, Inc. Laugh Floor",14
+6,Disney Magic Kingdom,United States,The Hall of Presidents,14
+6,Disney Magic Kingdom,United States,Walt Disney World Railroad - Frontierland,14
+6,Disney Magic Kingdom,United States,"Walt Disney World Railroad - Main Street, U.S.A.",14
+6,Disney Magic Kingdom,United States,Mickey's PhilharMagic,13
+6,Disney Magic Kingdom,United States,Country Bear Musical Jamboree,12
+6,Disney Magic Kingdom,United States,Walt Disney's Enchanted Tiki Room,11
+6,Disney Magic Kingdom,United States,Mad Tea Party,10
+6,Disney Magic Kingdom,United States,Tomorrowland Transit Authority PeopleMover,10
+6,Disney Magic Kingdom,United States,Prince Charming Regal Carrousel,9
+6,Disney Magic Kingdom,United States,Swiss Family Treehouse,5
+6,Disney Magic Kingdom,United States,Walt Disney's Carousel of Progress,5
+16,Disneyland,United States,Star Wars: Rise of the Resistance,64
+16,Disneyland,United States,Space Mountain,46
+16,Disneyland,United States,Indiana Jones™ Adventure,43
+16,Disneyland,United States,Matterhorn Bobsleds,40
+16,Disneyland,United States,Tiana's Bayou Adventure,36
+16,Disneyland,United States,Mickey & Minnie's Runaway Railway,34
+16,Disneyland,United States,Haunted Mansion Holiday,33
+16,Disneyland,United States,Millennium Falcon: Smugglers Run,33
+16,Disneyland,United States,Peter Pan's Flight,33
+16,Disneyland,United States,Roger Rabbit's Car Toon Spin,33
+16,Disneyland,United States,Big Thunder Mountain Railroad,32
+16,Disneyland,United States,Meet Disney Princesses at Royal Hall,32
+16,Disneyland,United States,Mickey's House and Meet Mickey Mouse,27
+16,Disneyland,United States,Alice in Wonderland,25
+16,Disneyland,United States,"""it's a small world"" Holiday",24
+16,Disneyland,United States,Star Tours - The Adventures Continue,24
+16,Disneyland,United States,Main Street Cinema,23
+16,Disneyland,United States,Chip 'n' Dale's GADGETcoaster,21
+16,Disneyland,United States,Finding Nemo Submarine Voyage,21
+16,Disneyland,United States,Pirates of the Caribbean,21
+16,Disneyland,United States,Dumbo the Flying Elephant,20
+16,Disneyland,United States,Autopia,19
+16,Disneyland,United States,Jungle Cruise,19
+16,Disneyland,United States,Astro Orbitor,18
+16,Disneyland,United States,Buzz Lightyear Astro Blasters,18
+16,Disneyland,United States,Storybook Land Canal Boats,17
+16,Disneyland,United States,Mr. Toad's Wild Ride,15
+16,Disneyland,United States,Snow White's Enchanted Wish,15
+16,Disneyland,United States,Adventureland Treehouse inspired by Walt Disney’s Swiss Family Robinson,14
+16,Disneyland,United States,Casey Jr. Circus Train,13
+16,Disneyland,United States,Disneyland Railroad,13
+16,Disneyland,United States,Pinocchio's Daring Journey,12
+16,Disneyland,United States,Davy Crockett's Explorer Canoes,10
+16,Disneyland,United States,Disneyland Railroad - Mickey's Toontown,10
+16,Disneyland,United States,Mad Tea Party,10
+16,Disneyland,United States,Mark Twain Riverboat,10
+16,Disneyland,United States,Sailing Ship Columbia,10
+16,Disneyland,United States,The Many Adventures of Winnie the Pooh,10
+16,Disneyland,United States,Disneyland Railroad - New Orleans Square,9
+16,Disneyland,United States,"Disneyland Railroad Main Street, U.S.A. Station",9
+16,Disneyland,United States,King Arthur Carrousel,8
+16,Disneyland,United States,Walt Disney's Enchanted Tiki Room,8
+16,Disneyland,United States,Disneyland Monorail,7
+16,Disneyland,United States,Disneyland Railroad - Tomorrowland,7
+16,Disneyland,United States,Pirate's Lair on Tom Sawyer Island,5
+31,Disneyland Hong Kong,Hong Kong,Meet LinaBell at Duffy and Friends Play House,74
+31,Disneyland Hong Kong,Hong Kong,Meet CookieAnn at Duffy and Friends Play House,56
+31,Disneyland Hong Kong,Hong Kong,Meet StellaLou at Duffy and Friends Play House,42
+31,Disneyland Hong Kong,Hong Kong,The Royal Reception Hall,41
+31,Disneyland Hong Kong,Hong Kong,Meet Duffy at Duffy and Friends Play House,40
+31,Disneyland Hong Kong,Hong Kong,Meet Gelatoni at Duffy and Friends Play House,39
+31,Disneyland Hong Kong,Hong Kong,Meet ‘Olu Mel at Duffy and Friends Play House,37
+31,Disneyland Hong Kong,Hong Kong,Meet ShellieMay at Duffy and Friends Play House,35
+31,Disneyland Hong Kong,Hong Kong,Playhouse in the Woods,35
+31,Disneyland Hong Kong,Hong Kong,Toy Soldier Parachute Drop,33
+31,Disneyland Hong Kong,Hong Kong,Wandering Oaken’s Sliding Sleighs,32
+31,Disneyland Hong Kong,Hong Kong,Frozen Ever After – Presented by Blue Cross,30
+31,Disneyland Hong Kong,Hong Kong,RC Racer,29
+31,Disneyland Hong Kong,Hong Kong,Duffy and Friends Play House,28
+31,Disneyland Hong Kong,Hong Kong,Big Grizzly Mountain Runaway Mine Cars,24
+31,Disneyland Hong Kong,Hong Kong,Iron Man Tech Showcase - Presented by Stark Industries,23
+31,Disneyland Hong Kong,Hong Kong,Dumbo the Flying Elephant,22
+31,Disneyland Hong Kong,Hong Kong,Slinky Dog Spin,21
+31,Disneyland Hong Kong,Hong Kong,Mystic Manor,20
+31,Disneyland Hong Kong,Hong Kong,The Many Adventures of Winnie the Pooh,20
+31,Disneyland Hong Kong,Hong Kong,Jungle River Cruise,18
+31,Disneyland Hong Kong,Hong Kong,Hyperspace Mountain,15
+31,Disneyland Hong Kong,Hong Kong,Mickey's PhilharMagic,15
+31,Disneyland Hong Kong,Hong Kong,Iron Man Experience - Presented by AIA,13
+31,Disneyland Hong Kong,Hong Kong,Animation Academy,12
+31,Disneyland Hong Kong,Hong Kong,Main Street Vehicles,12
+31,Disneyland Hong Kong,Hong Kong,Orbitron,12
+31,Disneyland Hong Kong,Hong Kong,Mad Hatter Tea Cups,11
+31,Disneyland Hong Kong,Hong Kong,"""it's a small world""",10
+31,Disneyland Hong Kong,Hong Kong,Ant-Man and The Wasp: Nano Battle!,10
+31,Disneyland Hong Kong,Hong Kong,Fantasy Gardens,10
+31,Disneyland Hong Kong,Hong Kong,Hong Kong Disneyland Railroad - Main Street Station,9
+31,Disneyland Hong Kong,Hong Kong,Cinderella Carousel,8
+31,Disneyland Hong Kong,Hong Kong,Main Street Corner Cafe Hosted by Coca-Cola®,7
+31,Disneyland Hong Kong,Hong Kong,Rafts to Tarzan's Treehouse,7
+31,Disneyland Hong Kong,Hong Kong,River View Cafe,7
+31,Disneyland Hong Kong,Hong Kong,Fairy Tale Forest,6
+4,Disneyland Park Paris,France,Princess Pavilion,73
+4,Disneyland Park Paris,France,Meet Mickey Mouse,52
+4,Disneyland Park Paris,France,Big Thunder Mountain,44
+4,Disneyland Park Paris,France,Peter Pan's Flight,43
+4,Disneyland Park Paris,France,Disneyland Railroad Main Street Station,42
+4,Disneyland Park Paris,France,Disneyland Railroad Discoveryland Station,32
+4,Disneyland Park Paris,France,Buzz Lightyear Laser Blast,31
+4,Disneyland Park Paris,France,"Autopia, presented by Avis",29
+4,Disneyland Park Paris,France,Star Wars Hyperspace Mountain,28
+4,Disneyland Park Paris,France,Disneyland Railroad Fantasyland Station,27
+4,Disneyland Park Paris,France,Orbitron®,27
+4,Disneyland Park Paris,France,Disneyland Railroad Main Street Station,26
+4,Disneyland Park Paris,France,Dumbo the Flying Elephant,26
+4,Disneyland Park Paris,France,Welcome to Starport: A Star Wars Encounter,25
+4,Disneyland Park Paris,France,Disneyland Railroad Frontierland Depot,22
+4,Disneyland Park Paris,France,Star Tours: The Adventures Continue*,21
+4,Disneyland Park Paris,France,Star Wars Hyperspace Mountain Single Rider,21
+4,Disneyland Park Paris,France,Les Voyages de Pinocchio,20
+4,Disneyland Park Paris,France,Indiana Jones™ and the Temple of Peril,18
+4,Disneyland Park Paris,France,Thunder Mesa Riverboat Landing,18
+4,Disneyland Park Paris,France,Pirates of the Caribbean,17
+4,Disneyland Park Paris,France,Blanche-Neige et les Sept Nains®,16
+4,Disneyland Park Paris,France,Casey Jr. – le Petit Train du Cirque,15
+4,Disneyland Park Paris,France,Phantom Manor,13
+4,Disneyland Park Paris,France,Indiana Jones and the Temple of Peril Single Rider,11
+4,Disneyland Park Paris,France,"""it's a small world""",10
+4,Disneyland Park Paris,France,Le Carrousel de Lancelot,10
+4,Disneyland Park Paris,France,Mickey’s PhilharMagic,10
+4,Disneyland Park Paris,France,Mad Hatter's Tea Cups,8
+4,Disneyland Park Paris,France,"Le Pays des Contes de Fées, presented by Vittel",7
+4,Disneyland Park Paris,France,Main Street Vehicles,7
+4,Disneyland Park Paris,France,Alice's Curious Labyrinth,5
+4,Disneyland Park Paris,France,La Cabane des Robinson,5
+4,Disneyland Park Paris,France,Les Mystères du Nautilus,5
+5,Epcot,United States,Guardians of the Galaxy: Cosmic Rewind,63
+5,Epcot,United States,Remy's Ratatouille Adventure,57
+5,Epcot,United States,Test Track,56
+5,Epcot,United States,Frozen Ever After,52
+5,Epcot,United States,Meet Anna and Elsa at Royal Sommerhus,34
+5,Epcot,United States,Living with the Land – Glimmering Greenhouses,28
+5,Epcot,United States,Meet Beloved Disney Pals at Mickey & Friends,24
+5,Epcot,United States,Mission: SPACE,19
+5,Epcot,United States,Soarin' Across America,17
+5,Epcot,United States,Canada Far and Wide in Circle-Vision 360,14
+5,Epcot,United States,Spaceship Earth,14
+5,Epcot,United States,Turtle Talk With Crush,14
+5,Epcot,United States,Awesome Planet,12
+5,Epcot,United States,Journey Into Imagination With Figment,12
+5,Epcot,United States,Living with the Land,11
+5,Epcot,United States,The Seas with Nemo & Friends,11
+5,Epcot,United States,Gran Fiesta Tour Starring The Three Caballeros,10
+5,Epcot,United States,Disney and Pixar Short Film Festival,8
+5,Epcot,United States,"Journey of Water, Inspired by Moana",6
+30,Shanghai Disneyland,China,Soaring Over the Horizon,80
+30,Shanghai Disneyland,China,Seven Dwarfs Mine Train,69
+30,Shanghai Disneyland,China,Zootopia: Hot Pursuit,65
+30,Shanghai Disneyland,China,Roaring Rapids,54
+30,Shanghai Disneyland,China,Rex’s Racer,52
+30,Shanghai Disneyland,China,TRON Lightcycle Power Run – Presented by Chevrolet,49
+30,Shanghai Disneyland,China,Jet Packs,35
+30,Shanghai Disneyland,China,Dumbo the Flying Elephant,31
+30,Shanghai Disneyland,China,Peter Pan’s Flight,31
+30,Shanghai Disneyland,China,The Many Adventures of Winnie the Pooh,31
+30,Shanghai Disneyland,China,Explorer Canoes,27
+30,Shanghai Disneyland,China,Slinky Dog Spin,25
+30,Shanghai Disneyland,China,Woody’s Roundup,25
+30,Shanghai Disneyland,China,Challenge Trails at Camp Discovery,24
+30,Shanghai Disneyland,China,Pirates of the Caribbean Battle for the Sunken Treasure,24
+30,Shanghai Disneyland,China,Fantasia Carousel,21
+30,Shanghai Disneyland,China,Voyage to the Crystal Grotto,20
+30,Shanghai Disneyland,China,Vista Trail at Camp Discovery,17
+30,Shanghai Disneyland,China,Space Chat With Stitch,16
+30,Shanghai Disneyland,China,Hunny Pot Spin,15
+30,Shanghai Disneyland,China,"TRON Realm, Chevrolet Digital Challenge",12
+30,Shanghai Disneyland,China,Buzz Lightyear Planet Rescue,11
+30,Shanghai Disneyland,China,“Once Upon a Time” Adventure,10
+30,Shanghai Disneyland,China,Become Iron Man at the Marvel Universe,9
+30,Shanghai Disneyland,China,Alice in Wonderland Maze,5
+30,Shanghai Disneyland,China,Marvel Universe,5
+30,Shanghai Disneyland,China,Shipwreck Shore,5
+30,Shanghai Disneyland,China,Siren's Revenge,5
+274,Tokyo Disneyland,Japan,Enchanted Tale of Beauty and the Beast,75
+274,Tokyo Disneyland,Japan,The Happy Ride with Baymax,52
+274,Tokyo Disneyland,Japan,Splash Mountain,48
+274,Tokyo Disneyland,Japan,"Monsters, Inc. Ride & Go Seek!",41
+274,Tokyo Disneyland,Japan,Big Thunder Mountain,39
+274,Tokyo Disneyland,Japan,Pooh's Hunny Hunt,39
+274,Tokyo Disneyland,Japan,Haunted Mansion “Holiday Nightmare”,28
+274,Tokyo Disneyland,Japan,Peter Pan's Flight,25
+274,Tokyo Disneyland,Japan,Dumbo The Flying Elephant,24
+274,Tokyo Disneyland,Japan,Roger Rabbit's Car Toon Spin,18
+274,Tokyo Disneyland,Japan,Jungle Cruise: Wildlife Expeditions,17
+274,Tokyo Disneyland,Japan,Western River Railroad,17
+274,Tokyo Disneyland,Japan,Snow White's Adventures,14
+274,Tokyo Disneyland,Japan,Gadget's Go Coaster,13
+274,Tokyo Disneyland,Japan,Stitch Encounter,13
+274,Tokyo Disneyland,Japan,Beaver Brothers Explorer Canoes,12
+274,Tokyo Disneyland,Japan,Star Tours: The Adventures Continue,12
+274,Tokyo Disneyland,Japan,“it's a small world”,11
+274,Tokyo Disneyland,Japan,Pirates of the Caribbean,11
+274,Tokyo Disneyland,Japan,Castle Carrousel,10
+274,Tokyo Disneyland,Japan,Cinderella's Fairy Tale Hall,10
+274,Tokyo Disneyland,Japan,Country Bear Theater,9
+274,Tokyo Disneyland,Japan,Mickey's PhilharMagic,9
+274,Tokyo Disneyland,Japan,Pinocchio's Daring Journey,9
+274,Tokyo Disneyland,Japan,Westernland Shootin' Gallery,9
+274,Tokyo Disneyland,Japan,Minnie's House,8
+274,Tokyo Disneyland,Japan,Alice's Tea Party,7
+274,Tokyo Disneyland,Japan,Goofy's Paint 'n' Play House,7
+274,Tokyo Disneyland,Japan,Mark Twain Riverboat,7
+274,Tokyo Disneyland,Japan,Omnibus,7
+274,Tokyo Disneyland,Japan,The Enchanted Tiki Room: Stitch Presents “Aloha E Komo Mai!”,7
+274,Tokyo Disneyland,Japan,Chip 'n Dale's Treehouse,5
+274,Tokyo Disneyland,Japan,Donald's Boat,5
+274,Tokyo Disneyland,Japan,Tom Sawyer Island Rafts,5
+275,Tokyo DisneySea,Japan,Anna and Elsa's Frozen Journey,108
+275,Tokyo DisneySea,Japan,Soaring: Fantastic Flight,99
+275,Tokyo DisneySea,Japan,Toy Story Mania!,74
+275,Tokyo DisneySea,Japan,Journey to the Center of the Earth,71
+275,Tokyo DisneySea,Japan,Tower of Terror,63
+275,Tokyo DisneySea,Japan,Rapunzel's Lantern Festival,59
+275,Tokyo DisneySea,Japan,Peter Pan's Never Land Adventure,55
+275,Tokyo DisneySea,Japan,Indiana Jones Adventure®: Temple of the Crystal Skull,47
+275,Tokyo DisneySea,Japan,Raging Spirits,46
+275,Tokyo DisneySea,Japan,Fairy Tinker Bell's Busy Buggies,40
+275,Tokyo DisneySea,Japan,Turtle Talk,25
+275,Tokyo DisneySea,Japan,Nemo & Friends SeaRider,24
+275,Tokyo DisneySea,Japan,The Magic Lamp Theater,21
+275,Tokyo DisneySea,Japan,Venetian Gondolas,20
+275,Tokyo DisneySea,Japan,"20,000 Leagues Under the Sea",19
+275,Tokyo DisneySea,Japan,Blowfish Balloon Race,18
+275,Tokyo DisneySea,Japan,Flounder's Flying Fish Coaster,18
+275,Tokyo DisneySea,Japan,The Whirlpool,14
+275,Tokyo DisneySea,Japan,Jasmine's Flying Carpets,13
+275,Tokyo DisneySea,Japan,DisneySea Electric Railway (American Waterfront),12
+275,Tokyo DisneySea,Japan,DisneySea Electric Railway (Port Discovery),12
+275,Tokyo DisneySea,Japan,Scuttle's Scooters,12
+275,Tokyo DisneySea,Japan,Jumpin' Jellyfish,11
+275,Tokyo DisneySea,Japan,DisneySea Transit Steamer Line (Lost River Delta),9
+275,Tokyo DisneySea,Japan,DisneySea Transit Steamer Line (Mediterranean Harbor),9
+275,Tokyo DisneySea,Japan,DisneySea Transit Steamer Line (American Waterfront),8
+275,Tokyo DisneySea,Japan,Sindbad's Storybook Voyage,7
+275,Tokyo DisneySea,Japan,Big City Vehicles,6
+275,Tokyo DisneySea,Japan,Caravan Carousel,6
+275,Tokyo DisneySea,Japan,The Leonardo Challenge,6

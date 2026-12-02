@@ -36,7 +36,9 @@ park_list <- map_dfr(park_groups, function(group) {
   })
 })
 
-# Retrieve statistics for each park
+
+
+# Retrieve average wait time statistics for each park
 park_rankings <- list()
 
 for (i in seq_len(nrow(park_list))) {
@@ -49,25 +51,41 @@ for (i in seq_len(nrow(park_list))) {
 
   message("Retrieving: ", park_name)
 
-  tables <- read_html(url) |>
-    html_elements("table") |>
-    html_table()
+  # Read webpage and locate the average queue time table
+  page <- read_html(url)
 
-  park_rankings[[i]] <- map_dfr(tables, function(table) {
-    tibble(
-      park_id = park_id,
-      park_name = park_name,
-      country = country,
-      ride = table[[1]],
-      avg_wait_time = table[[2]]
-    )
-  })
+  table_node <- page |>
+    html_element(xpath = paste0(
+      "//table[.//*[self::th or self::td][",
+      "contains(., 'Overall average queue time') or ",
+      "contains(., 'Overall average wait time')]]"
+    ))
+
+  # Check whether the correct table was found
+  if (inherits(table_node, "xml_missing")) {
+    warning("Average wait time table not found for: ", park_name)
+    next
+  }
+
+  # Convert selected table into a data frame
+  table <- html_table(table_node)
+
+  # Organise the extracted statistics
+  park_rankings[[i]] <- tibble(
+    park_id = park_id,
+    park_name = park_name,
+    country = country,
+    ride = as.character(table[[1]]),
+    avg_wait_time = as.character(table[[2]])
+  )
 
   Sys.sleep(2)
 }
 
 # Combine all park statistics
 park_rankings <- bind_rows(park_rankings)
+
+
 
 ```
 
@@ -84,6 +102,36 @@ library(dplyr)
 library(stringr)
 
 captain_rankings <- list()
+
+# Retrieve the number one coaster separately
+url <- "https://captaincoaster.com/en/ranking/?page=1"
+page <- read_html(url)
+
+top_coaster <- html_element(page, "span.font-semibold.livery-type")
+
+ride <- html_text2(top_coaster)
+
+park_name <- html_text2(
+  html_element(page, "span.truncate")
+)
+
+world_rank <- 1
+
+coaster_url <- url_absolute(
+  html_attr(
+    html_element(page, "a[href*='/coasters/']"),
+    "href"
+  ),
+  url
+)
+
+captain_rankings[[1]] <- data.frame(
+  park_name,
+  ride,
+  coaster_score = NA_real_,
+  world_rank,
+  coaster_url
+)
 
 for (i in 1:50) {
 
@@ -136,8 +184,6 @@ captain_rankings_raw <- bind_rows(captain_rankings)
 
 # View raw data
 head(captain_rankings_raw)
-
-
 
 ```
 
@@ -213,13 +259,13 @@ What one row is: [ Each row is a singular ride ]
 ```{r}
 
 # Queue Times: 
-write_csv(park_rankings,"../data/raw/queue_times_park_rankings.csv")
+readr::write_csv(park_rankings,"../data/raw/queue_times_park_rankings.csv")
 
 # Captain Coaster:
-write_csv(captain_rankings_raw,"../data/raw/captain_coaster_rankings.csv")
+readr::write_csv(captain_rankings_raw,"../data/raw/captain_coaster_rankings.csv")
 
 # Coasterpedia: 
-write_csv(details, "../data/raw/coasterpedia_details.csv")
+readr::write_csv(details, "../data/raw/coasterpedia_details.csv")
 
 ```
 
