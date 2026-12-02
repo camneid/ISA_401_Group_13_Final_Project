@@ -26,70 +26,48 @@ park_groups <- fromJSON(
 )
 
 # Create a list of all parks
-park_list <- tibble()
-
-for (group in park_groups) {
-  for (park in group$parks) {
-
-    park_list <- bind_rows(
-      park_list,
-      tibble(
-        park_id = park$id,
-        park_name = park$name,
-        country = park$country
-      )
+park_list <- map_dfr(park_groups, function(group) {
+  map_dfr(group$parks, function(park) {
+    tibble(
+      park_id = park$id,
+      park_name = park$name,
+      country = park$country
     )
-  }
-}
-
-# Create an empty dataset for all ride statistics
-park_rankings <- tibble()
+  })
+})
 
 # Retrieve statistics for each park
+park_rankings <- list()
+
 for (i in seq_len(nrow(park_list))) {
 
   park_id <- park_list$park_id[i]
   park_name <- park_list$park_name[i]
   country <- park_list$country[i]
 
-  url <- paste0(
-    "https://queue-times.com/parks/",
-    park_id,
-    "/stats"
-  )
+  url <- paste0("https://queue-times.com/parks/", park_id, "/stats")
 
   message("Retrieving: ", park_name)
 
-  page <- read_html(url)
-
-  tables <- page |>
+  tables <- read_html(url) |>
     html_elements("table") |>
     html_table()
 
-  for (table in tables) {
-
-    park_data <- tibble(
+  park_rankings[[i]] <- map_dfr(tables, function(table) {
+    tibble(
       park_id = park_id,
       park_name = park_name,
       country = country,
       ride = table[[1]],
       avg_wait_time = table[[2]]
     )
-
-    park_rankings <- bind_rows(
-      park_rankings,
-      park_data
-    )
-  }
+  })
 
   Sys.sleep(2)
 }
 
-# Save all park statistics in one CSV
-write_csv(
-  park_rankings,
-  "../data/raw/queue_times_park_rankings.csv"
-)
+# Combine all park statistics
+park_rankings <- bind_rows(park_rankings)
 
 ```
 
@@ -100,6 +78,7 @@ What one row is: [ Each row is a singular ride in a park ]
 
 ```{r}
 
+
 library(rvest)
 library(dplyr)
 library(stringr)
@@ -108,44 +87,24 @@ captain_rankings <- list()
 
 for (i in 1:50) {
 
-  cat("Accessing ranking page", i, "of 50...\n")
+  cat("Accessing page", i, "of 50...\n")
 
   url <- paste0("https://captaincoaster.com/en/ranking/?page=", i)
   page <- read_html(url)
 
-  # Get first-place coaster separately (page 1 only)
-  if (i == 1) {
-
-    featured <- html_element(page, "a[data-cover][href*='/coasters/']")
-
-    ride <- html_text2(html_element(featured, "span.font-semibold.livery-type"))
-    park_name <- html_text2(html_element(featured, "span.truncate")) |>
-      str_remove("\\s+[–—-]\\s+.*$")
-    coaster_url <- url_absolute(html_attr(featured, "href"), url)
-
-    score_text <- html_text2(read_html(coaster_url))
-
-    coaster_score <- str_match(
-      score_text,
-      regex("(?:SCORE|Duels won)\\s*([0-9]+\\.?[0-9]*)%", ignore_case = TRUE)
-    )[1, 2] |>
-      as.numeric()
-
-    captain_rankings[[1]] <- data.frame(
-      park_name, ride, coaster_score,
-      world_rank = 1, coaster_url
-    )
-  }
-
-  # Get the actual ranking entries
   coasters <- html_elements(page, "a.min-h-18[href*='/coasters/']")
 
   if (length(coasters) == 0) break
 
   for (coaster in coasters) {
 
-    ride <- html_text2(html_element(coaster, "span.font-semibold.leading-tight"))
-    park_name <- html_text2(html_element(coaster, "span.flex-1.truncate"))
+    ride <- html_text2(
+      html_element(coaster, "span.font-semibold.leading-tight")
+    )
+
+    park_name <- html_text2(
+      html_element(coaster, "span.flex-1.truncate")
+    )
 
     world_rank <- as.numeric(html_text2(
       html_element(coaster, xpath = ".//span[contains(@class, 'text-title') and contains(@class, 'livery-type')]")
@@ -156,21 +115,29 @@ for (i in 1:50) {
       "Duels won\\s*([0-9]+\\.?[0-9]*)%"
     )[1, 2])
 
-    coaster_url <- url_absolute(html_attr(coaster, "href"), url)
-
-    captain_rankings[[length(captain_rankings) + 1]] <- data.frame(
-      park_name, ride, coaster_score, world_rank, coaster_url
+    coaster_url <- url_absolute(
+      html_attr(coaster, "href"), url
     )
 
-    cat("  Completed:", ride, "| Rank:", world_rank, "\n")
+    captain_rankings[[length(captain_rankings) + 1]] <- data.frame(
+      park_name,
+      ride,
+      coaster_score,
+      world_rank,
+      coaster_url
+    )
   }
 
   Sys.sleep(1)
 }
 
-# Combine results and remove duplicates
-captain_rankings <- bind_rows(captain_rankings) |>
-  distinct(coaster_url, .keep_all = TRUE)
+# Combine raw data
+captain_rankings_raw <- bind_rows(captain_rankings)
+
+# View raw data
+head(captain_rankings_raw)
+
+
 
 ```
 
@@ -180,102 +147,63 @@ What one row is: [ Each row is a singular ride in park]
 ## Source 3: Coasterpedia
 
 ```{r}
+
+
 library(httr)
 library(jsonlite)
 library(dplyr)
 
-# API access
+# API setup
 api_key <- Sys.getenv("COASTERPEDIA_API_KEY")
-
 url <- "https://api.coasterpedia.net/v1/attractions"
+auth <- add_headers(Authorization = paste("Bearer", api_key))
 
 # Download all roller coasters
-coasters <- data.frame()
+coaster_pages <- list()
 cursor <- NULL
 
 repeat {
 
-  response <- GET(
-    url,
-    add_headers(Authorization = paste("Bearer", api_key)),
-    query = list(
-      type = "coaster",
-      limit = 100,
-      cursor = cursor
-    )
-  )
+  response <- GET(url, auth, query = list(
+    type = "coaster",
+    limit = 100,
+    cursor = cursor
+  ))
 
   stop_for_status(response)
+  data <- fromJSON(content(response, "text"), flatten = TRUE)
 
-  data <- fromJSON(content(response, "text"),
-                   flatten = TRUE)
-
-  coasters <- bind_rows(coasters, data$data)
-
-  cursor <- datametanext_cursor
+  coaster_pages[[length(coaster_pages) + 1]] <- data$data
+  cursor <- data$meta$next_cursor
 
   if (is.null(cursor)) break
 
   Sys.sleep(1)
 }
 
-# Download detailed roller coaster statistics
-details <- data.frame()
+coasters <- bind_rows(coaster_pages)
 
-batches <- split(coasters$id,
-                 ceiling(seq_along(coasters$id) / 50))
+# Download detailed coaster information in batches of 50
+batches <- split(coasters$id, ceiling(seq_along(coasters$id) / 50))
+detail_pages <- list()
 
-for (ids in batches) {
+for (i in seq_along(batches)) {
 
-  response <- GET(
-    url,
-    add_headers(Authorization = paste("Bearer", api_key)),
-    query = list(ids = paste(ids, collapse = ","))
-  )
+  response <- GET(url, auth, query = list(
+    ids = paste(batches[[i]], collapse = ",")
+  ))
 
   stop_for_status(response)
+  data <- fromJSON(content(response, "text"), flatten = TRUE)
 
-  data <- fromJSON(content(response, "text"),
-                   flatten = TRUE)
-
-  details <- bind_rows(details, data$data)
+  detail_pages[[i]] <- data$data
 
   Sys.sleep(1)
 }
 
-# Remove duplicate coaster IDs
-details <- details %>%
-  distinct(id, .keep_all = TRUE)
+details <- bind_rows(detail_pages)
 
-# Extract duration
-duration <- details %>%
-  select(id, name, stats.duration.value) %>%
-  rename(duration_seconds = stats.duration.value)
 
-# Join duration to original dataset
-coasters <- coasters %>%
-  select(-any_of("duration_seconds")) %>%
-  left_join(
-    select(duration, id, duration_seconds),
-    by = "id"
-  )
-
-# View datasets
-View(coasters)
-View(details)
-View(duration)
-
-# Summary statistics
-dim(coasters)
-dim(details)
-names(details)
-summary(coasters)
-summary(duration$duration_seconds)
-
-# Check duration availability
-sum(!is.na(coasters$duration_seconds))
-
-mean(!is.na(coasters$duration_seconds)) * 100
 ```
 
 
@@ -285,13 +213,13 @@ What one row is: [ Each row is a singular ride ]
 ```{r}
 
 # Queue Times: 
-write_csv(park_list,  "../data/raw/queue_times_park_list.csv")
+write_csv(park_rankings,"../data/raw/queue_times_park_rankings.csv")
 
 # Captain Coaster:
-write_csv(captain_rankings,"../data/raw/captain_coaster_rankings.csv")
+write_csv(captain_rankings_raw,"../data/raw/captain_coaster_rankings.csv")
 
 # Coasterpedia: 
-write_csv(duration,"../data/raw/ride_durations.csv")
+write_csv(details, "../data/raw/coasterpedia_details.csv")
 
 ```
 
