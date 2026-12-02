@@ -9,53 +9,48 @@ output:
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 
-library(tidyverse)
-library(rvest)
-library(jsonlite)
 ```
 
 ## Source 1: [Queue-times.com] (web scraping)
 
 ```{r}
-# Retrieve all park information from Queue Times
+
+library(tidyverse)
+library(rvest)
+library(jsonlite)
+
+# Retrieve all park information
 park_groups <- fromJSON(
   "https://queue-times.com/parks.json",
   simplifyVector = FALSE
 )
 
-# Save the raw park listing
-write_json(
-  park_groups,
-  "../data/raw/queue_times_parks.json",
-  pretty = TRUE,
-  auto_unbox = TRUE
-)
+# Create a list of all parks
+park_list <- tibble()
 
-# Retrieve statistics pages for parks listed in Queue Times
-park_list <- map_dfr(park_groups, function(group) {
-  map_dfr(group$parks, function(park) {
-    tibble(
-      park_id = park$id,
-      park_name = park$name,
-      country = park$country
+for (group in park_groups) {
+  for (park in group$parks) {
+
+    park_list <- bind_rows(
+      park_list,
+      tibble(
+        park_id = park$id,
+        park_name = park$name,
+        country = park$country
+      )
     )
-  })
-})
+  }
+}
 
-# Save park metadata
-write_csv(
-  park_list,
-  "../data/raw/queue_times_park_list.csv"
-)
+# Create an empty dataset for all ride statistics
+park_rankings <- tibble()
 
-# Select parks for retrieval
-parks_to_scrape <- park_list
+# Retrieve statistics for each park
+for (i in seq_len(nrow(park_list))) {
 
-# Retrieve and save the original statistics tables
-for (i in seq_len(nrow(parks_to_scrape))) {
-
-  park_id <- parks_to_scrape$park_id[i]
-  park_name <- parks_to_scrape$park_name[i]
+  park_id <- park_list$park_id[i]
+  park_name <- park_list$park_name[i]
+  country <- park_list$country[i]
 
   url <- paste0(
     "https://queue-times.com/parks/",
@@ -65,39 +60,37 @@ for (i in seq_len(nrow(parks_to_scrape))) {
 
   message("Retrieving: ", park_name)
 
-  tryCatch({
+  page <- read_html(url)
 
-    page <- read_html(url)
+  tables <- page |>
+    html_elements("table") |>
+    html_table()
 
-    tables <- page |>
-      html_elements("table") |>
-      html_table()
+  for (table in tables) {
 
-    # Save the retrieved tables without analysis or cleaning
-    write_json(
-      tables,
-      paste0(
-        "../data/raw/queue_times_park_",
-        park_id,
-        "_tables.json"
-      ),
-      pretty = TRUE,
-      auto_unbox = TRUE
+    park_data <- tibble(
+      park_id = park_id,
+      park_name = park_name,
+      country = country,
+      ride = table[[1]],
+      avg_wait_time = table[[2]]
     )
 
-  }, error = function(e) {
-
-    message(
-      "Failed to retrieve ",
-      park_name,
-      ": ",
-      conditionMessage(e)
+    park_rankings <- bind_rows(
+      park_rankings,
+      park_data
     )
-
-  })
+  }
 
   Sys.sleep(2)
 }
+
+# Save all park statistics in one CSV
+write_csv(
+  park_rankings,
+  "../data/raw/queue_times_park_rankings.csv"
+)
+
 ```
 
 
@@ -106,195 +99,79 @@ What one row is: [ Each row is a singular ride in a park ]
 ## Source 2: [captaincoaster.com] (web scraping)
 
 ```{r}
-# Retrieve coaster links from ranking pages
-page_numbers <- 1:42
 
-all_links <- character()
-failed_pages <- integer()
+library(rvest)
+library(dplyr)
+library(stringr)
 
-for (page_number in page_numbers) {
+captain_rankings <- list()
 
-  url <- paste0(
-    "https://captaincoaster.com/en/ranking/?page=",
-    page_number
-  )
+for (i in 1:50) {
 
-  message("Retrieving ranking page: ", page_number)
+  cat("Accessing ranking page", i, "of 50...\n")
 
-  links <- tryCatch({
-
-    page <- read_html(url)
-
-    page |>
-      html_elements("a[href*='/coasters/']") |>
-      html_attr("href") |>
-      url_absolute(url) |>
-      unique() |>
-      keep(~ str_detect(.x, "/coasters/[0-9]+/"))
-
-  }, error = function(e) {
-
-    message(
-      "Failed ranking page ",
-      page_number,
-      ": ",
-      conditionMessage(e)
-    )
-
-    failed_pages <<- c(failed_pages, page_number)
-
-    character()
-  })
-
-  if (length(links) == 0) {
-    failed_pages <- union(failed_pages, page_number)
-  }
-
-  all_links <- c(all_links, links)
-
-  Sys.sleep(2)
-}
-
-# Save retrieved coaster links
-coaster_links <- unique(all_links)
-
-write_csv(
-  tibble(coaster_url = coaster_links),
-  "../data/raw/captain_coaster_links.csv"
-)
-
-# Retrieve individual coaster profiles
-scrape_coaster <- function(url) {
-
+  url <- paste0("https://captaincoaster.com/en/ranking/?page=", i)
   page <- read_html(url)
 
-  # Retrieve coaster name
-  ride <- page |>
-    html_element("h1") |>
-    html_text2() |>
-    str_squish()
+  # Get first-place coaster separately (page 1 only)
+  if (i == 1) {
 
-  # Retrieve park name from page title
-  page_title <- page |>
-    html_element("title") |>
-    html_text2()
+    featured <- html_element(page, "a[data-cover][href*='/coasters/']")
 
-  title_parts <- str_split(
-    page_title,
-    "\\s*•\\s*"
-  )[[1]]
+    ride <- html_text2(html_element(featured, "span.font-semibold.livery-type"))
+    park_name <- html_text2(html_element(featured, "span.truncate")) |>
+      str_remove("\\s+[–—-]\\s+.*$")
+    coaster_url <- url_absolute(html_attr(featured, "href"), url)
 
-  if (length(title_parts) < 3) {
-    stop("Could not extract park name")
+    score_text <- html_text2(read_html(coaster_url))
+
+    coaster_score <- str_match(
+      score_text,
+      regex("(?:SCORE|Duels won)\\s*([0-9]+\\.?[0-9]*)%", ignore_case = TRUE)
+    )[1, 2] |>
+      as.numeric()
+
+    captain_rankings[[1]] <- data.frame(
+      park_name, ride, coaster_score,
+      world_rank = 1, coaster_url
+    )
   }
 
-  park_name <- str_squish(
-    title_parts[length(title_parts) - 1]
-  )
+  # Get the actual ranking entries
+  coasters <- html_elements(page, "a.min-h-18[href*='/coasters/']")
 
-  # Retrieve webpage text
-  page_text <- page |>
-    html_element("body") |>
-    html_text2() |>
-    str_squish()
+  if (length(coasters) == 0) break
 
-  # Retrieve coaster score
-  coaster_score <- str_match(
-    page_text,
-    regex(
-      "SCORE\\s*([0-9]+(?:\\.[0-9]+)?)\\s*%",
-      ignore_case = TRUE
+  for (coaster in coasters) {
+
+    ride <- html_text2(html_element(coaster, "span.font-semibold.leading-tight"))
+    park_name <- html_text2(html_element(coaster, "span.flex-1.truncate"))
+
+    world_rank <- as.numeric(html_text2(
+      html_element(coaster, xpath = ".//span[contains(@class, 'text-title') and contains(@class, 'livery-type')]")
+    ))
+
+    coaster_score <- as.numeric(str_match(
+      html_text2(coaster),
+      "Duels won\\s*([0-9]+\\.?[0-9]*)%"
+    )[1, 2])
+
+    coaster_url <- url_absolute(html_attr(coaster, "href"), url)
+
+    captain_rankings[[length(captain_rankings) + 1]] <- data.frame(
+      park_name, ride, coaster_score, world_rank, coaster_url
     )
-  )[, 2] |>
-    as.numeric()
 
-  # Retrieve worldwide rank
-  world_rank <- str_match(
-    page_text,
-    regex(
-      "RANK\\s*#\\s*([0-9]+)",
-      ignore_case = TRUE
-    )
-  )[, 2] |>
-    as.integer()
-
-  if (is.na(coaster_score) || is.na(world_rank)) {
-    stop("Score or ranking not found")
+    cat("  Completed:", ride, "| Rank:", world_rank, "\n")
   }
 
-  tibble(
-    park_name = park_name,
-    ride = ride,
-    coaster_score = coaster_score,
-    world_rank = world_rank,
-    coaster_url = url
-  )
+  Sys.sleep(1)
 }
 
-# Retrieve profile data for all coasters
-captain_rankings <- tibble(
-  park_name = character(),
-  ride = character(),
-  coaster_score = double(),
-  world_rank = integer(),
-  coaster_url = character()
-)
+# Combine results and remove duplicates
+captain_rankings <- bind_rows(captain_rankings) |>
+  distinct(coaster_url, .keep_all = TRUE)
 
-failed_links <- character()
-
-for (i in seq_along(coaster_links)) {
-
-  url <- coaster_links[i]
-
-  message(
-    "Retrieving coaster ",
-    i,
-    " of ",
-    length(coaster_links)
-  )
-
-  result <- tryCatch(
-    scrape_coaster(url),
-    error = function(e) {
-
-      message(
-        "Failed: ",
-        url,
-        " - ",
-        conditionMessage(e)
-      )
-
-      NULL
-    }
-  )
-
-  if (is.null(result)) {
-
-    failed_links <- c(failed_links, url)
-
-  } else {
-
-    captain_rankings <- bind_rows(
-      captain_rankings,
-      result
-    )
-
-  }
-
-  Sys.sleep(2)
-}
-
-# Save raw coaster score and ranking records
-write_csv(
-  captain_rankings,
-  "../data/raw/captain_coaster_rankings.csv"
-)
-
-# Save unsuccessful profile URLs
-write_csv(
-  tibble(coaster_url = failed_links),
-  "../data/raw/failed_coaster_links.csv"
-)
 ```
 
 
@@ -335,7 +212,7 @@ repeat {
 
   coasters <- bind_rows(coasters, data$data)
 
-  cursor <- data$meta$next_cursor
+  cursor <- datametanext_cursor
 
   if (is.null(cursor)) break
 
@@ -401,4 +278,23 @@ sum(!is.na(coasters$duration_seconds))
 mean(!is.na(coasters$duration_seconds)) * 100
 ```
 
+
+What one row is: [ Each row is a singular ride ]
+
+## Save the raw data
+```{r}
+
+# Queue Times: 
+write_csv(park_list,  "../data/raw/queue_times_park_list.csv")
+
+# Captain Coaster:
+write_csv(captain_rankings,"../data/raw/captain_coaster_rankings.csv")
+
+# Coasterpedia: 
+write_csv(duration,"../data/raw/ride_durations.csv")
+
+```
+
 Write each source to `../data/raw/`.
+
+
