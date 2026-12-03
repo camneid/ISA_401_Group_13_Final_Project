@@ -14,15 +14,12 @@ knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 Our project uses three datasets collected from Queue Times,
 Captain Coaster, and Coasterpedia.
 
-Queue Times provides historical average wait times for
-attractions at amusement parks. Captain Coaster provides
-roller coaster quality scores and worldwide rankings.
-Coasterpedia provides additional information about roller
+The Queue Times data set provides historical average wait times for attractions at amusement parks. The Captain Coaster dataset provides
+roller coaster quality scores and worldwide rankings. The Coasterpedia dataset provides additional information about roller
 coasters, including operating status and ride characteristics.
 
-We import the raw CSV files saved during the acquisition stage.
-The original files are preserved so our cleaning procedures
-can be reproduced.
+We imported the raw CSV files saved during the acquisition stage.
+The original files are preserved so our cleaning procedures can be reproduced.
 
 ```{r import-data}
 library(tidyverse)
@@ -64,12 +61,9 @@ kable(raw_summary)
 
 ## 2. Standardize Names
 
-One challenge when combining datasets from different
-websites is inconsistent naming conventions.
+One challenge we ran into when combining datasets from different websites is inconsistent naming conventions.
 
-For example, two websites may refer to the same
-roller coaster using different capitalization,
-punctuation, spacing, or accented characters.
+For example, two websites may refer to the same roller coaster using different capitalization, punctuation, spacing, or characters.
 
 We created a function that standardizes names by:
 - Converting text to lowercase
@@ -77,8 +71,7 @@ We created a function that standardizes names by:
 - Removing punctuation
 - Removing spaces and other special characters
 
-We retain the original readable names and create
-separate matching identifiers.
+We retain the original readable names and create separate matching identifiers.
 
 ```{r standardize-names}
 clean_name <- function(x) {
@@ -94,15 +87,11 @@ clean_name(c("Magnum XL-200", "Magnum XL 200"))
 
 ## 3. Clean Queue Times
 
-The Queue Times dataset contains the amusement park,
-country, attraction name, and average waiting time.
+The Queue Times dataset contains the amusement park, country, attraction name, and average waiting time.
 
-The average waiting time was originally collected as
-text. We convert it into a numeric variable so it can
-be used in statistical analysis.
+The average waiting time was originally collected as text. We convert it into a numeric variable so it can be used in statistical analysis.
 
-We also remove exact duplicate records and flag
-observations with missing or invalid waiting times.
+We also remove exact duplicate records and flag observations with missing or invalid waiting times.
 
 ```{r clean-queue}
 queue_clean <- queue_raw |>
@@ -160,24 +149,22 @@ cat("Invalid records:", nrow(queue_invalid), "\n")
 cat("Duplicate matching keys:", nrow(queue_duplicates), "\n")
 ```
 
-We do not automatically remove multiple records
-with the same cleaned coaster name. Such cases
-may represent different tracks, duplicated entries,
-or naming inconsistencies requiring investigation.
+We did not automatically remove multiple records with the same cleaned coaster name. Such cases may represent different tracks, duplicated entries, or naming inconsistencies requiring us to dive deeper and investigate further. 
 
 ## 4. Clean Captain Coaster
 
-Captain Coaster provides a quality score and
-worldwide ranking for each roller coaster.
+Captain Coaster provides a quality score and worldwide ranking for each roller coaster.
 
-We standardize the coaster and park names,
-convert scores and rankings to numeric types,
-and identify duplicate webpage URLs.
+We standardize the coaster and park names, convert scores and rankings to numeric types, and identify duplicate webpage URLs.
 
-We preserve missing scores rather than replacing
-them with invented values.
+We preserve missing scores rather than replacing them with invented values.
 
 ```{r clean-captain}
+## Manually input data from html minor scraping issue
+captain_raw[1,1] <- "Six Flags Qiddiya City"
+captain_raw[1,3] <- 100.0
+
+
 captain_clean <- captain_raw |>
   mutate(
     park_name = str_squish(as.character(park_name)),
@@ -248,29 +235,19 @@ cat("Duplicate matching keys:",
     nrow(captain_duplicates), "\n")
 ```
 
-We use coaster URLs to identify repeated Captain
-Coaster records because each webpage is intended
-to represent a specific coaster entry.
+We used coaster URLs to identify repeated Captain Coaster records because each webpage is intended to represent a specific coaster entry.
 
-Duplicate park-and-ride keys are flagged separately
-because coasters with similar names may represent
-distinct tracks or attractions.
+Duplicate park-and-ride keys are flagged separately because coasters with similar names may represent distinct tracks or attractions.
 
 ## 5. Clean Coasterpedia
 
-Coasterpedia provides additional coaster information,
-including unique coaster IDs, coaster names, operating
-statuses, and technical specifications.
+Coasterpedia provides additional coaster information, including unique coaster IDs, coaster names, operating statuses, and technical specifications.
 
 Our raw Coasterpedia dataset contains 124 variables.
 
-We standardize coaster names and operating status,
-remove records missing essential identifiers,
-and eliminate duplicated coaster IDs.
+We standardized coaster names and operating status, remove records missing essential identifiers, and eliminate duplicated coaster IDs.
 
-We retain all operating statuses in the complete
-cleaned dataset so the original inventory is not
-unnecessarily restricted.
+We retain all operating statuses in the complete cleaned dataset so the original inventory is not unnecessarily restricted.
 
 ```{r clean-coasterpedia}
 coasterpedia_clean <- coasterpedia_raw |>
@@ -303,12 +280,9 @@ kable(status_summary)
 
 ### 5.1 Identify Operating Roller Coasters
 
-Operating status matters because an amusement park
-should not receive credit for attractions that are
-permanently closed or unavailable.
+Operating status matters because an amusement park should not receive credit for attractions that are permanently closed or unavailable.
 
-We create a separate dataset containing only
-coasters classified as operating in Coasterpedia.
+We created a separate dataset containing only coasters classified as operating in Coasterpedia.
 
 ```{r operating-coasters}
 coasterpedia_operating <- coasterpedia_clean |>
@@ -325,18 +299,13 @@ cat("Other or missing statuses:",
       nrow(coasterpedia_operating), "\n")
 ```
 
-This classification reflects Coasterpedia's recorded
-operating statuses, not real-time attraction availability.
+This classification reflects Coasterpedia's recorded operating statuses, not real-time attraction availability.
 
 ### 5.2 Check Coasterpedia Missing Values
 
-Because Coasterpedia contains many variables, we
-evaluate missing values before selecting variables
-for our final analysis.
+Because Coasterpedia contains many variables, we evaluate missing values before selecting variables for our final analysis.
 
-We do not automatically remove rows with missing
-technical specifications, since some coasters may
-still have valid information in other fields.
+We did not automatically remove rows with missing technical specifications, since some coasters may still have valid information in other fields.
 
 ```{r coasterpedia-missing}
 coasterpedia_missing <- coasterpedia_clean |>
@@ -367,14 +336,9 @@ kable(
 
 ## 6. Compare Records Before and After Cleaning
 
-To evaluate our cleaning process, we compare the
-number of observations in each raw dataset with
-the number retained after cleaning.
+To evaluate our cleaning process, we compare the number of observations in each raw dataset with the number retained after cleaning.
 
-The number of removed observations does not fully
-represent the cleaning process. Some transformations,
-such as standardizing names or converting variable
-types, improve data quality without removing rows.
+The number of removed observations does not fully represent the cleaning process. Some transformations, such as standardizing names or converting variable types, improve data quality without removing rows.
 
 ```{r cleaning-summary}
 cleaning_summary <- tibble(
@@ -408,12 +372,9 @@ kable(cleaning_summary)
 
 ## 7. Identify Missing and Duplicate Data
 
-We calculate missing-value summaries for our
-cleaned Queue Times and Captain Coaster datasets.
+We calculate missing-value summaries for our cleaned Queue Times and Captain Coaster datasets.
 
-Missing numerical information is retained where
-appropriate and excluded only from calculations
-that require valid values.
+Missing numerical information is retained where appropriate and excluded only from calculations that require valid values.
 
 ```{r missing-summary}
 missing_summary <- bind_rows(
@@ -445,16 +406,11 @@ kable(
 
 ## 8. Match Queue Times and Captain Coaster
 
-After cleaning the individual datasets, we
-identify roller coasters appearing in both
-Queue Times and Captain Coaster.
+After cleaning the individual datasets, we identify roller coasters appearing in both Queue Times and Captain Coaster.
 
-We use the standardized park and coaster names
-as matching identifiers.
+We use the standardized park and coaster names as matching identifiers.
 
-To avoid creating incorrect many-to-many matches,
-we exclude ambiguous matching keys from the
-automatic join and retain them for additional review.
+To avoid creating incorrect many-to-many matches, we exclude ambiguous matching keys from the automatic join and retain them for additional review.
 
 ```{r exact-matching}
 # Find keys that occur exactly once in each dataset
@@ -501,40 +457,26 @@ cat("Parks represented by exact matches:",
     n_distinct(exact_matches$park_key), "\n")
 ```
 
-This initial join identifies exact standardized
-matches. Unmatched records are not automatically
-considered incorrect because the websites may
+This initial join identifies exact standardized matches. Unmatched records are not automatically considered incorrect because the websites may
 use different names or have different coverage.
 
 ## 9. Document Additional Matching Limitations
 
-Even after standardizing names, some roller
-coasters may remain unmatched because of alternate
-attraction names, multiple coaster tracks,
+Even after standardizing names, some roller coasters may remain unmatched because of alternate attraction names, multiple coaster tracks,
 historical ride names, or missing source coverage.
 
-Fuzzy matching and manual verification can improve
-the matching process. However, similarity scores
-alone are not sufficient evidence that two records
-refer to the same physical attraction.
+Fuzzy matching and manual verification can improve the matching process. However, similarity scores alone are not sufficient evidence that two records refer to the same physical attraction.
 
-We therefore preserve the unmatched records for
-review rather than automatically combining
-potentially incorrect matches.
+We therefore preserve the unmatched records for review rather than automatically combining potentially incorrect matches.
 
-Coasterpedia also requires additional record
-linkage before its operating statuses can be
-reliably applied to the Captain Coaster records.
-Matching by coaster name alone may incorrectly
-combine different attractions at different parks.
+Coasterpedia also requires additional record linkage before its operating statuses can be reliably applied to the Captain Coaster records.
+Matching by coaster name alone may incorrectly combine different attractions at different parks.
 
 ## 10. Save the Cleaned Data
 
-We export the cleaned datasets to the processed
-data folder, keeping the raw data unchanged.
+We export the cleaned datasets to the processed data folder, keeping the raw data unchanged.
 
-These processed files will be used in the
-analysis stage of the project.
+These processed files will be used in the analysis stage of the project.
 
 ```{r save-cleaned-data}
 dir.create(
@@ -598,28 +540,13 @@ cat("Cleaning complete. Processed files saved.\n")
 
 ## 11. Summary and Limitations
 
-Our data-cleaning process prepares three independently
-collected datasets for further analysis.
+Our data-cleaning process prepares three independently collected datasets for further analysis.
 
-We standardized coaster and park names, converted
-numerical variables, removed identified duplicates,
-evaluated missing values, and created consistent
-matching identifiers.
+We standardized coaster and park names, converted numerical variables, removed identified duplicates, evaluated missing values, and created consistent matching identifiers.
 
-We also separated roller coasters based on their
-recorded operating statuses and identified
-observations that could not be automatically matched
-between sources.
+We also separated roller coasters based on their recorded operating statuses and identified observations that could not be automatically matched between sources.
 
-Several limitations remain. First, source coverage
-varies across the three websites. Second, the data
-may include historical attractions and changing ride
-names. Third, some roller coasters have multiple
-tracks represented differently across the datasets.
-Finally, missing technical specifications or
-wait-time records may limit some comparisons.
+Several limitations remain. First, source coverage varies across the three websites. Second, the data may include historical attractions and changing ride names. Third, some roller coasters have multiple tracks represented differently across the datasets. Finally, missing technical specifications or wait-time records may limit some comparisons.
 
-By preserving the raw datasets and documenting the
-cleaning decisions, our process can be reproduced
-and reviewed before the final amusement park
-ranking model is developed.
+By preserving the raw datasets and documenting the cleaning decisions, our process can be reproduced
+and reviewed before the final amusement park ranking model is developed.
