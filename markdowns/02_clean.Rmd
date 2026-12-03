@@ -9,15 +9,617 @@ output:
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 ```
+## 1. Read the Raw Data
 
-## Read the raw data
+Our project uses three datasets collected from Queue Times,
+Captain Coaster, and Coasterpedia.
 
-Read from `../data/raw/`.
+Queue Times provides historical average wait times for
+attractions at amusement parks. Captain Coaster provides
+roller coaster quality scores and worldwide rankings.
+Coasterpedia provides additional information about roller
+coasters, including operating status and ride characteristics.
 
-## Clean each source
+We import the raw CSV files saved during the acquisition stage.
+The original files are preserved so our cleaning procedures
+can be reproduced.
 
-Types, formats, missing values, duplicates.
+```{r import-data}
+library(tidyverse)
+library(stringi)
+library(knitr)
 
-## Save the cleaned data
+queue_raw <- read_csv(
+  "../data/raw/queue_times_park_rankings.csv",
+  show_col_types = FALSE
+)
 
-Write to `../data/processed/`.
+captain_raw <- read_csv(
+  "../data/raw/captain_coaster_rankings.csv",
+  show_col_types = FALSE
+)
+
+coasterpedia_raw <- read_csv(
+  "../data/raw/coasterpedia_details.csv",
+  show_col_types = FALSE
+)
+
+# Check dataset dimensions
+raw_summary <- tibble(
+  source = c("Queue Times", "Captain Coaster", "Coasterpedia"),
+  rows = c(
+    nrow(queue_raw),
+    nrow(captain_raw),
+    nrow(coasterpedia_raw)
+  ),
+  columns = c(
+    ncol(queue_raw),
+    ncol(captain_raw),
+    ncol(coasterpedia_raw)
+  )
+)
+
+kable(raw_summary)
+```
+
+## 2. Standardize Names
+
+One challenge when combining datasets from different
+websites is inconsistent naming conventions.
+
+For example, two websites may refer to the same
+roller coaster using different capitalization,
+punctuation, spacing, or accented characters.
+
+We created a function that standardizes names by:
+- Converting text to lowercase
+- Removing accented characters
+- Removing punctuation
+- Removing spaces and other special characters
+
+We retain the original readable names and create
+separate matching identifiers.
+
+```{r standardize-names}
+clean_name <- function(x) {
+  x |>
+    str_to_lower() |>
+    stri_trans_general("Latin-ASCII") |>
+    str_replace_all("[^a-z0-9]", "")
+}
+
+# Example
+clean_name(c("Magnum XL-200", "Magnum XL 200"))
+```
+
+## 3. Clean Queue Times
+
+The Queue Times dataset contains the amusement park,
+country, attraction name, and average waiting time.
+
+The average waiting time was originally collected as
+text. We convert it into a numeric variable so it can
+be used in statistical analysis.
+
+We also remove exact duplicate records and flag
+observations with missing or invalid waiting times.
+
+```{r clean-queue}
+queue_clean <- queue_raw |>
+  mutate(
+    park_name = str_squish(as.character(park_name)),
+    ride = str_squish(as.character(ride)),
+
+    avg_wait_mins = parse_number(
+      as.character(avg_wait_time)
+    ),
+
+    park_key = clean_name(park_name),
+    ride_key = clean_name(ride)
+  ) |>
+  distinct()
+
+# Records with missing or invalid values
+queue_invalid <- queue_clean |>
+  filter(
+    is.na(park_key) |
+    is.na(ride_key) |
+    park_key == "" |
+    ride_key == "" |
+    is.na(avg_wait_mins) |
+    avg_wait_mins < 0
+  )
+
+# Retain records suitable for wait-time analysis
+queue_clean <- queue_clean |>
+  filter(
+    !is.na(park_key),
+    !is.na(ride_key),
+    park_key != "",
+    ride_key != "",
+    !is.na(avg_wait_mins),
+    avg_wait_mins >= 0
+  ) |>
+  select(
+    park_id,
+    park_name,
+    country,
+    ride,
+    avg_wait_mins,
+    park_key,
+    ride_key
+  )
+
+# Check for remaining duplicate matching keys
+queue_duplicates <- queue_clean |>
+  count(park_key, ride_key) |>
+  filter(n > 1)
+
+cat("Cleaned Queue Times records:", nrow(queue_clean), "\n")
+cat("Invalid records:", nrow(queue_invalid), "\n")
+cat("Duplicate matching keys:", nrow(queue_duplicates), "\n")
+```
+
+We do not automatically remove multiple records
+with the same cleaned coaster name. Such cases
+may represent different tracks, duplicated entries,
+or naming inconsistencies requiring investigation.
+
+## 4. Clean Captain Coaster
+
+Captain Coaster provides a quality score and
+worldwide ranking for each roller coaster.
+
+We standardize the coaster and park names,
+convert scores and rankings to numeric types,
+and identify duplicate webpage URLs.
+
+We preserve missing scores rather than replacing
+them with invented values.
+
+```{r clean-captain}
+captain_clean <- captain_raw |>
+  mutate(
+    park_name = str_squish(as.character(park_name)),
+    ride = str_squish(as.character(ride)),
+
+    coaster_score = parse_number(
+      as.character(coaster_score)
+    ),
+
+    world_rank = as.integer(world_rank),
+
+    park_key = clean_name(park_name),
+    ride_key = clean_name(ride)
+  )
+
+# Identify duplicated coaster URLs
+captain_duplicate_urls <- captain_clean |>
+  filter(
+    !is.na(coaster_url),
+    duplicated(coaster_url) |
+      duplicated(coaster_url, fromLast = TRUE)
+  )
+
+# Remove duplicate URLs, keeping one record
+captain_clean <- captain_clean |>
+  distinct(coaster_url, .keep_all = TRUE) |>
+  filter(
+    !is.na(park_key),
+    !is.na(ride_key),
+    park_key != "",
+    ride_key != ""
+  )
+
+# Flag invalid scores and rankings
+captain_invalid <- captain_clean |>
+  filter(
+    (!is.na(coaster_score) &
+       (coaster_score < 0 | coaster_score > 100)) |
+    (!is.na(world_rank) & world_rank < 1)
+  )
+
+# Remove invalid numerical values from usable data
+captain_clean <- captain_clean |>
+  mutate(
+    coaster_score = if_else(
+      coaster_score >= 0 & coaster_score <= 100,
+      coaster_score,
+      NA_real_
+    ),
+    world_rank = if_else(
+      world_rank >= 1,
+      world_rank,
+      NA_integer_
+    )
+  )
+
+# Check remaining repeated matching keys
+captain_duplicates <- captain_clean |>
+  count(park_key, ride_key) |>
+  filter(n > 1)
+
+cat("Captain Coaster records:", nrow(captain_clean), "\n")
+cat("Duplicated URL rows:",
+    nrow(captain_duplicate_urls), "\n")
+cat("Invalid score/rank records:",
+    nrow(captain_invalid), "\n")
+cat("Duplicate matching keys:",
+    nrow(captain_duplicates), "\n")
+```
+
+We use coaster URLs to identify repeated Captain
+Coaster records because each webpage is intended
+to represent a specific coaster entry.
+
+Duplicate park-and-ride keys are flagged separately
+because coasters with similar names may represent
+distinct tracks or attractions.
+
+## 5. Clean Coasterpedia
+
+Coasterpedia provides additional coaster information,
+including unique coaster IDs, coaster names, operating
+statuses, and technical specifications.
+
+Our raw Coasterpedia dataset contains 124 variables.
+
+We standardize coaster names and operating status,
+remove records missing essential identifiers,
+and eliminate duplicated coaster IDs.
+
+We retain all operating statuses in the complete
+cleaned dataset so the original inventory is not
+unnecessarily restricted.
+
+```{r clean-coasterpedia}
+coasterpedia_clean <- coasterpedia_raw |>
+  mutate(
+    id = as.numeric(id),
+
+    name = str_squish(as.character(name)),
+
+    ride_key = clean_name(name),
+
+    status = str_to_lower(
+      str_squish(as.character(status))
+    )
+  ) |>
+  filter(
+    !is.na(id),
+    !is.na(name),
+    name != "",
+    !is.na(ride_key),
+    ride_key != ""
+  ) |>
+  distinct(id, .keep_all = TRUE)
+
+# Count records by operating status
+status_summary <- coasterpedia_clean |>
+  count(status, sort = TRUE)
+
+kable(status_summary)
+```
+
+### 5.1 Identify Operating Roller Coasters
+
+Operating status matters because an amusement park
+should not receive credit for attractions that are
+permanently closed or unavailable.
+
+We create a separate dataset containing only
+coasters classified as operating in Coasterpedia.
+
+```{r operating-coasters}
+coasterpedia_operating <- coasterpedia_clean |>
+  filter(status == "operating")
+
+cat("Total cleaned coaster records:",
+    nrow(coasterpedia_clean), "\n")
+
+cat("Recorded as operating:",
+    nrow(coasterpedia_operating), "\n")
+
+cat("Other or missing statuses:",
+    nrow(coasterpedia_clean) -
+      nrow(coasterpedia_operating), "\n")
+```
+
+This classification reflects Coasterpedia's recorded
+operating statuses, not real-time attraction availability.
+
+### 5.2 Check Coasterpedia Missing Values
+
+Because Coasterpedia contains many variables, we
+evaluate missing values before selecting variables
+for our final analysis.
+
+We do not automatically remove rows with missing
+technical specifications, since some coasters may
+still have valid information in other fields.
+
+```{r coasterpedia-missing}
+coasterpedia_missing <- coasterpedia_clean |>
+  summarise(
+    across(
+      everything(),
+      ~ sum(is.na(.x))
+    )
+  ) |>
+  pivot_longer(
+    everything(),
+    names_to = "variable",
+    values_to = "missing_count"
+  ) |>
+  mutate(
+    missing_pct = round(
+      100 * missing_count / nrow(coasterpedia_clean),
+      2
+    )
+  ) |>
+  arrange(desc(missing_pct))
+
+kable(
+  head(coasterpedia_missing, 25),
+  caption = "25 Coasterpedia variables with the most missing data"
+)
+```
+
+## 6. Compare Records Before and After Cleaning
+
+To evaluate our cleaning process, we compare the
+number of observations in each raw dataset with
+the number retained after cleaning.
+
+The number of removed observations does not fully
+represent the cleaning process. Some transformations,
+such as standardizing names or converting variable
+types, improve data quality without removing rows.
+
+```{r cleaning-summary}
+cleaning_summary <- tibble(
+  source = c(
+    "Queue Times",
+    "Captain Coaster",
+    "Coasterpedia"
+  ),
+
+  raw_rows = c(
+    nrow(queue_raw),
+    nrow(captain_raw),
+    nrow(coasterpedia_raw)
+  ),
+
+  cleaned_rows = c(
+    nrow(queue_clean),
+    nrow(captain_clean),
+    nrow(coasterpedia_clean)
+  )
+) |>
+  mutate(
+    rows_removed = raw_rows - cleaned_rows,
+    percent_retained = round(
+      100 * cleaned_rows / raw_rows, 2
+    )
+  )
+
+kable(cleaning_summary)
+```
+
+## 7. Identify Missing and Duplicate Data
+
+We calculate missing-value summaries for our
+cleaned Queue Times and Captain Coaster datasets.
+
+Missing numerical information is retained where
+appropriate and excluded only from calculations
+that require valid values.
+
+```{r missing-summary}
+missing_summary <- bind_rows(
+  queue_clean |>
+    summarise(across(everything(), ~ sum(is.na(.x)))) |>
+    pivot_longer(
+      everything(),
+      names_to = "variable",
+      values_to = "missing_count"
+    ) |>
+    mutate(source = "Queue Times"),
+
+  captain_clean |>
+    summarise(across(everything(), ~ sum(is.na(.x)))) |>
+    pivot_longer(
+      everything(),
+      names_to = "variable",
+      values_to = "missing_count"
+    ) |>
+    mutate(source = "Captain Coaster")
+)
+
+kable(
+  missing_summary |>
+    filter(missing_count > 0) |>
+    arrange(desc(missing_count))
+)
+```
+
+## 8. Match Queue Times and Captain Coaster
+
+After cleaning the individual datasets, we
+identify roller coasters appearing in both
+Queue Times and Captain Coaster.
+
+We use the standardized park and coaster names
+as matching identifiers.
+
+To avoid creating incorrect many-to-many matches,
+we exclude ambiguous matching keys from the
+automatic join and retain them for additional review.
+
+```{r exact-matching}
+# Find keys that occur exactly once in each dataset
+
+queue_unique <- queue_clean |>
+  add_count(park_key, ride_key, name = "key_count") |>
+  filter(key_count == 1) |>
+  select(-key_count)
+
+captain_unique <- captain_clean |>
+  add_count(park_key, ride_key, name = "key_count") |>
+  filter(key_count == 1) |>
+  select(-key_count)
+
+# Join matching roller coasters
+exact_matches <- queue_unique |>
+  inner_join(
+    captain_unique |>
+      select(
+        park_key,
+        ride_key,
+        coaster_score,
+        world_rank,
+        coaster_url
+      ),
+    by = c("park_key", "ride_key"),
+    relationship = "one-to-one"
+  )
+
+# Identify unmatched Captain Coaster records
+unmatched_coasters <- captain_clean |>
+  anti_join(
+    exact_matches,
+    by = "coaster_url"
+  )
+
+cat("Exact matched records:",
+    nrow(exact_matches), "\n")
+
+cat("Unmatched Captain Coaster records:",
+    nrow(unmatched_coasters), "\n")
+
+cat("Parks represented by exact matches:",
+    n_distinct(exact_matches$park_key), "\n")
+```
+
+This initial join identifies exact standardized
+matches. Unmatched records are not automatically
+considered incorrect because the websites may
+use different names or have different coverage.
+
+## 9. Document Additional Matching Limitations
+
+Even after standardizing names, some roller
+coasters may remain unmatched because of alternate
+attraction names, multiple coaster tracks,
+historical ride names, or missing source coverage.
+
+Fuzzy matching and manual verification can improve
+the matching process. However, similarity scores
+alone are not sufficient evidence that two records
+refer to the same physical attraction.
+
+We therefore preserve the unmatched records for
+review rather than automatically combining
+potentially incorrect matches.
+
+Coasterpedia also requires additional record
+linkage before its operating statuses can be
+reliably applied to the Captain Coaster records.
+Matching by coaster name alone may incorrectly
+combine different attractions at different parks.
+
+## 10. Save the Cleaned Data
+
+We export the cleaned datasets to the processed
+data folder, keeping the raw data unchanged.
+
+These processed files will be used in the
+analysis stage of the project.
+
+```{r save-cleaned-data}
+dir.create(
+  "../data/processed",
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+write_csv(
+  queue_clean,
+  "../data/processed/queue_times_clean.csv"
+)
+
+write_csv(
+  captain_clean,
+  "../data/processed/captain_coaster_clean.csv"
+)
+
+write_csv(
+  coasterpedia_clean,
+  "../data/processed/coasterpedia_clean.csv"
+)
+
+write_csv(
+  coasterpedia_operating,
+  "../data/processed/coasterpedia_operating.csv"
+)
+
+write_csv(
+  exact_matches,
+  "../data/processed/exact_coaster_matches.csv"
+)
+
+write_csv(
+  unmatched_coasters,
+  "../data/processed/unmatched_coasters.csv"
+)
+
+write_csv(
+  cleaning_summary,
+  "../data/processed/cleaning_summary.csv"
+)
+
+write_csv(
+  coasterpedia_missing,
+  "../data/processed/coasterpedia_missing_summary.csv"
+)
+
+write_csv(
+  queue_duplicates,
+  "../data/processed/queue_duplicate_keys.csv"
+)
+
+write_csv(
+  captain_duplicates,
+  "../data/processed/captain_duplicate_keys.csv"
+)
+
+cat("Cleaning complete. Processed files saved.\n")
+```
+
+## 11. Summary and Limitations
+
+Our data-cleaning process prepares three independently
+collected datasets for further analysis.
+
+We standardized coaster and park names, converted
+numerical variables, removed identified duplicates,
+evaluated missing values, and created consistent
+matching identifiers.
+
+We also separated roller coasters based on their
+recorded operating statuses and identified
+observations that could not be automatically matched
+between sources.
+
+Several limitations remain. First, source coverage
+varies across the three websites. Second, the data
+may include historical attractions and changing ride
+names. Third, some roller coasters have multiple
+tracks represented differently across the datasets.
+Finally, missing technical specifications or
+wait-time records may limit some comparisons.
+
+By preserving the raw datasets and documenting the
+cleaning decisions, our process can be reproduced
+and reviewed before the final amusement park
+ranking model is developed.
