@@ -241,13 +241,13 @@ Duplicate park-and-ride keys are flagged separately because coasters with simila
 
 ## 5. Clean Coasterpedia
 
-Coasterpedia provides additional coaster information, including unique coaster IDs, coaster names, operating statuses, and technical specifications.
+Coasterpedia provides additional coaster information, including unique coaster IDs, coaster names, operating statuses, park/location information, and technical specifications.
 
-Our raw Coasterpedia dataset contains 124 variables.
+Our raw Coasterpedia dataset contains 124 variables. Because the park-identification field is important for later record linkage, we retain the source columns in the cleaned dataset rather than selecting only a small set of variables.
 
-We standardized coaster names and operating status, remove records missing essential identifiers, and eliminate duplicated coaster IDs.
+We standardize coaster names and operating status, remove records missing essential coaster identifiers, and eliminate duplicated coaster IDs.
 
-We retain all operating statuses in the complete cleaned dataset so the original inventory is not unnecessarily restricted.
+We retain all operating statuses in the complete cleaned dataset so the original inventory is not unnecessarily restricted. The cleaned Coasterpedia file will be used in the merge stage to generate park-specific fuzzy-match suggestions for manual verification; coaster names alone will not be treated as sufficient evidence of a match.
 
 ```{r clean-coasterpedia}
 coasterpedia_clean <- coasterpedia_raw |>
@@ -278,30 +278,8 @@ status_summary <- coasterpedia_clean |>
 kable(status_summary)
 ```
 
-### 5.1 Identify Operating Roller Coasters
 
-Operating status matters because an amusement park should not receive credit for attractions that are permanently closed or unavailable.
-
-We created a separate dataset containing only coasters classified as operating in Coasterpedia.
-
-```{r operating-coasters}
-coasterpedia_operating <- coasterpedia_clean |>
-  filter(status == "operating")
-
-cat("Total cleaned coaster records:",
-    nrow(coasterpedia_clean), "\n")
-
-cat("Recorded as operating:",
-    nrow(coasterpedia_operating), "\n")
-
-cat("Other or missing statuses:",
-    nrow(coasterpedia_clean) -
-      nrow(coasterpedia_operating), "\n")
-```
-
-This classification reflects Coasterpedia's recorded operating statuses, not real-time attraction availability.
-
-### 5.2 Check Coasterpedia Missing Values
+### 5.1 Check Coasterpedia Missing Values
 
 Because Coasterpedia contains many variables, we evaluate missing values before selecting variables for our final analysis.
 
@@ -328,11 +306,85 @@ coasterpedia_missing <- coasterpedia_clean |>
   ) |>
   arrange(desc(missing_pct))
 
-kable(
-  head(coasterpedia_missing, 25),
-  caption = "25 Coasterpedia variables with the most missing data"
-)
 ```
+
+We reviewed which Coasterpedia variables we want to keep based on how important we think they could be for an analysis and the completion rate.
+
+We removed all of the columns that were completely or largely empty.
+
+```{r coasterpedia-remove-cols}
+
+# Remove unnecessary Coasterpedia columns
+coasterpedia_clean <- coasterpedia_clean |>
+  select(
+    -any_of(c(
+      "manufacturers",
+      "products",
+      "designers",
+      "videos",
+      "restraints",
+      "categories",
+      "replaced_by",
+      "replaced",
+      "builders",
+      "coaster.elements",
+      "coaster.trains",
+      "coaster.train_manufacturers",
+      "history.names",
+      "history.locations",
+      "coaster.tracks",
+      "restrictions.min_height_upside_down.value",
+      "restrictions.min_height_upside_down.unit",
+      "restrictions.min_height_upside_down.entered.value",
+      "restrictions.min_height_upside_down.entered.unit",
+      "restrictions.children_only",
+      "restrictions.max_age",
+      "restrictions.max_height_without_child.value",
+      "restrictions.max_height_without_child.unit",
+      "restrictions.max_height_without_child.entered.value",
+      "restrictions.max_height_without_child.entered.unit",
+      "restrictions.max_weight.value",
+      "restrictions.max_weight.unit",
+      "restrictions.max_weight.entered.value",
+      "restrictions.max_weight.entered.unit",
+      "dates.closing.edtf",
+      "dates.closing.earliest",
+      "dates.closing.latest",
+      "stats.bank_angle",
+      "restrictions.min_age",
+      "restrictions.min_age_unaccompanied",
+      "location.area.subsection",
+      "stats.elevation_difference.value",
+      "stats.elevation_difference.unit",
+      "stats.elevation_difference.entered.value",
+      "stats.elevation_difference.entered.unit",
+      "settlement.pending_revision",
+      "settlement.settles_at",
+      "location.owner.id",
+      "dates.opening.edtf",
+      "dates.opening.earliest",
+      "dates.opening.latest",
+      "stats.inversions.rider",
+      "coaster.support_material",
+      "restrictions.max_height.value",
+      "restrictions.max_height.unit",
+      "restrictions.max_height.entered.value",
+      "restrictions.max_height.entered.unit",
+      "location.owner.name",
+      "stats.max_angle",
+      "cost.text",
+      "restrictions.min_height_unaccompanied.value",
+      "restrictions.min_height_unaccompanied.unit",
+      "restrictions.min_height_unaccompanied.entered.value",
+      "restrictions.min_height_unaccompanied.entered.unit"
+    ))
+  )
+
+# Check the remaining number of columns
+cat("Remaining Coasterpedia columns:", ncol(coasterpedia_clean), "\n")
+
+```
+
 
 ## 6. Compare Records Before and After Cleaning
 
@@ -404,79 +456,42 @@ kable(
 )
 ```
 
-## 8. Match Queue Times and Captain Coaster
+## 8. Prepare the Cleaned Data for Merging
 
-After cleaning the individual datasets, we identify roller coasters appearing in both Queue Times and Captain Coaster.
+The cleaned Queue Times and Captain Coaster datasets both contain standardized
+`park_key` and `ride_key` identifiers. These keys will be used in the separate
+merging stage.
 
-We use the standardized park and coaster names as matching identifiers.
+The cleaned Coasterpedia dataset contains a standardized `ride_key` and
+retains its original park/location columns. Matching by coaster name alone
+may incorrectly combine different attractions at different parks. The merge
+document therefore inspects the Coasterpedia park-identification fields,
+creates park-specific fuzzy-match suggestions, and requires manual approval
+before adding Coasterpedia metadata to the Queue Times–Captain Coaster matches.
 
-To avoid creating incorrect many-to-many matches, we exclude ambiguous matching keys from the automatic join and retain them for additional review.
-
-```{r exact-matching}
-# Find keys that occur exactly once in each dataset
-
-queue_unique <- queue_clean |>
-  add_count(park_key, ride_key, name = "key_count") |>
-  filter(key_count == 1) |>
-  select(-key_count)
-
-captain_unique <- captain_clean |>
-  add_count(park_key, ride_key, name = "key_count") |>
-  filter(key_count == 1) |>
-  select(-key_count)
-
-# Join matching roller coasters
-exact_matches <- queue_unique |>
-  inner_join(
-    captain_unique |>
-      select(
-        park_key,
-        ride_key,
-        coaster_score,
-        world_rank,
-        coaster_url
-      ),
-    by = c("park_key", "ride_key"),
-    relationship = "one-to-one"
-  )
-
-# Identify unmatched Captain Coaster records
-unmatched_coasters <- captain_clean |>
-  anti_join(
-    exact_matches,
-    by = "coaster_url"
-  )
-
-cat("Exact matched records:",
-    nrow(exact_matches), "\n")
-
-cat("Unmatched Captain Coaster records:",
-    nrow(unmatched_coasters), "\n")
-
-cat("Parks represented by exact matches:",
-    n_distinct(exact_matches$park_key), "\n")
-```
-
-This initial join identifies exact standardized matches. Unmatched records are not automatically considered incorrect because the websites may
-use different names or have different coverage.
+The merge document imports the cleaned files from `../data/processed/`,
+checks ambiguous Queue Times and Captain Coaster keys, performs the exact
+two-source join, and documents records that do not match.
 
 ## 9. Document Additional Matching Limitations
 
 Even after standardizing names, some roller coasters may remain unmatched because of alternate attraction names, multiple coaster tracks,
 historical ride names, or missing source coverage.
 
-Fuzzy matching and manual verification can improve the matching process. However, similarity scores alone are not sufficient evidence that two records refer to the same physical attraction.
+The separate merge stage reports unmatched and ambiguous records for review rather
+than automatically combining potentially incorrect matches.
 
-We therefore preserve the unmatched records for review rather than automatically combining potentially incorrect matches.
-
-Coasterpedia also requires additional record linkage before its operating statuses can be reliably applied to the Captain Coaster records.
-Matching by coaster name alone may incorrectly combine different attractions at different parks.
+Coasterpedia requires park-specific record linkage before its operating statuses
+can reliably be applied to the Queue Times–Captain Coaster matches. The merge
+stage generates fuzzy-match candidates within the same park and leaves the
+final decision to manual verification; similarity alone is not treated as proof
+of a match.
 
 ## 10. Save the Cleaned Data
 
 We export the cleaned datasets to the processed data folder, keeping the raw data unchanged.
 
-These processed files will be used in the analysis stage of the project.
+These processed files will be used in the merge and analysis stages of the project. Coasterpedia is saved as a complete cleaned source so its park/location field can be inspected and used for candidate matching in the merge document.
 
 ```{r save-cleaned-data}
 dir.create(
@@ -500,51 +515,14 @@ write_csv(
   "../data/processed/coasterpedia_clean.csv"
 )
 
-write_csv(
-  coasterpedia_operating,
-  "../data/processed/coasterpedia_operating.csv"
-)
 
-write_csv(
-  exact_matches,
-  "../data/processed/exact_coaster_matches.csv"
-)
-
-write_csv(
-  unmatched_coasters,
-  "../data/processed/unmatched_coasters.csv"
-)
-
-write_csv(
-  cleaning_summary,
-  "../data/processed/cleaning_summary.csv"
-)
-
-write_csv(
-  coasterpedia_missing,
-  "../data/processed/coasterpedia_missing_summary.csv"
-)
-
-write_csv(
-  queue_duplicates,
-  "../data/processed/queue_duplicate_keys.csv"
-)
-
-write_csv(
-  captain_duplicates,
-  "../data/processed/captain_duplicate_keys.csv"
-)
-
-cat("Cleaning complete. Processed files saved.\n")
 ```
 
 ## 11. Summary and Limitations
 
-Our data-cleaning process prepares three independently collected datasets for further analysis.
-
 We standardized coaster and park names, converted numerical variables, removed identified duplicates, evaluated missing values, and created consistent matching identifiers.
 
-We also separated roller coasters based on their recorded operating statuses and identified observations that could not be automatically matched between sources.
+We also separated roller coasters based on their recorded operating statuses and prepared consistent identifiers for the separate merging stage. Coasterpedia's original park/location fields are retained so they can support the later park-specific fuzzy-matching review.
 
 Several limitations remain. First, source coverage varies across the three websites. Second, the data may include historical attractions and changing ride names. Third, some roller coasters have multiple tracks represented differently across the datasets. Finally, missing technical specifications or wait-time records may limit some comparisons.
 

@@ -885,13 +885,13 @@ park_id,park_name,country,ride,avg_wait_time
 285,Legoland Japan,Japan,Submarine Adventure,8
 285,Legoland Japan,Japan,The Dragon,8
 285,Legoland Japan,Japan,Beetle Bounce,7
-285,Legoland Japan,Japan,Brick Party,7
 285,Legoland Japan,Japan,Cat Cloud Busters,7
 285,Legoland Japan,Japan,City Airport,7
 285,Legoland Japan,Japan,Driving School,7
 285,Legoland Japan,Japan,Lost Kingdom Adventure,7
 285,Legoland Japan,Japan,Splash Battle,7
 285,Legoland Japan,Japan,Anchors Away!,6
+285,Legoland Japan,Japan,Brick Party,6
 285,Legoland Japan,Japan,Cargo Ace,6
 285,Legoland Japan,Japan,DUPLO® Express,6
 285,Legoland Japan,Japan,Merlin's Challenge,6
@@ -979,7 +979,7 @@ park_id,park_name,country,ride,avg_wait_time
 319,Beto Carrero World,Brazil,Rebuliço,34
 319,Beto Carrero World,Brazil,Roda-Gigante,33
 319,Beto Carrero World,Brazil,Ferrovia DinoMagic,30
-319,Beto Carrero World,Brazil,NERF Arcade!,23
+319,Beto Carrero World,Brazil,NERF Arcade!,22
 319,Beto Carrero World,Brazil,Autopista (bate-bate),21
 319,Beto Carrero World,Brazil,Baby Elefante,18
 319,Beto Carrero World,Brazil,Montanha-russa Dum Dum,17
@@ -2028,10 +2028,10 @@ park_id,park_name,country,ride,avg_wait_time
 125,Everland,South Korea,Racing Coaster,16
 125,Everland,South Korea,Sky Way(Bottom),16
 125,Everland,South Korea,Festival train,15
-125,Everland,South Korea,Flying Elephant,15
 125,Everland,South Korea,Magic Swing,15
 125,Everland,South Korea,Royal Jubilee Carousel,15
 125,Everland,South Korea,Columbus Adventure,14
+125,Everland,South Korea,Flying Elephant,14
 125,Everland,South Korea,Human Sky(Top),14
 125,Everland,South Korea,Sky Cruise(Bottom),14
 125,Everland,South Korea,Championship Rodeo,13
@@ -2065,8 +2065,8 @@ park_id,park_name,country,ride,avg_wait_time
 24,Busch Gardens Tampa,United States,Ubanga-Banga Bumper Cars,26
 24,Busch Gardens Tampa,United States,Congo River Rapids,21
 24,Busch Gardens Tampa,United States,Grand Caravan Carousel,18
-24,Busch Gardens Tampa,United States,Phoenix Rising,17
 24,Busch Gardens Tampa,United States,SheiKra,17
+24,Busch Gardens Tampa,United States,Phoenix Rising,16
 24,Busch Gardens Tampa,United States,Tigris,16
 24,Busch Gardens Tampa,United States,Montu,14
 24,Busch Gardens Tampa,United States,Serengeti Flyer,14
@@ -2511,7 +2511,7 @@ park_id,park_name,country,ride,avg_wait_time
 32,Six Flags Magic Mountain,United States,Taz’s Tazmanian Train Tours,3
 32,Six Flags Magic Mountain,United States,TEEN TITANS™ Turbo Spin,3
 32,Six Flags Magic Mountain,United States,Camp Duck Amuck Fun Fort,2
-47,Six Flags Mexico,Mexico,Crazanity,38
+47,Six Flags Mexico,Mexico,Crazanity,37
 47,Six Flags Mexico,Mexico,Medusa Steel Coaster,35
 47,Six Flags Mexico,Mexico,The Joker,32
 47,Six Flags Mexico,Mexico,Superman El Último Escape,30
@@ -2668,7 +2668,7 @@ park_id,park_name,country,ride,avg_wait_time
 34,Six Flags Over Texas,United States,Cloud Bouncer,4
 34,Six Flags Over Texas,United States,Looney Tunes Adventure Camp,4
 34,Six Flags Over Texas,United States,Sylvester and Tweety Pounce and Bounce,4
-335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,26
+335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,27
 335,Six Flags Qiddiya City,Saudi Arabia,Sirocco Tower,14
 335,Six Flags Qiddiya City,Saudi Arabia,Colossus,12
 335,Six Flags Qiddiya City,Saudi Arabia,Gyrospin,12
@@ -2775,7 +2775,7 @@ park_id,park_name,country,ride,avg_wait_time
 328,Universal Studios Beijing,China,Kung Fu Panda Journey of the Dragon Warrior,10
 328,Universal Studios Beijing,China,Carousel of Kung Fu Heroes,8
 328,Universal Studios Beijing,China,Lights Camera Action!,5
-66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,92
+66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,91
 66,Universal Studios Hollywood,United States,Mario Kart™: Bowser’s Challenge,45
 66,Universal Studios Hollywood,United States,The Simpsons Ride™,37
 66,Universal Studios Hollywood,United States,TRANSFORMERS™: The Ride-3D,34
@@ -2844,7 +2844,7 @@ park_id,park_name,country,ride,avg_wait_time
 338,Sea World Gold Coast,Australia,Patrick's Jellyfish Frenzy,6
 338,Sea World Gold Coast,Australia,Castaway Bay - The Reef,5
 338,Sea World Gold Coast,Australia,Vortex,5
-342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,42
+342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,43
 342,Warner Bros. Movie World,Australia,SCOOBY-DOO! Spooky Coaster,42
 342,Warner Bros. Movie World,Australia,Wild West Falls Adventure Ride,31
 342,Warner Bros. Movie World,Australia,SUPERMAN Escape,29
@@ -2869,13 +2869,13 @@ park_id,park_name,country,ride,avg_wait_time
 146,Wet 'n' Wild Gold Coast,Australia,Kamikaze,19
 146,Wet 'n' Wild Gold Coast,Australia,Mammoth Falls,19
 146,Wet 'n' Wild Gold Coast,Australia,River Rapids,19
+146,Wet 'n' Wild Gold Coast,Australia,Super 8 Aqua Racer,19
+146,Wet 'n' Wild Gold Coast,Australia,Tornado,19
 146,Wet 'n' Wild Gold Coast,Australia,Double Barrel,18
-146,Wet 'n' Wild Gold Coast,Australia,Super 8 Aqua Racer,18
-146,Wet 'n' Wild Gold Coast,Australia,Tornado,18
-146,Wet 'n' Wild Gold Coast,Australia,Super Ripper,17
+146,Wet 'n' Wild Gold Coast,Australia,Super Ripper,18
 146,Wet 'n' Wild Gold Coast,Australia,Calypso Beach,10
-146,Wet 'n' Wild Gold Coast,Australia,Whirlpool Springs,10
 146,Wet 'n' Wild Gold Coast,Australia,H2OASIS,9
+146,Wet 'n' Wild Gold Coast,Australia,Whirlpool Springs,9
 146,Wet 'n' Wild Gold Coast,Australia,Giant Wave Pool,8
 146,Wet 'n' Wild Gold Coast,Australia,Wet'n'Wild Junior Slides,8
 8,Animal Kingdom,United States,Avatar Flight of Passage,80
@@ -2993,7 +2993,7 @@ park_id,park_name,country,ride,avg_wait_time
 16,Disneyland,United States,Space Mountain,46
 16,Disneyland,United States,Indiana Jones™ Adventure,43
 16,Disneyland,United States,Matterhorn Bobsleds,40
-16,Disneyland,United States,Tiana's Bayou Adventure,36
+16,Disneyland,United States,Tiana's Bayou Adventure,35
 16,Disneyland,United States,Mickey & Minnie's Runaway Railway,34
 16,Disneyland,United States,Haunted Mansion Holiday,33
 16,Disneyland,United States,Millennium Falcon: Smugglers Run,33
@@ -3029,10 +3029,10 @@ park_id,park_name,country,ride,avg_wait_time
 16,Disneyland,United States,The Many Adventures of Winnie the Pooh,10
 16,Disneyland,United States,Disneyland Railroad - New Orleans Square,9
 16,Disneyland,United States,"Disneyland Railroad Main Street, U.S.A. Station",9
+16,Disneyland,United States,Disneyland Railroad - Tomorrowland,8
 16,Disneyland,United States,King Arthur Carrousel,8
 16,Disneyland,United States,Walt Disney's Enchanted Tiki Room,8
 16,Disneyland,United States,Disneyland Monorail,7
-16,Disneyland,United States,Disneyland Railroad - Tomorrowland,7
 16,Disneyland,United States,Pirate's Lair on Tom Sawyer Island,5
 31,Disneyland Hong Kong,Hong Kong,Meet LinaBell at Duffy and Friends Play House,74
 31,Disneyland Hong Kong,Hong Kong,Meet CookieAnn at Duffy and Friends Play House,56
@@ -3119,7 +3119,6 @@ park_id,park_name,country,ride,avg_wait_time
 5,Epcot,United States,Turtle Talk With Crush,14
 5,Epcot,United States,Awesome Planet,12
 5,Epcot,United States,Journey Into Imagination With Figment,12
-5,Epcot,United States,Living with the Land,11
 5,Epcot,United States,The Seas with Nemo & Friends,11
 5,Epcot,United States,Gran Fiesta Tour Starring The Three Caballeros,10
 5,Epcot,United States,Disney and Pixar Short Film Festival,8
@@ -3158,7 +3157,7 @@ park_id,park_name,country,ride,avg_wait_time
 274,Tokyo Disneyland,Japan,"Monsters, Inc. Ride & Go Seek!",41
 274,Tokyo Disneyland,Japan,Big Thunder Mountain,39
 274,Tokyo Disneyland,Japan,Pooh's Hunny Hunt,39
-274,Tokyo Disneyland,Japan,Haunted Mansion “Holiday Nightmare”,28
+274,Tokyo Disneyland,Japan,Haunted Mansion “Holiday Nightmare”,29
 274,Tokyo Disneyland,Japan,Peter Pan's Flight,25
 274,Tokyo Disneyland,Japan,Dumbo The Flying Elephant,24
 274,Tokyo Disneyland,Japan,Roger Rabbit's Car Toon Spin,18

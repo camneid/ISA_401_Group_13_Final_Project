@@ -1,0 +1,444 @@
+park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,world_rank,coaster_url,coasterpedia_id,coasterpedia_status,coasterpedia_speed,coasterpedia_duration
+57,California's Great America,United States,RailBlazer,44,californiasgreatamerica,railblazer,96.1,66,https://captaincoaster.com/en/coasters/2469/railblazer-californias-great-america,NA,NA,NA,NA
+57,California's Great America,United States,Psycho Mouse,34,californiasgreatamerica,psychomouse,32,1304,https://captaincoaster.com/en/coasters/653/psycho-mouse-california-s-great-america,NA,NA,NA,NA
+57,California's Great America,United States,Gold Striker,32,californiasgreatamerica,goldstriker,92.7,121,https://captaincoaster.com/en/coasters/2129/gold-striker-california-s-great-america,NA,NA,NA,NA
+57,California's Great America,United States,Flight Deck,25,californiasgreatamerica,flightdeck,86,241,https://captaincoaster.com/en/coasters/656/flight-deck-californias-great-america,NA,NA,NA,NA
+57,California's Great America,United States,Demon,20,californiasgreatamerica,demon,26.3,1456,https://captaincoaster.com/en/coasters/651/demon-california-s-great-america,NA,NA,NA,NA
+57,California's Great America,United States,Patriot,14,californiasgreatamerica,patriot,57.6,755,https://captaincoaster.com/en/coasters/657/patriot-californias-great-america,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,AlpenFury,93,canadaswonderland,alpenfury,98.6,24,https://captaincoaster.com/en/coasters/6301/canadas-wonderland-alpenfury,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Leviathan,40,canadaswonderland,leviathan,96.9,53,https://captaincoaster.com/en/coasters/2058/leviathan-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Snoopy’s Racing Railway,40,canadaswonderland,snoopysracingrailway,41.2,1100,https://captaincoaster.com/en/coasters/5775/snoopys-racing-railway-canadas-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Yukon Striker,39,canadaswonderland,yukonstriker,91.6,139,https://captaincoaster.com/en/coasters/2896/yukon-striker-canadas-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Wonder Mountain's Guardian,37,canadaswonderland,wondermountainsguardian,37.9,1182,https://captaincoaster.com/en/coasters/2298/wonder-mountain-s-guardian-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Vortex,31,canadaswonderland,vortex,73.4,467,https://captaincoaster.com/en/coasters/706/vortex-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Backlot Stunt Coaster,30,canadaswonderland,backlotstuntcoaster,61.5,686,https://captaincoaster.com/en/coasters/697/canadas-wonderland-backlot-stunt-coaster,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Behemoth,30,canadaswonderland,behemoth,94,102,https://captaincoaster.com/en/coasters/1252/behemoth-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Ghoster Coaster,27,canadaswonderland,ghostercoaster,18.6,1662,https://captaincoaster.com/en/coasters/699/ghoster-coaster-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Mighty Canadian Minebuster,23,canadaswonderland,mightycanadianminebuster,52.4,865,https://captaincoaster.com/en/coasters/698/mighty-canadian-minebuster-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Thunder Run,23,canadaswonderland,thunderrun,30.3,1345,https://captaincoaster.com/en/coasters/703/thunder-run-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Silver Streak,20,canadaswonderland,silverstreak,7.2,1987,https://captaincoaster.com/en/coasters/700/silver-streak-canada-s-wonderland,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Wilde Beast,15,canadaswonderland,wildebeast,17,1701,https://captaincoaster.com/en/coasters/707/canadas-wonderland-wilde-beast,NA,NA,NA,NA
+58,Canada's Wonderland,Canada,Dragon Fyre,8,canadaswonderland,dragonfyre,21.7,1570,https://captaincoaster.com/en/coasters/695/dragon-fyre-canadas-wonderland,NA,NA,NA,NA
+59,Carowinds,United States,Copperhead Strike,24,carowinds,copperheadstrike,91.4,145,https://captaincoaster.com/en/coasters/2849/copperhead-strike-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Fury 325,22,carowinds,fury325,99.2,16,https://captaincoaster.com/en/coasters/2270/fury-325-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Snoopy’s Racing Railway,21,carowinds,snoopysracingrailway,27.5,1418,https://captaincoaster.com/en/coasters/6170/carowinds-snoopys-racing-railway,NA,NA,NA,NA
+59,Carowinds,United States,Ricochet,20,carowinds,ricochet,19.1,1650,https://captaincoaster.com/en/coasters/729/ricochet-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Carolina Goldrusher,18,carowinds,carolinagoldrusher,25,1490,https://captaincoaster.com/en/coasters/719/carolina-goldrusher-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Kiddy Hawk,17,carowinds,kiddyhawk,4.8,2035,https://captaincoaster.com/en/coasters/730/kiddy-hawk-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Afterburn,16,carowinds,afterburn,91.3,150,https://captaincoaster.com/en/coasters/732/afterburn-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Thunder Striker,15,carowinds,thunderstriker,90.2,167,https://captaincoaster.com/en/coasters/1782/thunder-striker,NA,NA,NA,NA
+59,Carowinds,United States,Vortex,14,carowinds,vortex,28.7,1385,https://captaincoaster.com/en/coasters/733/vortex-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Hurler,13,carowinds,hurler,30.2,1349,https://captaincoaster.com/en/coasters/728/hurler-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Woodstock Express,12,carowinds,woodstockexpress,34.4,1268,https://captaincoaster.com/en/coasters/725/woodstock-express-carowinds,NA,NA,NA,NA
+59,Carowinds,United States,Carolina Cyclone,9,carowinds,carolinacyclone,22,1560,https://captaincoaster.com/en/coasters/718/carolina-cyclone-carowinds,NA,NA,NA,NA
+50,Cedar Point,United States,Steel Vengeance,67,cedarpoint,steelvengeance,99.9,2,https://captaincoaster.com/en/coasters/2268/steel-vengeance-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Siren's Curse,66,cedarpoint,sirenscurse,96.8,58,https://captaincoaster.com/en/coasters/6371/cedar-point-sirens-curse,NA,NA,NA,NA
+50,Cedar Point,United States,Maverick,58,cedarpoint,maverick,99,18,https://captaincoaster.com/en/coasters/861/maverick-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Top Thrill 2,50,cedarpoint,topthrill2,97.4,45,https://captaincoaster.com/en/coasters/5995/top-thrill-2-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Valravn,50,cedarpoint,valravn,83.8,291,https://captaincoaster.com/en/coasters/2269/valravn-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Millennium Force,43,cedarpoint,millenniumforce,96.4,65,https://captaincoaster.com/en/coasters/187/millennium-force-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Raptor,35,cedarpoint,raptor,87.8,211,https://captaincoaster.com/en/coasters/304/raptor-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Wild Mouse,29,cedarpoint,wildmouse,45.8,1000,https://captaincoaster.com/en/coasters/5774/wild-mouse-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,GateKeeper,25,cedarpoint,gatekeeper,89.2,186,https://captaincoaster.com/en/coasters/2136/gatekeeper-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Iron Dragon,22,cedarpoint,irondragon,43.3,1053,https://captaincoaster.com/en/coasters/432/iron-dragon-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Blue Streak,17,cedarpoint,bluestreak,55.5,797,https://captaincoaster.com/en/coasters/245/blue-streak-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Rougarou,17,cedarpoint,rougarou,70.1,527,https://captaincoaster.com/en/coasters/283/rougarou-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Magnum XL-200,16,cedarpoint,magnumxl200,84.1,287,https://captaincoaster.com/en/coasters/307/magnum-xl-200-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Cedar Creek Mine Ride,15,cedarpoint,cedarcreekmineride,20.6,1605,https://captaincoaster.com/en/coasters/428/cedar-creek-mine-ride-cedar-point,NA,NA,NA,NA
+50,Cedar Point,United States,Corkscrew,14,cedarpoint,corkscrew,18.1,1674,https://captaincoaster.com/en/coasters/381/corkscrew-cedar-point,NA,NA,NA,NA
+69,Dorney Park,United States,Wild Mouse,32,dorneypark,wildmouse,11.4,1879,https://captaincoaster.com/en/coasters/596/wild-mouse-dorney-park,NA,NA,NA,NA
+69,Dorney Park,United States,Talon,17,dorneypark,talon,88.6,198,https://captaincoaster.com/en/coasters/594/talon-dorney-park,NA,NA,NA,NA
+69,Dorney Park,United States,Iron Menace,14,dorneypark,ironmenace,72.3,493,https://captaincoaster.com/en/coasters/3492/iron-menace-dorney-park,NA,NA,NA,NA
+69,Dorney Park,United States,Steel Force,12,dorneypark,steelforce,87.6,215,https://captaincoaster.com/en/coasters/593/steel-force-dorney-park,NA,NA,NA,NA
+69,Dorney Park,United States,Thunderhawk,11,dorneypark,thunderhawk,49.3,928,https://captaincoaster.com/en/coasters/595/thunderhawk-dorney-park,NA,NA,NA,NA
+69,Dorney Park,United States,Possessed,9,dorneypark,possessed,72.2,494,https://captaincoaster.com/en/coasters/1333/possessed-dorney-park,NA,NA,NA,NA
+62,Kings Dominion,United States,Flight of Fear,27,kingsdominion,flightoffear,72.4,491,https://captaincoaster.com/en/coasters/617/flight-of-fear-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Rapterra,26,kingsdominion,rapterra,78.7,366,https://captaincoaster.com/en/coasters/6254/kings-dominion-rapterra,NA,NA,NA,NA
+62,Kings Dominion,United States,Twisted Timbers,22,kingsdominion,twistedtimbers,98.6,23,https://captaincoaster.com/en/coasters/2229/twisted-timbers-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Tumbili,18,kingsdominion,tumbili,54.8,819,https://captaincoaster.com/en/coasters/3352/tumbili-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Dominator,17,kingsdominion,dominator,84.9,273,https://captaincoaster.com/en/coasters/1396/dominator-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Reptilian,17,kingsdominion,reptilian,49.3,930,https://captaincoaster.com/en/coasters/616/reptilian-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Backlot Stunt Coaster,15,kingsdominion,backlotstuntcoaster,61.6,682,https://captaincoaster.com/en/coasters/620/kings-dominion-backlot-stunt-coaster,NA,NA,NA,NA
+62,Kings Dominion,United States,Apple Zapple,14,kingsdominion,applezapple,21.4,1579,https://captaincoaster.com/en/coasters/622/apple-zapple-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Woodstock Express,13,kingsdominion,woodstockexpress,34,1277,https://captaincoaster.com/en/coasters/623/woodstock-express-kings-dominion,NA,NA,NA,NA
+62,Kings Dominion,United States,Pantherian,11,kingsdominion,pantherian,99.3,14,https://captaincoaster.com/en/coasters/1783/kings-dominion-pantherian,NA,NA,NA,NA
+62,Kings Dominion,United States,Grizzly,8,kingsdominion,grizzly,65.2,602,https://captaincoaster.com/en/coasters/618/grizzly-kings-dominion,NA,NA,NA,NA
+60,Kings Island,United States,Flight of Fear,48,kingsisland,flightoffear,66.9,578,https://captaincoaster.com/en/coasters/464/flight-of-fear-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Mystic Timbers,32,kingsisland,mystictimbers,95.8,71,https://captaincoaster.com/en/coasters/2370/mystic-timbers-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Diamondback,31,kingsisland,diamondback,94.8,88,https://captaincoaster.com/en/coasters/1619/diamondback-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Orion®,31,kingsisland,orion,94.7,92,https://captaincoaster.com/en/coasters/3066/orion-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Banshee,24,kingsisland,banshee,89.1,188,https://captaincoaster.com/en/coasters/2164/banshee-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Queen City Stunt Coaster,24,kingsisland,queencitystuntcoaster,63.7,634,https://captaincoaster.com/en/coasters/180/kings-island-queen-city-stunt-coaster,NA,NA,NA,NA
+60,Kings Island,United States,Invertigo,22,kingsisland,invertigo,41.1,1110,https://captaincoaster.com/en/coasters/462/invertigo-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Woodstock's Air Rail,18,kingsisland,woodstocksairrail,8.6,1948,https://captaincoaster.com/en/coasters/467/kings-island-woodstocks-air-rail,NA,NA,NA,NA
+60,Kings Island,United States,Snoopy's Soap Box Racers,16,kingsisland,snoopyssoapboxracers,35.6,1238,https://captaincoaster.com/en/coasters/6060/snoopys-soap-box-racers-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Adventure Express,15,kingsisland,adventureexpress,47.9,951,https://captaincoaster.com/en/coasters/269/adventure-express-kings-island,NA,NA,NA,NA
+60,Kings Island,United States,Woodstock Express,15,kingsisland,woodstockexpress,30.1,1350,https://captaincoaster.com/en/coasters/463/woodstock-express-kings-island,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,GhostRider,73,knottsberryfarm,ghostrider,96,68,https://captaincoaster.com/en/coasters/917/ghostrider-knott-s-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,HangTime,35,knottsberryfarm,hangtime,85.5,265,https://captaincoaster.com/en/coasters/2478/hangtime-knotts-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,Sierra Sidewinder,34,knottsberryfarm,sierrasidewinder,64.3,618,https://captaincoaster.com/en/coasters/1027/sierra-sidewinder-knott-s-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,Jaguar!,30,knottsberryfarm,jaguar,34.1,1275,https://captaincoaster.com/en/coasters/918/jaguar-knott-s-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,Pony Express,30,knottsberryfarm,ponyexpress,39.6,1142,https://captaincoaster.com/en/coasters/1372/pony-express-knott-s-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,Coast Rider,27,knottsberryfarm,coastrider,6.8,1996,https://captaincoaster.com/en/coasters/2295/coast-rider-knott-s-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,Silver Bullet,25,knottsberryfarm,silverbullet,86,242,https://captaincoaster.com/en/coasters/920/silver-bullet-knott-s-berry-farm,NA,NA,NA,NA
+61,Knott's Berry Farm,United States,MonteZOOMa: The Forbidden Fortress,15,knottsberryfarm,montezoomatheforbiddenfortress,45.3,1017,https://captaincoaster.com/en/coasters/7809/knotts-berry-farm-,NA,NA,NA,NA
+70,Michigan's Adventure,United States,Mad Mouse,38,michigansadventure,madmouse,32.2,1302,https://captaincoaster.com/en/coasters/759/mad-mouse-michigan-s-adventure,NA,NA,NA,NA
+70,Michigan's Adventure,United States,Wolverine Wildcat,27,michigansadventure,wolverinewildcat,51.2,894,https://captaincoaster.com/en/coasters/760/wolverine-wildcat-michigan-s-adventure,NA,NA,NA,NA
+70,Michigan's Adventure,United States,Shivering Timbers,26,michigansadventure,shiveringtimbers,90.9,155,https://captaincoaster.com/en/coasters/722/shivering-timbers-michigan-s-adventure,NA,NA,NA,NA
+70,Michigan's Adventure,United States,Thunderhawk,22,michigansadventure,thunderhawk,12.5,1854,https://captaincoaster.com/en/coasters/1404/thunderhawk-michigan-s-adventure,NA,NA,NA,NA
+63,Worlds of Fun,United States,Spinning Dragons,40,worldsoffun,spinningdragons,48.7,938,https://captaincoaster.com/en/coasters/538/spinning-dragons-worlds-of-fun,NA,NA,NA,NA
+63,Worlds of Fun,United States,Zambezi Zinger,35,worldsoffun,zambezizinger,73.5,464,https://captaincoaster.com/en/coasters/5767/zambezi-zinger-worlds-of-fun,NA,NA,NA,NA
+63,Worlds of Fun,United States,Patriot,28,worldsoffun,patriot,81.5,332,https://captaincoaster.com/en/coasters/534/patriot-worlds-of-fun,NA,NA,NA,NA
+63,Worlds of Fun,United States,Mamba®,23,worldsoffun,mamba,85.9,247,https://captaincoaster.com/en/coasters/535/mamba-worlds-of-fun,NA,NA,NA,NA
+63,Worlds of Fun,United States,Timber Wolf,23,worldsoffun,timberwolf,45.7,1002,https://captaincoaster.com/en/coasters/536/timber-wolf-worlds-of-fun,NA,NA,NA,NA
+63,Worlds of Fun,United States,Prowler,16,worldsoffun,prowler,90.3,166,https://captaincoaster.com/en/coasters/1622/prowler-worlds-of-fun,NA,NA,NA,NA
+63,Worlds of Fun,United States,Boomerang,15,worldsoffun,boomerang,10.6,1899,https://captaincoaster.com/en/coasters/537/boomerang-worlds-of-fun,NA,NA,NA,NA
+276,Bellewaerde,Belgium,Huracan,21,bellewaerde,huracan,64.1,626,https://captaincoaster.com/en/coasters/2132/huracan-bellewaerde,NA,NA,NA,NA
+276,Bellewaerde,Belgium,Boomerang,14,bellewaerde,boomerang,16.8,1706,https://captaincoaster.com/en/coasters/173/boomerang-bellewaerde,NA,NA,NA,NA
+276,Bellewaerde,Belgium,Wakala,13,bellewaerde,wakala,72.9,475,https://captaincoaster.com/en/coasters/3155/wakala-bellewaerde,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,TIKI-WAKA,30,walibibelgium,tikiwaka,67.9,553,https://captaincoaster.com/en/coasters/2324/tiki-waka-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,KONDAA,21,walibibelgium,kondaa,98.5,25,https://captaincoaster.com/en/coasters/2329/kondaa-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,LOUP-GAROU,21,walibibelgium,loupgarou,45.5,1008,https://captaincoaster.com/en/coasters/27/loup-garou-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,VAMPIRE,21,walibibelgium,vampire,4.4,2040,https://captaincoaster.com/en/coasters/46/vampire-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,MECALODON,20,walibibelgium,mecalodon,89.4,179,https://captaincoaster.com/en/coasters/5946/walibi-belgium-mecalodon,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,PULSAR,20,walibibelgium,pulsar,77.2,397,https://captaincoaster.com/en/coasters/2216/pulsar-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,COBRA,16,walibibelgium,cobra,17.5,1688,https://captaincoaster.com/en/coasters/12/cobra-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,TURBINE,15,walibibelgium,turbine,74.8,446,https://captaincoaster.com/en/coasters/41/walibi-belgium-turbine,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,CALAMITY MINE,14,walibibelgium,calamitymine,52.7,857,https://captaincoaster.com/en/coasters/10/calamity-mine-walibi-belgium,NA,NA,NA,NA
+14,Walibi Belgium,Belgium,FUN PILOT,9,walibibelgium,funpilot,21.1,1587,https://captaincoaster.com/en/coasters/2328/fun-pilot-walibi-belgium,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,Untamed,36,walibiholland,untamed,99,19,https://captaincoaster.com/en/coasters/2798/untamed-walibi-holland,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,Lost Gravity,31,walibiholland,lostgravity,86.8,229,https://captaincoaster.com/en/coasters/2213/lost-gravity-walibi-holland,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,Goliath,25,walibiholland,goliath,92.5,123,https://captaincoaster.com/en/coasters/205/goliath-walibi-holland,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,Speed of Sound,24,walibiholland,speedofsound,41.3,1099,https://captaincoaster.com/en/coasters/357/speed-of-sound-walibi-holland,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,Xpress: Platform 13,24,walibiholland,xpressplatform13,65.3,601,https://captaincoaster.com/en/coasters/213/xpress-platform-13-walibi-holland,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,Condor,23,walibiholland,condor,1.4,2097,https://captaincoaster.com/en/coasters/309/condor-walibi-holland,NA,NA,NA,NA
+53,Walibi Holland,Netherlands,​Eat My Dust,6,walibiholland,eatmydust,15.9,1742,https://captaincoaster.com/en/coasters/5812/eat-my-dust-walibi-holland,NA,NA,NA,NA
+301,Walibi Rhône-Alpes,France,Mahuka,27,walibirhonealpes,mahuka,93.5,110,https://captaincoaster.com/en/coasters/5575/mahuka-walibi-rhone-alpes,NA,NA,NA,NA
+301,Walibi Rhône-Alpes,France,Woodstock Express,25,walibirhonealpes,woodstockexpress,10.4,1906,https://captaincoaster.com/en/coasters/52/woodstock-express-walibi-rhone-alpes,NA,NA,NA,NA
+301,Walibi Rhône-Alpes,France,Mystic,23,walibirhonealpes,mystic,89.1,189,https://captaincoaster.com/en/coasters/2809/mystic-walibi-rhone-alpes,NA,NA,NA,NA
+301,Walibi Rhône-Alpes,France,Timber,18,walibirhonealpes,timber,75,441,https://captaincoaster.com/en/coasters/2184/timber-walibi-rhone-alpes,NA,NA,NA,NA
+301,Walibi Rhône-Alpes,France,Generator,16,walibirhonealpes,generator,32.8,1290,https://captaincoaster.com/en/coasters/9/generator-walibi-rhone-alpes,NA,NA,NA,NA
+51,Europa-Park,Germany,WODAN - Timburcoaster,29,europapark,wodantimburcoaster,93.8,103,https://captaincoaster.com/en/coasters/2045/europa-park-wodan-timbur-coaster,NA,NA,NA,NA
+51,Europa-Park,Germany,ARTHUR,26,europapark,arthur,74.4,453,https://captaincoaster.com/en/coasters/2194/arthur-europa-park,NA,NA,NA,NA
+51,Europa-Park,Germany,blue fire Megacoaster,24,europapark,bluefiremegacoaster,89.1,187,https://captaincoaster.com/en/coasters/1635/blue-fire-megacoaster-europa-park,NA,NA,NA,NA
+51,Europa-Park,Germany,Silver Star,21,europapark,silverstar,90.8,156,https://captaincoaster.com/en/coasters/34/silver-star-europa-park,NA,NA,NA,NA
+51,Europa-Park,Germany,Matterhorn-Blitz,20,europapark,matterhornblitz,51.8,884,https://captaincoaster.com/en/coasters/177/matterhorn-blitz-europa-park,NA,NA,NA,NA
+51,Europa-Park,Germany,Euro-Mir,15,europapark,euromir,57.7,752,https://captaincoaster.com/en/coasters/19/euro-mir-europa-park,NA,NA,NA,NA
+51,Europa-Park,Germany,Atlantica SuperSplash,13,europapark,atlanticasupersplash,51,900,https://captaincoaster.com/en/coasters/185/atlantica-supersplash-europa-park,NA,NA,NA,NA
+51,Europa-Park,Germany,Pegasus,10,europapark,pegasus,52.3,869,https://captaincoaster.com/en/coasters/446/pegasus-europa-park,NA,NA,NA,NA
+55,Dollywood,United States,NightFlight Expedition®,44,dollywood,nightflightexpedition,50.9,903,https://captaincoaster.com/en/coasters/6120/dollywood-nightflight-expedition,NA,NA,NA,NA
+55,Dollywood,United States,FireChaser Express ®,30,dollywood,firechaserexpress,72.1,497,https://captaincoaster.com/en/coasters/2383/firechaser-express-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Lightning Rod ®,30,dollywood,lightningrod,97.7,42,https://captaincoaster.com/en/coasters/2206/lightning-rod-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Big Bear Mountain,25,dollywood,bigbearmountain,81.7,324,https://captaincoaster.com/en/coasters/5387/big-bear-mountain-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Dragonflier,24,dollywood,dragonflier,59.6,720,https://captaincoaster.com/en/coasters/2825/dollywood-dragonflier,NA,NA,NA,NA
+55,Dollywood,United States,Mystery Mine ®,22,dollywood,mysterymine,72.8,478,https://captaincoaster.com/en/coasters/935/mystery-mine-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Tennessee Tornado,18,dollywood,tennesseetornado,78.9,362,https://captaincoaster.com/en/coasters/560/tennessee-tornado-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Thunderhead ®,17,dollywood,thunderhead,92.2,129,https://captaincoaster.com/en/coasters/559/thunderhead-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Blazing Fury,15,dollywood,blazingfury,44.6,1034,https://captaincoaster.com/en/coasters/557/blazing-fury-dollywood,NA,NA,NA,NA
+55,Dollywood,United States,Wild Eagle ®,15,dollywood,wildeagle,85.6,259,https://captaincoaster.com/en/coasters/2054/wild-eagle-dollywood,NA,NA,NA,NA
+10,Silver Dollar City,United States,PowderKeg,30,silverdollarcity,powderkeg,88,206,https://captaincoaster.com/en/coasters/189/powderkeg-silver-dollar-city,NA,NA,NA,NA
+10,Silver Dollar City,United States,Time Traveler,29,silverdollarcity,timetraveler,97,50,https://captaincoaster.com/en/coasters/2296/time-traveler-silver-dollar-city,NA,NA,NA,NA
+10,Silver Dollar City,United States,Thunderation,15,silverdollarcity,thunderation,50.6,908,https://captaincoaster.com/en/coasters/613/thunderation-silver-dollar-city,NA,NA,NA,NA
+10,Silver Dollar City,United States,Outlaw Run,14,silverdollarcity,outlawrun,97,49,https://captaincoaster.com/en/coasters/2111/outlaw-run-silver-dollar-city,NA,NA,NA,NA
+10,Silver Dollar City,United States,WildFire,12,silverdollarcity,wildfire,84.9,272,https://captaincoaster.com/en/coasters/614/wildfire-silver-dollar-city,NA,NA,NA,NA
+323,Avonturenpark Hellendoorn,Netherlands,RidderStrijd,23,avonturenparkhellendoorn,ridderstrijd,27.5,1420,https://captaincoaster.com/en/coasters/5523/ridderstrijd-avonturenpark-hellendoorn,NA,NA,NA,NA
+323,Avonturenpark Hellendoorn,Netherlands,Rioolrat,18,avonturenparkhellendoorn,rioolrat,46.6,981,https://captaincoaster.com/en/coasters/818/rioolrat-avonturenpark-hellendoorn,NA,NA,NA,NA
+323,Avonturenpark Hellendoorn,Netherlands,Donderstenen,8,avonturenparkhellendoorn,donderstenen,14.7,1784,https://captaincoaster.com/en/coasters/815/donderstenen-avonturenpark-hellendoorn,NA,NA,NA,NA
+323,Avonturenpark Hellendoorn,Netherlands,Balagos,6,avonturenparkhellendoorn,balagos,37,1206,https://captaincoaster.com/en/coasters/816/avonturenpark-hellendoorn-balagos,NA,NA,NA,NA
+1,Alton Towers,England,Wicker Man,46,altontowers,wickerman,87.7,214,https://captaincoaster.com/en/coasters/2202/wicker-man-alton-towers,NA,NA,NA,NA
+1,Alton Towers,England,TH13TEEN,34,altontowers,th13teen,73.2,470,https://captaincoaster.com/en/coasters/1648/th13teen-alton-towers,NA,NA,NA,NA
+1,Alton Towers,England,Galactica,33,altontowers,galactica,83.2,300,https://captaincoaster.com/en/coasters/108/galactica-alton-towers,NA,NA,NA,NA
+1,Alton Towers,England,Rita,33,altontowers,rita,77.8,382,https://captaincoaster.com/en/coasters/131/rita-alton-towers,NA,NA,NA,NA
+1,Alton Towers,England,Spinball Whizzer,29,altontowers,spinballwhizzer,63.3,642,https://captaincoaster.com/en/coasters/135/spinball-whizzer-alton-towers,NA,NA,NA,NA
+1,Alton Towers,England,Runaway Mine Train,24,altontowers,runawayminetrain,42.5,1072,https://captaincoaster.com/en/coasters/133/runaway-mine-train-alton-towers,NA,NA,NA,NA
+1,Alton Towers,England,Nemesis Reborn,22,altontowers,nemesisreborn,95.5,80,https://captaincoaster.com/en/coasters/59/nemesis-reborn,NA,NA,NA,NA
+1,Alton Towers,England,Oblivion,22,altontowers,oblivion,79,361,https://captaincoaster.com/en/coasters/125/oblivion-alton-towers,NA,NA,NA,NA
+3,Chessington World of Adventures,England,Dragon's Fury,44,chessingtonworldofadventures,dragonsfury,76,417,https://captaincoaster.com/en/coasters/142/dragon-s-fury-chessington-world-of-adventures,NA,NA,NA,NA
+3,Chessington World of Adventures,England,Vampire,42,chessingtonworldofadventures,vampire,61.7,681,https://captaincoaster.com/en/coasters/153/vampire-chessington-world-of-adventures,NA,NA,NA,NA
+3,Chessington World of Adventures,England,Rattlesnake,29,chessingtonworldofadventures,rattlesnake,23.7,1518,https://captaincoaster.com/en/coasters/148/rattlesnake-chessington-world-of-adventures,NA,NA,NA,NA
+3,Chessington World of Adventures,England,Mandrill Mayhem,28,chessingtonworldofadventures,mandrillmayhem,69,541,https://captaincoaster.com/en/coasters/5325/mandrill-mayhem-chessington-world-of-adventures,NA,NA,NA,NA
+12,Gardaland,Italy,Dragon Rush,31,gardaland,dragonrush,8.4,1950,https://captaincoaster.com/en/coasters/2218/gardaland-dragon-rush,NA,NA,NA,NA
+12,Gardaland,Italy,Mammut,23,gardaland,mammut,54.6,822,https://captaincoaster.com/en/coasters/1307/mammut-gardaland,NA,NA,NA,NA
+12,Gardaland,Italy,Fuga da Atlantide,19,gardaland,fugadaatlantide,53.9,838,https://captaincoaster.com/en/coasters/82/fuga-da-atlantide-gardaland,NA,NA,NA,NA
+12,Gardaland,Italy,Oblivion The Black Hole,18,gardaland,obliviontheblackhole,87.3,220,https://captaincoaster.com/en/coasters/2219/oblivion-the-black-hole-gardaland,NA,NA,NA,NA
+12,Gardaland,Italy,Raptor,17,gardaland,raptor,85.6,258,https://captaincoaster.com/en/coasters/1890/raptor-gardaland,NA,NA,NA,NA
+12,Gardaland,Italy,Blue Tornado,16,gardaland,bluetornado,4.1,2046,https://captaincoaster.com/en/coasters/79/blue-tornado-gardaland,NA,NA,NA,NA
+52,Legoland Billund,Denmark,Flying Eagle,22,legolandbillund,flyingeagle,40.7,1116,https://captaincoaster.com/en/coasters/2756/flying-eagle-legoland-billund,NA,NA,NA,NA
+52,Legoland Billund,Denmark,X-treme Racers,14,legolandbillund,xtremeracers,35.1,1246,https://captaincoaster.com/en/coasters/276/x-treme-racers-legoland-billund,NA,NA,NA,NA
+279,Legoland California,United States,Galacticoaster,38,legolandcalifornia,galacticoaster,62.9,650,https://captaincoaster.com/en/coasters/6110/legoland-california-galacticoaster,NA,NA,NA,NA
+280,Legoland Florida,United States,Coastersaurus,13,legolandflorida,coastersaurus,34.9,1254,https://captaincoaster.com/en/coasters/899/coastersaurus-legoland-florida,NA,NA,NA,NA
+280,Legoland Florida,United States,Galacticoaster,12,legolandflorida,galacticoaster,64.1,628,https://captaincoaster.com/en/coasters/7007/legoland-florida-galacticoaster,NA,NA,NA,NA
+2,Thorpe Park,England,Hyperia,63,thorpepark,hyperia,97.8,38,https://captaincoaster.com/en/coasters/5588/hyperia-thorpe-park,NA,NA,NA,NA
+2,Thorpe Park,England,SAW - The Ride,40,thorpepark,sawtheride,75.9,419,https://captaincoaster.com/en/coasters/1628/saw-the-ride-thorpe-park,NA,NA,NA,NA
+2,Thorpe Park,England,Colossus,39,thorpepark,colossus,57.9,744,https://captaincoaster.com/en/coasters/141/colossus-thorpe-park,NA,NA,NA,NA
+2,Thorpe Park,England,Nemesis Inferno,35,thorpepark,nemesisinferno,84.3,285,https://captaincoaster.com/en/coasters/147/nemesis-inferno-thorpe-park,NA,NA,NA,NA
+2,Thorpe Park,England,Stealth,30,thorpepark,stealth,91.6,140,https://captaincoaster.com/en/coasters/344/stealth-thorpe-park,NA,NA,NA,NA
+2,Thorpe Park,England,Flying Fish,9,thorpepark,flyingfish,6.5,1999,https://captaincoaster.com/en/coasters/931/flying-fish-thorpe-park,NA,NA,NA,NA
+290,Djurs Sommerland,Denmark,DrageKongen,21,djurssommerland,dragekongen,72.8,482,https://captaincoaster.com/en/coasters/2771/dragekongen-djurs-sommerland,NA,NA,NA,NA
+290,Djurs Sommerland,Denmark,Juvelen,19,djurssommerland,juvelen,86.9,228,https://captaincoaster.com/en/coasters/2139/juvelen-djurs-sommerland,NA,NA,NA,NA
+290,Djurs Sommerland,Denmark,Piraten,16,djurssommerland,piraten,94.7,91,https://captaincoaster.com/en/coasters/1259/piraten-djurs-sommerland,NA,NA,NA,NA
+290,Djurs Sommerland,Denmark,Thors Hammer,16,djurssommerland,thorshammer,58.7,736,https://captaincoaster.com/en/coasters/1258/thor-s-hammer-djurs-sommerland,NA,NA,NA,NA
+290,Djurs Sommerland,Denmark,Skatteøen,12,djurssommerland,skatteoen,54.8,820,https://captaincoaster.com/en/coasters/1975/skatteoen-djurs-sommerland,NA,NA,NA,NA
+290,Djurs Sommerland,Denmark,T-Rex Family Coaster,12,djurssommerland,trexfamilycoaster,37.5,1191,https://captaincoaster.com/en/coasters/3753/t-rex-family-coaster-djurs-sommerland,NA,NA,NA,NA
+160,Efteling,Netherlands,Baron 1898,26,efteling,baron1898,85.8,250,https://captaincoaster.com/en/coasters/2215/baron-1898-efteling,NA,NA,NA,NA
+160,Efteling,Netherlands,Vogel Rok,14,efteling,vogelrok,64.2,621,https://captaincoaster.com/en/coasters/405/vogel-rok-efteling,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,Flagermusen,12,farupsommerland,flagermusen,20.8,1600,https://captaincoaster.com/en/coasters/789/flagermusen-farup-sommerland,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,FØNIX,10,farupsommerland,fonix,96.9,55,https://captaincoaster.com/en/coasters/5365/fonix-farup-sommerland,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,Lynet,8,farupsommerland,lynet,78.8,363,https://captaincoaster.com/en/coasters/1410/lynet-farup-sommerland,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,Orkanen,8,farupsommerland,orkanen,72.7,487,https://captaincoaster.com/en/coasters/2072/orkanen-farup-sommerland,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,Saven,7,farupsommerland,saven,53.8,839,https://captaincoaster.com/en/coasters/3178/saven-farup-sommerland,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,Falken,5,farupsommerland,falken,68.1,547,https://captaincoaster.com/en/coasters/788/falken-farup-sommerland,NA,NA,NA,NA
+18,Fårup Sommerland,Denmark,Mine-Expressen,5,farupsommerland,mineexpressen,22.1,1558,https://captaincoaster.com/en/coasters/791/mine-expressen-farup-sommerland,NA,NA,NA,NA
+300,Flamingoland,England,Mumbo Jumbo,46,flamingoland,mumbojumbo,59.9,713,https://captaincoaster.com/en/coasters/1642/mumbo-jumbo-flamingo-land,NA,NA,NA,NA
+300,Flamingoland,England,Hero,37,flamingoland,hero,3.8,2054,https://captaincoaster.com/en/coasters/2639/hero-flamingo-land,NA,NA,NA,NA
+300,Flamingoland,England,Kumali,30,flamingoland,kumali,62.6,655,https://captaincoaster.com/en/coasters/351/kumali-flamingo-land,NA,NA,NA,NA
+300,Flamingoland,England,Velocity,28,flamingoland,velocity,52,877,https://captaincoaster.com/en/coasters/1778/velocity-flamingo-land,NA,NA,NA,NA
+300,Flamingoland,England,Twistosaurus,24,flamingoland,twistosaurus,13.4,1831,https://captaincoaster.com/en/coasters/2636/twistosaurus-flamingo-land,NA,NA,NA,NA
+300,Flamingoland,England,Sik,19,flamingoland,sik,82.8,307,https://captaincoaster.com/en/coasters/3355/sik-flamingo-land,NA,NA,NA,NA
+337,Fuji-Q Highland,Japan,ZOKKON,63,fujiqhighland,zokkon,78.6,367,https://captaincoaster.com/en/coasters/3405/zokkon-fuji-q-highland,NA,NA,NA,NA
+340,Genting SkyWorlds,Malaysia,Samba Gliders,22,gentingskyworlds,sambagliders,28.8,1382,https://captaincoaster.com/en/coasters/4633/samba-gliders-genting-skyworlds,NA,NA,NA,NA
+340,Genting SkyWorlds,Malaysia,Acorn Adventure,18,gentingskyworlds,acornadventure,50.4,912,https://captaincoaster.com/en/coasters/4631/acorn-adventure-genting-skyworlds,NA,NA,NA,NA
+15,Hersheypark,United States,Candymonium,44,hersheypark,candymonium,91.9,136,https://captaincoaster.com/en/coasters/3069/candymonium-hersheypark,NA,NA,NA,NA
+15,Hersheypark,United States,Fahrenheit,40,hersheypark,fahrenheit,87.1,226,https://captaincoaster.com/en/coasters/1272/fahrenheit-hersheypark,NA,NA,NA,NA
+15,Hersheypark,United States,Great Bear,35,hersheypark,greatbear,85.7,252,https://captaincoaster.com/en/coasters/403/great-bear-hersheypark,NA,NA,NA,NA
+15,Hersheypark,United States,Storm Runner,32,hersheypark,stormrunner,95.5,79,https://captaincoaster.com/en/coasters/228/storm-runner-hersheypark,NA,NA,NA,NA
+15,Hersheypark,United States,Skyrush,27,hersheypark,skyrush,97.2,47,https://captaincoaster.com/en/coasters/2055/skyrush-hersheypark,NA,NA,NA,NA
+15,Hersheypark,United States,Wildcat's Revenge,22,hersheypark,wildcatsrevenge,98.9,21,https://captaincoaster.com/en/coasters/3687/wildcats-revenge-hersheypark,NA,NA,NA,NA
+15,Hersheypark,United States,Wild Mouse,14,hersheypark,wildmouse,16.4,1728,https://captaincoaster.com/en/coasters/848/wild-mouse-hersheypark,NA,NA,NA,NA
+314,Knoebels,United States,Flying Turns,26,knoebels,flyingturns,72.7,485,https://captaincoaster.com/en/coasters/1032/flying-turns-knoebels,NA,NA,NA,NA
+314,Knoebels,United States,Impulse,17,knoebels,impulse,69.8,532,https://captaincoaster.com/en/coasters/2588/impulse-knoebels,NA,NA,NA,NA
+314,Knoebels,United States,Phoenix,13,knoebels,phoenix,96.8,57,https://captaincoaster.com/en/coasters/1030/phoenix-knoebels,NA,NA,NA,NA
+314,Knoebels,United States,Twister,11,knoebels,twister,83.2,298,https://captaincoaster.com/en/coasters/1031/twister-knoebels,NA,NA,NA,NA
+314,Knoebels,United States,Black Diamond,10,knoebels,blackdiamond,38.3,1174,https://captaincoaster.com/en/coasters/3276/black-diamond-knoebels,NA,NA,NA,NA
+303,Le Pal,France,Yukon Quad,24,lepal,yukonquad,86.6,233,https://captaincoaster.com/en/coasters/2115/yukon-quad-le-pal,NA,NA,NA,NA
+303,Le Pal,France,Fjord Explorer,21,lepal,fjordexplorer,72.9,477,https://captaincoaster.com/en/coasters/3274/fjord-explorer-le-pal,NA,NA,NA,NA
+336,Nigloland,France,Noisette Express,23,nigloland,noisetteexpress,40.2,1131,https://captaincoaster.com/en/coasters/3172/noisette-express-nigloland,NA,NA,NA,NA
+336,Nigloland,France,GoldMine Train,19,nigloland,goldminetrain,38.7,1166,https://captaincoaster.com/en/coasters/70/goldmine-train-nigloland,NA,NA,NA,NA
+336,Nigloland,France,Krampus Expédition,18,nigloland,krampusexpedition,65.2,604,https://captaincoaster.com/en/coasters/3738/krampus-expedition-nigloland,NA,NA,NA,NA
+336,Nigloland,France,Alpina Blitz,16,nigloland,alpinablitz,89.1,191,https://captaincoaster.com/en/coasters/2138/alpina-blitz-nigloland,NA,NA,NA,NA
+336,Nigloland,France,Descente en Schlitt',16,nigloland,descenteenschlitt,30.4,1344,https://captaincoaster.com/en/coasters/1045/descente-en-schlitt-nigloland,NA,NA,NA,NA
+128,Ocean Park,Hong Kong,Arctic Blast,9,oceanpark,arcticblast,23.5,1522,https://captaincoaster.com/en/coasters/2029/arctic-blast-ocean-park,NA,NA,NA,NA
+128,Ocean Park,Hong Kong,Hair Raiser,5,oceanpark,hairraiser,77.8,381,https://captaincoaster.com/en/coasters/1980/hair-raiser-ocean-park,NA,NA,NA,NA
+49,Paultons Park,England,Drakon,12,paultonspark,drakon,67.7,561,https://captaincoaster.com/en/coasters/6617/paultons-park-drakon,NA,NA,NA,NA
+49,Paultons Park,England,Flight of the Pterosaur,12,paultonspark,flightofthepterosaur,60,712,https://captaincoaster.com/en/coasters/2632/flight-of-the-pterosaur-paultons-park,NA,NA,NA,NA
+49,Paultons Park,England,Raven,11,paultonspark,raven,56.6,775,https://captaincoaster.com/en/coasters/988/paultons-park-raven,NA,NA,NA,NA
+49,Paultons Park,England,Velociraptor,8,paultonspark,velociraptor,45,1026,https://captaincoaster.com/en/coasters/2633/velociraptor-paultons-park,NA,NA,NA,NA
+49,Paultons Park,England,Storm Chaser,7,paultonspark,stormchaser,76.1,414,https://captaincoaster.com/en/coasters/3156/storm-chaser-paultons-park,NA,NA,NA,NA
+56,Phantasialand,Germany,Taron,35,phantasialand,taron,98.5,29,https://captaincoaster.com/en/coasters/2192/taron-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,F.L.Y.,31,phantasialand,fly,96.7,59,https://captaincoaster.com/en/coasters/2203/fly-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,Crazy Bats,25,phantasialand,crazybats,39.9,1137,https://captaincoaster.com/en/coasters/443/crazy-bats-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,Winja‘s Fear,21,phantasialand,winjasfear,79.2,359,https://captaincoaster.com/en/coasters/388/winja-s-fear-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,Winja‘s Force,21,phantasialand,winjasforce,78,379,https://captaincoaster.com/en/coasters/389/winja-s-force-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,Black Mamba,20,phantasialand,blackmamba,92.4,124,https://captaincoaster.com/en/coasters/387/black-mamba-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,Colorado Adventure,20,phantasialand,coloradoadventure,81.4,334,https://captaincoaster.com/en/coasters/442/colorado-adventure-phantasialand,NA,NA,NA,NA
+56,Phantasialand,Germany,Raik,18,phantasialand,raik,56.4,782,https://captaincoaster.com/en/coasters/2193/raik-phantasialand,NA,NA,NA,NA
+305,Toverland,Netherlands,Booster Bike,17,toverland,boosterbike,56.9,770,https://captaincoaster.com/en/coasters/1011/booster-bike-toverland,NA,NA,NA,NA
+305,Toverland,Netherlands,Troy,12,toverland,troy,91.5,141,https://captaincoaster.com/en/coasters/1174/troy-toverland,NA,NA,NA,NA
+305,Toverland,Netherlands,Dwervelwind,11,toverland,dwervelwind,74.1,458,https://captaincoaster.com/en/coasters/1869/dwervelwind-toverland,NA,NA,NA,NA
+305,Toverland,Netherlands,Fēnix,10,toverland,fenix,92.3,126,https://captaincoaster.com/en/coasters/2113/fenix-toverland,NA,NA,NA,NA
+305,Toverland,Netherlands,Toos-Express,7,toverland,toosexpress,28.2,1401,https://captaincoaster.com/en/coasters/1010/toos-express-toverland,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Dreamcatcher,21,bobbejaanland,dreamcatcher,20.3,1610,https://captaincoaster.com/en/coasters/2/bobbejaanland-dreamcatcher,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Fury,21,bobbejaanland,fury,87.7,213,https://captaincoaster.com/en/coasters/2821/fury-bobbejaanland,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Naga Bay,21,bobbejaanland,nagabay,47.5,958,https://captaincoaster.com/en/coasters/1896/naga-bay-bobbejaanland,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Revolution,18,bobbejaanland,revolution,62.2,666,https://captaincoaster.com/en/coasters/340/revolution-bobbejaanland,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Typhoon,18,bobbejaanland,typhoon,55.5,796,https://captaincoaster.com/en/coasters/44/typhoon-bobbejaanland,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Bob Express,14,bobbejaanland,bobexpress,38.9,1159,https://captaincoaster.com/en/coasters/779/bob-express-bobbejaanland,NA,NA,NA,NA
+311,Bobbejaanland,Belgium,Oki Doki,12,bobbejaanland,okidoki,36,1224,https://captaincoaster.com/en/coasters/29/oki-doki-bobbejaanland,NA,NA,NA,NA
+312,Kennywood,United States,Exterminator,39,kennywood,exterminator,53,853,https://captaincoaster.com/en/coasters/976/exterminator-kennywood,NA,NA,NA,NA
+312,Kennywood,United States,Steel Curtain,31,kennywood,steelcurtain,91.8,137,https://captaincoaster.com/en/coasters/2946/steel-curtain-kennywood,NA,NA,NA,NA
+312,Kennywood,United States,Jack Rabbit,21,kennywood,jackrabbit,74.5,449,https://captaincoaster.com/en/coasters/977/jack-rabbit-kennywood,NA,NA,NA,NA
+312,Kennywood,United States,Phantom's Revenge,21,kennywood,phantomsrevenge,96.5,63,https://captaincoaster.com/en/coasters/979/phantom-s-revenge-kennywood,NA,NA,NA,NA
+312,Kennywood,United States,Sky Rocket,17,kennywood,skyrocket,72.8,479,https://captaincoaster.com/en/coasters/1792/sky-rocket-kennywood,NA,NA,NA,NA
+312,Kennywood,United States,Thunderbolt,12,kennywood,thunderbolt,70,529,https://captaincoaster.com/en/coasters/981/thunderbolt-kennywood,NA,NA,NA,NA
+310,Movie Park Germany,Germany,Van Helsing’s Factory,26,movieparkgermany,vanhelsingsfactory,77.1,399,https://captaincoaster.com/en/coasters/1989/van-helsing-s-factory-movie-park-germany,NA,NA,NA,NA
+310,Movie Park Germany,Germany,Star Trek™: Operation Enterprise,20,movieparkgermany,startrekoperationenterprise,83.9,290,https://captaincoaster.com/en/coasters/2106/star-trek-operation-enterprise-movie-park-germany,NA,NA,NA,NA
+310,Movie Park Germany,Germany,Iron Claw,17,movieparkgermany,ironclaw,3.6,2057,https://captaincoaster.com/en/coasters/53/iron-claw-movie-park-germany,NA,NA,NA,NA
+310,Movie Park Germany,Germany,​Ghost Chasers,16,movieparkgermany,ghostchasers,22.6,1547,https://captaincoaster.com/en/coasters/780/ghost-chasers-movie-park-germany,NA,NA,NA,NA
+310,Movie Park Germany,Germany,​Backyardigans Mission to Mars,13,movieparkgermany,backyardigansmissiontomars,9.1,1933,https://captaincoaster.com/en/coasters/781/backyardigans-mission-to-mars-movie-park-germany,NA,NA,NA,NA
+298,Parque Warner Madrid,Spain,BATMAN GOTHAM CITY ESCAPE,27,parquewarnermadrid,batmangothamcityescape,99.3,15,https://captaincoaster.com/en/coasters/5521/batman-gotham-city-escape-parque-warner-madrid,NA,NA,NA,NA
+298,Parque Warner Madrid,Spain,COASTER EXPRESS,20,parquewarnermadrid,coasterexpress,11,1890,https://captaincoaster.com/en/coasters/331/coaster-express-parque-warner-madrid,NA,NA,NA,NA
+298,Parque Warner Madrid,Spain,SUPERMAN LA ATRACCIÓN DE ACERO,19,parquewarnermadrid,supermanlaatracciondeacero,91.9,135,https://captaincoaster.com/en/coasters/35/superman-la-atraccion-de-acero-parque-warner-madrid,NA,NA,NA,NA
+298,Parque Warner Madrid,Spain,CORRECAMINOS BIP BIP,18,parquewarnermadrid,correcaminosbipbip,56,790,https://captaincoaster.com/en/coasters/1724/correcaminos-bip-bip-parque-warner-madrid,NA,NA,NA,NA
+298,Parque Warner Madrid,Spain,SHADOWS OF ARKHAM,14,parquewarnermadrid,shadowsofarkham,87.1,225,https://captaincoaster.com/en/coasters/7/shadows-of-arkham-parque-warner-madrid,NA,NA,NA,NA
+298,Parque Warner Madrid,Spain,STUNT FALL,12,parquewarnermadrid,stuntfall,85.5,262,https://captaincoaster.com/en/coasters/37/stunt-fall-parque-warner-madrid,NA,NA,NA,NA
+54,Plopsaland Belgium,Belgium,Heidi The Ride,21,plopsalandbelgium,heiditheride,78.7,365,https://captaincoaster.com/en/coasters/2185/heidi-the-ride-plopsaland-de-panne,NA,NA,NA,NA
+54,Plopsaland Belgium,Belgium,K3 Roller Skater,16,plopsalandbelgium,k3rollerskater,15.5,1751,https://captaincoaster.com/en/coasters/764/k3-roller-skater-plopsaland-de-panne,NA,NA,NA,NA
+54,Plopsaland Belgium,Belgium,SuperSplash,14,plopsalandbelgium,supersplash,36.8,1209,https://captaincoaster.com/en/coasters/765/supersplash-plopsaland-de-panne,NA,NA,NA,NA
+54,Plopsaland Belgium,Belgium,Anubis The Ride,13,plopsalandbelgium,anubistheride,82.5,312,https://captaincoaster.com/en/coasters/1626/anubis-the-ride-plopsaland-de-panne,NA,NA,NA,NA
+54,Plopsaland Belgium,Belgium,Draconis,11,plopsalandbelgium,draconis,26.1,1460,https://captaincoaster.com/en/coasters/763/plopsaland-de-panne-draconis,NA,NA,NA,NA
+54,Plopsaland Belgium,Belgium,#LikeMe Coaster,10,plopsalandbelgium,likemecoaster,8.2,1955,https://captaincoaster.com/en/coasters/762/likeme-coaster-plopsaland-de-panne,NA,NA,NA,NA
+302,Plopsaland Deutschland,Germany,Sky Scream,3,plopsalanddeutschland,skyscream,79.7,353,https://captaincoaster.com/en/coasters/2179/sky-scream-holiday-park,NA,NA,NA,NA
+277,Ferrari Land,Spain,Red Force,55,ferrariland,redforce,93.2,113,https://captaincoaster.com/en/coasters/2190/red-force-ferrari-land,NA,NA,NA,NA
+19,PortAventura Park,Spain,Furius Baco,51,portaventurapark,furiusbaco,76.1,412,https://captaincoaster.com/en/coasters/923/furius-baco-portaventura-park,NA,NA,NA,NA
+19,PortAventura Park,Spain,Shambhala,39,portaventurapark,shambhala,97.7,40,https://captaincoaster.com/en/coasters/2041/portaventura-park-shambhala,NA,NA,NA,NA
+19,PortAventura Park,Spain,Dragon Khan,34,portaventurapark,dragonkhan,83.8,292,https://captaincoaster.com/en/coasters/62/dragon-khan-portaventura-park,NA,NA,NA,NA
+19,PortAventura Park,Spain,Tomahawk,26,portaventurapark,tomahawk,41.2,1102,https://captaincoaster.com/en/coasters/58/tomahawk-portaventura-park,NA,NA,NA,NA
+19,PortAventura Park,Spain,Tami - Tami,16,portaventurapark,tamitami,20.5,1606,https://captaincoaster.com/en/coasters/57/tami-tami-portaventura-park,NA,NA,NA,NA
+125,Everland,South Korea,monimo-RUSH,52,everland,monimorush,98.1,34,https://captaincoaster.com/en/coasters/1476/everland-monimo-rush,NA,NA,NA,NA
+125,Everland,South Korea,Rolling X-Train,27,everland,rollingxtrain,33.6,1283,https://captaincoaster.com/en/coasters/1256/rolling-x-train-everland,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Cheetah Hunt,37,buschgardenstampa,cheetahhunt,88.3,201,https://captaincoaster.com/en/coasters/1880/cheetah-hunt-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Cobra's Curse,31,buschgardenstampa,cobrascurse,67.3,570,https://captaincoaster.com/en/coasters/2350/cobra-s-curse-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Iron Gwazi,29,buschgardenstampa,irongwazi,99.8,3,https://captaincoaster.com/en/coasters/3056/iron-gwazi-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Phoenix Rising,17,buschgardenstampa,phoenixrising,45.2,1019,https://captaincoaster.com/en/coasters/6043/phoenix-rising-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,SheiKra,17,buschgardenstampa,sheikra,90,170,https://captaincoaster.com/en/coasters/176/sheikra-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Tigris,16,buschgardenstampa,tigris,68.1,548,https://captaincoaster.com/en/coasters/3055/tigris-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Montu,14,buschgardenstampa,montu,95.1,83,https://captaincoaster.com/en/coasters/284/montu-busch-gardens-tampa,NA,NA,NA,NA
+24,Busch Gardens Tampa,United States,Air Grover,6,buschgardenstampa,airgrover,3.3,2067,https://captaincoaster.com/en/coasters/1914/air-grover-busch-gardens-tampa,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,DarKoaster®,39,buschgardenswilliamsburg,darkoaster,65.4,599,https://captaincoaster.com/en/coasters/5612/darkoaster-busch-gardens-williamsburg,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,Pantheon,36,buschgardenswilliamsburg,pantheon,97.9,37,https://captaincoaster.com/en/coasters/3068/pantheon-busch-gardens-williamsburg,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,Griffon,16,buschgardenswilliamsburg,griffon,92,133,https://captaincoaster.com/en/coasters/932/griffon-busch-gardens-williamsburg,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,InvadR,14,buschgardenswilliamsburg,invadr,69.8,533,https://captaincoaster.com/en/coasters/2346/invadr-busch-gardens-williamsburg,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,Alpengeist,12,buschgardenswilliamsburg,alpengeist,93.4,111,https://captaincoaster.com/en/coasters/270/alpengeist-busch-gardens-williamsburg,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,Tempesto,12,buschgardenswilliamsburg,tempesto,64.2,620,https://captaincoaster.com/en/coasters/2347/tempesto-busch-gardens-williamsburg,NA,NA,NA,NA
+23,Busch Gardens Williamsburg,United States,Apollo's Chariot,10,buschgardenswilliamsburg,apolloschariot,89.3,182,https://captaincoaster.com/en/coasters/303/apollo-s-chariot-busch-gardens-williamsburg,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Penguin Trek,33,seaworldorlando,penguintrek,46.4,986,https://captaincoaster.com/en/coasters/6059/penguin-trek-seaworld-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Pipeline: The Surf Coaster,26,seaworldorlando,pipelinethesurfcoaster,90.2,168,https://captaincoaster.com/en/coasters/3759/pipeline-the-surf-coaster-seaworld-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Ice Breaker,22,seaworldorlando,icebreaker,81.5,331,https://captaincoaster.com/en/coasters/3067/ice-breaker-seaworld-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Journey to Atlantis,21,seaworldorlando,journeytoatlantis,66.6,583,https://captaincoaster.com/en/coasters/804/journey-to-atlantis-sea-world-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Manta,18,seaworldorlando,manta,92.6,122,https://captaincoaster.com/en/coasters/1572/manta-sea-world-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Mako®,13,seaworldorlando,mako,96.6,60,https://captaincoaster.com/en/coasters/2233/mako-sea-world-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Kraken®,10,seaworldorlando,kraken,82.6,311,https://captaincoaster.com/en/coasters/289/kraken-sea-world-orlando,NA,NA,NA,NA
+21,Seaworld Orlando,United States,Super Grover's Box Car Derby,9,seaworldorlando,supergroversboxcarderby,3.3,2064,https://captaincoaster.com/en/coasters/803/super-grovers-box-car-derby-seaworld-orlando,NA,NA,NA,NA
+22,Seaworld San Antonio,United States,Journey to Atlantis,15,seaworldsanantonio,journeytoatlantis,29.2,1370,https://captaincoaster.com/en/coasters/933/journey-to-atlantis-seaworld-san-antonio,NA,NA,NA,NA
+22,Seaworld San Antonio,United States,Texas Stingray,10,seaworldsanantonio,texasstingray,92.1,130,https://captaincoaster.com/en/coasters/3154/texas-stingray-seaworld-san-antonio,NA,NA,NA,NA
+22,Seaworld San Antonio,United States,Great White,8,seaworldsanantonio,greatwhite,75.6,430,https://captaincoaster.com/en/coasters/799/great-white-seaworld-san-antonio,NA,NA,NA,NA
+22,Seaworld San Antonio,United States,Steel Eel,7,seaworldsanantonio,steeleel,83.1,302,https://captaincoaster.com/en/coasters/801/steel-eel-seaworld-san-antonio,NA,NA,NA,NA
+20,Seaworld San Diego,United States,Arctic Rescue,22,seaworldsandiego,arcticrescue,59.3,725,https://captaincoaster.com/en/coasters/5728/arctic-rescue-seaworld-san-diego,NA,NA,NA,NA
+20,Seaworld San Diego,United States,Journey to Atlantis,21,seaworldsandiego,journeytoatlantis,54.2,831,https://captaincoaster.com/en/coasters/802/journey-to-atlantis-seaworld-san-diego,NA,NA,NA,NA
+20,Seaworld San Diego,United States,Manta,19,seaworldsandiego,manta,82.1,317,https://captaincoaster.com/en/coasters/2019/manta-seaworld-san-diego,NA,NA,NA,NA
+20,Seaworld San Diego,United States,Electric Eel,16,seaworldsandiego,electriceel,67.2,571,https://captaincoaster.com/en/coasters/2280/electric-eel-seaworld-san-diego,NA,NA,NA,NA
+20,Seaworld San Diego,United States,Emperor,12,seaworldsandiego,emperor,79.9,349,https://captaincoaster.com/en/coasters/3141/emperor-seaworld-san-diego,NA,NA,NA,NA
+282,Frontier City,United States,Silver Bullet,13,frontiercity,silverbullet,56.4,781,https://captaincoaster.com/en/coasters/1564/silver-bullet-frontier-city,NA,NA,NA,NA
+282,Frontier City,United States,Steel Lasso,12,frontiercity,steellasso,19.1,1651,https://captaincoaster.com/en/coasters/1565/steel-lasso-frontier-city,NA,NA,NA,NA
+282,Frontier City,United States,Wildcat,12,frontiercity,wildcat,39.6,1140,https://captaincoaster.com/en/coasters/1567/wildcat-frontier-city,NA,NA,NA,NA
+282,Frontier City,United States,Diamondback,10,frontiercity,diamondback,54.7,821,https://captaincoaster.com/en/coasters/1562/diamond-back-frontier-city,NA,NA,NA,NA
+36,Mid America Adventure,United States,BATMAN™: The Ride,21,midamericaadventure,batmantheride,81.6,329,https://captaincoaster.com/en/coasters/470/batman-the-ride-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,Pandemonium,19,midamericaadventure,pandemonium,57.3,759,https://captaincoaster.com/en/coasters/1271/pandemonium-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,Boomerang,15,midamericaadventure,boomerang,5.3,2029,https://captaincoaster.com/en/coasters/2131/boomerang-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,Rookie Racer,14,midamericaadventure,rookieracer,23.8,1513,https://captaincoaster.com/en/coasters/5867/rookie-racer-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,Screamin’ Eagle,14,midamericaadventure,screamineagle,55.3,803,https://captaincoaster.com/en/coasters/475/screamin-eagle-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,American Thunder,13,midamericaadventure,americanthunder,81.1,339,https://captaincoaster.com/en/coasters/2369/american-thunder-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,River King Mine Train,13,midamericaadventure,riverkingminetrain,25.6,1468,https://captaincoaster.com/en/coasters/474/river-king-mine-train-six-flags-st-louis,NA,NA,NA,NA
+36,Mid America Adventure,United States,Ninja,11,midamericaadventure,ninja,6.5,2002,https://captaincoaster.com/en/coasters/473/ninja-six-flags-st-louis,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Ride of Steel,25,sixflagsdarienlake,rideofsteel,85.9,245,https://captaincoaster.com/en/coasters/460/ride-of-steel-darien-lake,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Viper,24,sixflagsdarienlake,viper,41.4,1094,https://captaincoaster.com/en/coasters/461/viper-darien-lake,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Mind Eraser,22,sixflagsdarienlake,minderaser,4.8,2034,https://captaincoaster.com/en/coasters/458/mind-eraser-darien-lake,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Predator,21,sixflagsdarienlake,predator,57.8,747,https://captaincoaster.com/en/coasters/459/predator-darien-lake,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Tantrum,17,sixflagsdarienlake,tantrum,70.2,525,https://captaincoaster.com/en/coasters/3139/tantrum-darien-lake,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Motocoaster,15,sixflagsdarienlake,motocoaster,44.7,1032,https://captaincoaster.com/en/coasters/1502/moto-coaster-darien-lake,NA,NA,NA,NA
+281,Six Flags Darien Lake,United States,Boomerang,9,sixflagsdarienlake,boomerang,16.3,1729,https://captaincoaster.com/en/coasters/456/six-flags-darien-lake-boomerang,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,Sidewinder Safari,33,sixflagsdiscoverykingdom,sidewindersafari,21.2,1583,https://captaincoaster.com/en/coasters/3285/sidewinder-safari-six-flags-discovery-kingdom,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,BATMAN: The Ride,28,sixflagsdiscoverykingdom,batmantheride,59.7,717,https://captaincoaster.com/en/coasters/3049/batman-the-ride-six-flags-discovery-kingdom,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,SUPERMAN Ultimate Flight,27,sixflagsdiscoverykingdom,supermanultimateflight,75,442,https://captaincoaster.com/en/coasters/2064/superman-ultimate-flight-six-flags-discovery-kingdom,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,Medusa,21,sixflagsdiscoverykingdom,medusa,85.6,261,https://captaincoaster.com/en/coasters/530/medusa-six-flags-discovery-kingdom,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,Kong,18,sixflagsdiscoverykingdom,kong,1.1,2101,https://captaincoaster.com/en/coasters/529/kong-six-flags-discovery-kingdom,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,Boomerang Coast-to-Coaster,15,sixflagsdiscoverykingdom,boomerangcoasttocoaster,6.1,2016,https://captaincoaster.com/en/coasters/527/boomerang-coast-to-coaster-six-flags-discovery-kingdom,NA,NA,NA,NA
+33,Six Flags Discovery Kingdom,United States,Cobra,10,sixflagsdiscoverykingdom,cobra,9.1,1934,https://captaincoaster.com/en/coasters/528/cobra-six-flags-discovery-kingdom,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,Iron Rattler,37,sixflagsfiestatexas,ironrattler,97.5,43,https://captaincoaster.com/en/coasters/2204/iron-rattler-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,Road Runner Express,24,sixflagsfiestatexas,roadrunnerexpress,52.3,868,https://captaincoaster.com/en/coasters/518/road-runner-express-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,Poltergeist,23,sixflagsfiestatexas,poltergeist,75.4,437,https://captaincoaster.com/en/coasters/517/poltergeist-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,SUPERMAN™ KRYPTON Coaster,22,sixflagsfiestatexas,supermankryptoncoaster,88.6,197,https://captaincoaster.com/en/coasters/520/superman-krypton-coaster-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,Dr. Diabolical's Cliffhanger,20,sixflagsfiestatexas,drdiabolicalscliffhanger,81.9,320,https://captaincoaster.com/en/coasters/5436/dr-diabolicals-cliffhanger-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,BATMAN™ The Ride,19,sixflagsfiestatexas,batmantheride,57.2,763,https://captaincoaster.com/en/coasters/2775/batman-the-ride-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,Pandemonium,18,sixflagsfiestatexas,pandemonium,52,878,https://captaincoaster.com/en/coasters/1157/pandemonium-six-flags-fiesta-texas,NA,NA,NA,NA
+39,Six Flags Fiesta Texas,United States,Chupacabra,16,sixflagsfiestatexas,chupacabra,78,378,https://captaincoaster.com/en/coasters/1402/six-flags-fiesta-texas-chupacabra,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,Barrels O’ Fun,37,sixflagsgreatadventure,barrelsofun,20,1622,https://captaincoaster.com/en/coasters/7789/six-flags-great-adventure-barrels-o-fun,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,SUPERMAN™: Ultimate Flight,30,sixflagsgreatadventure,supermanultimateflight,78.5,369,https://captaincoaster.com/en/coasters/590/superman-ultimate-flight-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,El Toro,23,sixflagsgreatadventure,eltoro,98.5,28,https://captaincoaster.com/en/coasters/370/el-toro-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,Jersey Devil Coaster,23,sixflagsgreatadventure,jerseydevilcoaster,92.3,127,https://captaincoaster.com/en/coasters/3286/jersey-devil-coaster-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,Nitro,23,sixflagsgreatadventure,nitro,92.9,120,https://captaincoaster.com/en/coasters/186/nitro-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,Medusa,19,sixflagsgreatadventure,medusa,82.9,304,https://captaincoaster.com/en/coasters/184/medusa-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,BATMAN™ The Ride,18,sixflagsgreatadventure,batmantheride,81.8,322,https://captaincoaster.com/en/coasters/584/batman-the-ride-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,Skull Mountain,15,sixflagsgreatadventure,skullmountain,34.5,1262,https://captaincoaster.com/en/coasters/589/skull-mountain-six-flags-great-adventure,NA,NA,NA,NA
+37,Six Flags Great Adventure,United States,HARLEY QUINN™ Crazy Train,12,sixflagsgreatadventure,harleyquinncrazytrain,9.4,1927,https://captaincoaster.com/en/coasters/585/harley-quinn-crazy-train-six-flags-great-adventure,NA,NA,NA,NA
+38,Six Flags Great America,United States,Maxx Force,49,sixflagsgreatamerica,maxxforce,92.9,119,https://captaincoaster.com/en/coasters/3048/maxx-force-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,SUPERMAN™: Ultimate Flight,46,sixflagsgreatamerica,supermanultimateflight,78.1,377,https://captaincoaster.com/en/coasters/571/superman-ultimate-flight-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,Wrath of Rakshasa,44,sixflagsgreatamerica,wrathofrakshasa,85,271,https://captaincoaster.com/en/coasters/6504/six-flags-great-america-wrath-of-rakshasa,NA,NA,NA,NA
+38,Six Flags Great America,United States,Goliath,39,sixflagsgreatamerica,goliath,95,84,https://captaincoaster.com/en/coasters/2169/goliath-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,Raging Bull,34,sixflagsgreatamerica,ragingbull,91.3,149,https://captaincoaster.com/en/coasters/288/raging-bull-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,X Flight,32,sixflagsgreatamerica,xflight,79.9,348,https://captaincoaster.com/en/coasters/2063/x-flight-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,Whizzer,30,sixflagsgreatamerica,whizzer,54.9,813,https://captaincoaster.com/en/coasters/568/whizzer-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,BATMAN™: The Ride,27,sixflagsgreatamerica,batmantheride,83.9,289,https://captaincoaster.com/en/coasters/566/batman-the-ride-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,Viper,21,sixflagsgreatamerica,viper,71,515,https://captaincoaster.com/en/coasters/569/viper-six-flags-great-america,NA,NA,NA,NA
+38,Six Flags Great America,United States,Demon,14,sixflagsgreatamerica,demon,31.7,1314,https://captaincoaster.com/en/coasters/217/demon-six-flags-great-america,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,West Coast Racers,40,sixflagsmagicmountain,westcoastracers,81.4,333,https://captaincoaster.com/en/coasters/3047/west-coast-racers-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Tatsu,37,sixflagsmagicmountain,tatsu,95.7,76,https://captaincoaster.com/en/coasters/314/tatsu-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Full Throttle,36,sixflagsmagicmountain,fullthrottle,89.2,183,https://captaincoaster.com/en/coasters/2130/full-throttle-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Twisted Colossus,35,sixflagsmagicmountain,twistedcolossus,97.9,36,https://captaincoaster.com/en/coasters/2210/twisted-colossus-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Goliath,30,sixflagsmagicmountain,goliath,79.6,354,https://captaincoaster.com/en/coasters/196/goliath-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,WONDER WOMAN™ Flight of Courage,30,sixflagsmagicmountain,wonderwomanflightofcourage,93.8,104,https://captaincoaster.com/en/coasters/3897/wonder-woman-flight-of-courage-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Ninja,21,sixflagsmagicmountain,ninja,57.6,753,https://captaincoaster.com/en/coasters/305/ninja-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,BATMAN™ The Ride,15,sixflagsmagicmountain,batmantheride,81.9,319,https://captaincoaster.com/en/coasters/197/six-flags-magic-mountain-batman-the-ride,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,SCREAM,15,sixflagsmagicmountain,scream,70.5,523,https://captaincoaster.com/en/coasters/449/scream-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Viper,10,sixflagsmagicmountain,viper,48.1,949,https://captaincoaster.com/en/coasters/193/viper-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Gold Rusher,8,sixflagsmagicmountain,goldrusher,30.9,1336,https://captaincoaster.com/en/coasters/199/gold-rusher-six-flags-magic-mountain,NA,NA,NA,NA
+32,Six Flags Magic Mountain,United States,Road Runner Express,4,sixflagsmagicmountain,roadrunnerexpress,9.8,1921,https://captaincoaster.com/en/coasters/1816/road-runner-express-six-flags-magic-mountain,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,Medusa Steel Coaster,35,sixflagsmexico,medusasteelcoaster,95,85,https://captaincoaster.com/en/coasters/2207/medusa-steel-coaster-six-flags-mexico,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,Superman El Último Escape,30,sixflagsmexico,supermanelultimoescape,86.6,232,https://captaincoaster.com/en/coasters/544/superman-el-ultimo-escape-six-flags-mexico,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,Batman The Ride,27,sixflagsmexico,batmantheride,7.7,1972,https://captaincoaster.com/en/coasters/540/batman-the-ride-six-flags-mexico,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,BATGIRL™ Batarang,20,sixflagsmexico,batgirlbatarang,7.5,1979,https://captaincoaster.com/en/coasters/541/six-flags-mexico-batgirl-batarang,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,Wonder Woman Coaster,19,sixflagsmexico,wonderwomancoaster,54.5,824,https://captaincoaster.com/en/coasters/2587/wonder-woman-coaster-six-flags-mexico,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,Superman Krypton Coaster,11,sixflagsmexico,supermankryptoncoaster,8.1,1958,https://captaincoaster.com/en/coasters/543/superman-krypton-coaster-six-flags-mexico,NA,NA,NA,NA
+47,Six Flags Mexico,Mexico,Tsunami,10,sixflagsmexico,tsunami,4.6,2038,https://captaincoaster.com/en/coasters/545/tsunami-six-flags-mexico,NA,NA,NA,NA
+43,Six Flags New England,United States,Quantum Accelerator,37,sixflagsnewengland,quantumaccelerator,53.8,840,https://captaincoaster.com/en/coasters/6253/six-flags-new-england-quantum-accelerator,NA,NA,NA,NA
+43,Six Flags New England,United States,Pandemonium,28,sixflagsnewengland,pandemonium,53.5,844,https://captaincoaster.com/en/coasters/415/pandemonium-six-flags-new-england,NA,NA,NA,NA
+43,Six Flags New England,United States,Thunderbolt,24,sixflagsnewengland,thunderbolt,49.3,926,https://captaincoaster.com/en/coasters/408/thunderbolt-six-flags-new-england,NA,NA,NA,NA
+43,Six Flags New England,United States,SUPERMAN™ The Ride,22,sixflagsnewengland,supermantheride,95.8,72,https://captaincoaster.com/en/coasters/412/six-flags-new-england-superman-the-ride,NA,NA,NA,NA
+43,Six Flags New England,United States,Wicked Cyclone,19,sixflagsnewengland,wickedcyclone,97.8,39,https://captaincoaster.com/en/coasters/2211/wicked-cyclone-six-flags-new-england,NA,NA,NA,NA
+43,Six Flags New England,United States,BATMAN THE DARK KNIGHT™,18,sixflagsnewengland,batmanthedarkknight,75.8,426,https://captaincoaster.com/en/coasters/414/six-flags-new-england-batman-the-dark-knight,NA,NA,NA,NA
+43,Six Flags New England,United States,GOTHAM CITY GAUNTLET ESCAPE FROM ARKHAM ASYLUM™,16,sixflagsnewengland,gothamcitygauntletescapefromarkhamasylum,10.7,1898,https://captaincoaster.com/en/coasters/1976/six-flags-new-england-gotham-city-gauntlet-escape-from-arkham-asylum,NA,NA,NA,NA
+43,Six Flags New England,United States,Flashback,8,sixflagsnewengland,flashback,7.3,1982,https://captaincoaster.com/en/coasters/411/flashback-six-flags-new-england,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Dare Devil Dive,35,sixflagsovergeorgia,daredevildive,65.4,600,https://captaincoaster.com/en/coasters/1909/dare-devil-dive-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Twisted Cyclone,28,sixflagsovergeorgia,twistedcyclone,95.4,81,https://captaincoaster.com/en/coasters/2586/twisted-cyclone-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,SUPERMAN™: Ultimate Flight,27,sixflagsovergeorgia,supermanultimateflight,79.3,357,https://captaincoaster.com/en/coasters/390/superman-ultimate-flight-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Goliath,24,sixflagsovergeorgia,goliath,95.6,77,https://captaincoaster.com/en/coasters/575/goliath-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,BATMAN™ The Ride,20,sixflagsovergeorgia,batmantheride,84.3,282,https://captaincoaster.com/en/coasters/577/batman-the-ride-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Georgia Scorcher,18,sixflagsovergeorgia,georgiascorcher,66.9,579,https://captaincoaster.com/en/coasters/576/georgia-scorcher-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Georgia Gold Rusher,14,sixflagsovergeorgia,georgiagoldrusher,65.6,595,https://captaincoaster.com/en/coasters/6080/six-flags-over-georgia-georgia-gold-rusher,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Dahlonega Mine Train,13,sixflagsovergeorgia,dahlonegaminetrain,12.2,1862,https://captaincoaster.com/en/coasters/578/dahlonega-mine-train-six-flags-over-georgia,NA,NA,NA,NA
+35,Six Flags Over Georgia,United States,Blue Hawk,12,sixflagsovergeorgia,bluehawk,27.3,1425,https://captaincoaster.com/en/coasters/392/blue-hawk-six-flags-over-georgia,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,New Texas Giant,36,sixflagsovertexas,newtexasgiant,93.7,106,https://captaincoaster.com/en/coasters/2208/new-texas-giant-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Tormenta Rampaging Run,36,sixflagsovertexas,tormentarampagingrun,91.3,151,https://captaincoaster.com/en/coasters/6420/six-flags-over-texas-tormenta-rampaging-run,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,MR. FREEZE,29,sixflagsovertexas,mrfreeze,89.7,171,https://captaincoaster.com/en/coasters/424/mr-freeze-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Pandemonium,28,sixflagsovertexas,pandemonium,51.8,885,https://captaincoaster.com/en/coasters/1405/pandemonium-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,AQUAMAN: Power Wave,23,sixflagsovertexas,aquamanpowerwave,62.7,653,https://captaincoaster.com/en/coasters/3284/aquaman-power-wave-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Runaway Mountain,23,sixflagsovertexas,runawaymountain,50.8,905,https://captaincoaster.com/en/coasters/423/runaway-mountain-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,BATMAN™ The Ride,20,sixflagsovertexas,batmantheride,76.9,403,https://captaincoaster.com/en/coasters/425/batman-the-ride-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Titan,17,sixflagsovertexas,titan,84.4,280,https://captaincoaster.com/en/coasters/306/titan-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Runaway Mine Train,13,sixflagsovertexas,runawayminetrain,23.6,1520,https://captaincoaster.com/en/coasters/416/runaway-mine-train-six-flags-over-texas,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Shock Wave,11,sixflagsovertexas,shockwave,78.1,375,https://captaincoaster.com/en/coasters/418/six-flags-over-texas-shock-wave,NA,NA,NA,NA
+34,Six Flags Over Texas,United States,Judge Roy Scream,9,sixflagsovertexas,judgeroyscream,42.5,1073,https://captaincoaster.com/en/coasters/419/judge-roy-scream-six-flags-over-texas,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,26,sixflagsqiddiyacity,falconsflight,100,1,https://captaincoaster.com/en/coasters/5906/six-flags-qiddiya-city-falcons-flight,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Colossus,12,sixflagsqiddiyacity,colossus,94.8,89,https://captaincoaster.com/en/coasters/5911/colossus-six-flags-qiddiya,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Iron Rattler,11,sixflagsqiddiyacity,ironrattler,98.2,32,https://captaincoaster.com/en/coasters/5914/iron-rattler-six-flags-qiddiya,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Sea Stallion,11,sixflagsqiddiyacity,seastallion,40.8,1113,https://captaincoaster.com/en/coasters/5916/sea-stallion-six-flags-qiddiya,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Spitfire,9,sixflagsqiddiyacity,spitfire,93.5,109,https://captaincoaster.com/en/coasters/5912/spitfire-six-flags-qiddiya,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Saw Mill Falls,7,sixflagsqiddiyacity,sawmillfalls,46.6,979,https://captaincoaster.com/en/coasters/5915/saw-mill-falls-six-flags-qiddiya,NA,NA,NA,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Twilight Express,5,sixflagsqiddiyacity,twilightexpress,23.6,1519,https://captaincoaster.com/en/coasters/5913/six-flags-qiddiya-city-twilight-express,NA,NA,NA,NA
+328,Universal Studios Beijing,China,Jurassic Flyers,63,universalstudiosbeijing,jurassicflyers,50.8,904,https://captaincoaster.com/en/coasters/4021/jurassic-flyers-universal-studios-beijing,NA,NA,NA,NA
+328,Universal Studios Beijing,China,Flight of the Hippogriff™,53,universalstudiosbeijing,flightofthehippogriff,27.8,1411,https://captaincoaster.com/en/coasters/4022/flight-of-the-hippogriff-universal-studios-beijing,NA,NA,NA,NA
+328,Universal Studios Beijing,China,Loop-Dee Doop-Dee,42,universalstudiosbeijing,loopdeedoopdee,16.2,1730,https://captaincoaster.com/en/coasters/4036/loop-dee-doop-dee-universal-studios-beijing,NA,NA,NA,NA
+328,Universal Studios Beijing,China,Decepticoaster,29,universalstudiosbeijing,decepticoaster,86.7,231,https://captaincoaster.com/en/coasters/4020/decepticoaster-universal-studios-beijing,NA,NA,NA,NA
+66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,92,universalstudioshollywood,fastfurioushollywooddrift,97.5,44,https://captaincoaster.com/en/coasters/5956/universal-studios-hollywood-fast-furious-hollywood-drift,NA,NA,NA,NA
+66,Universal Studios Hollywood,United States,Revenge of the Mummy – The Ride,28,universalstudioshollywood,revengeofthemummytheride,79.7,351,https://captaincoaster.com/en/coasters/2361/revenge-of-the-mummy-the-ride-universal-studios-hollywood,NA,NA,NA,NA
+66,Universal Studios Hollywood,United States,Flight of the Hippogriff™,18,universalstudioshollywood,flightofthehippogriff,27.3,1427,https://captaincoaster.com/en/coasters/2360/flight-of-the-hippogriff-universal-studios-hollywood,NA,NA,NA,NA
+284,Universal Studios Japan,Japan,Mine Cart Madness™,142,universalstudiosjapan,minecartmadness,69.1,540,https://captaincoaster.com/en/coasters/5471/universal-studios-japan-mine-cart-madness,NA,NA,NA,NA
+284,Universal Studios Japan,Japan,Flight of the Hippogriff™,76,universalstudiosjapan,flightofthehippogriff,24.7,1498,https://captaincoaster.com/en/coasters/2355/flight-of-the-hippogriff-universal-studios-japan,NA,NA,NA,NA
+284,Universal Studios Japan,Japan,Hollywood Dream - The Ride,66,universalstudiosjapan,hollywooddreamtheride,90.5,161,https://captaincoaster.com/en/coasters/924/hollywood-dream-the-ride-universal-studios-japan,NA,NA,NA,NA
+284,Universal Studios Japan,Japan,Snoopy's Flying Ace Adventure,42,universalstudiosjapan,snoopysflyingaceadventure,15.4,1755,https://captaincoaster.com/en/coasters/6702/universal-studios-japan-snoopys-flying-ace-adventure,NA,NA,NA,NA
+342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,42,warnerbrosmovieworld,dcrivalshypercoaster,97,51,https://captaincoaster.com/en/coasters/2186/dc-rivals-hypercoaster-warner-bros-movie-world,NA,NA,NA,NA
+342,Warner Bros. Movie World,Australia,SCOOBY-DOO! Spooky Coaster,42,warnerbrosmovieworld,scoobydoospookycoaster,54.3,828,https://captaincoaster.com/en/coasters/999/scooby-doo-spooky-coaster-warner-bros-movie-world,NA,NA,NA,NA
+342,Warner Bros. Movie World,Australia,SUPERMAN Escape,29,warnerbrosmovieworld,supermanescape,85.5,263,https://captaincoaster.com/en/coasters/996/superman-escape-warner-bros-movie-world,NA,NA,NA,NA
+342,Warner Bros. Movie World,Australia,Flight of the Wicked Witch,25,warnerbrosmovieworld,flightofthewickedwitch,43.6,1047,https://captaincoaster.com/en/coasters/5735/flight-of-the-wicked-witch,NA,NA,NA,NA
+342,Warner Bros. Movie World,Australia,GREEN LANTERN Coaster,20,warnerbrosmovieworld,greenlanterncoaster,67,575,https://captaincoaster.com/en/coasters/2062/green-lantern-coaster-warner-bros-movie-world,NA,NA,NA,NA
+342,Warner Bros. Movie World,Australia,Road Runner Rollercoaster,14,warnerbrosmovieworld,roadrunnerrollercoaster,23.4,1524,https://captaincoaster.com/en/coasters/998/road-runner-rollercoaster-warner-bros-movie-world,NA,NA,NA,NA
+17,Disney California Adventure,United States,Goofy's Sky School,28,disneycaliforniaadventure,goofysskyschool,13.9,1813,https://captaincoaster.com/en/coasters/1071/goofys-sky-school-disney-california-adventure,NA,NA,NA,NA
+17,Disney California Adventure,United States,Incredicoaster,27,disneycaliforniaadventure,incredicoaster,82.8,308,https://captaincoaster.com/en/coasters/302/incredicoaster-disney-california-adventure,NA,NA,NA,NA
+16,Disneyland,United States,Space Mountain,46,disneyland,spacemountain,81.2,338,https://captaincoaster.com/en/coasters/1145/space-mountain-disneyland,NA,NA,NA,NA
+16,Disneyland,United States,Big Thunder Mountain Railroad,32,disneyland,bigthundermountainrailroad,77.4,388,https://captaincoaster.com/en/coasters/1146/big-thunder-mountain-railroad-disneyland,NA,NA,NA,NA
+30,Shanghai Disneyland,China,Seven Dwarfs Mine Train,69,shanghaidisneyland,sevendwarfsminetrain,66.9,580,https://captaincoaster.com/en/coasters/2262/seven-dwarfs-mine-train-shanghai-disneyland,NA,NA,NA,NA
+30,Shanghai Disneyland,China,Rex’s Racer,52,shanghaidisneyland,rexsracer,32.4,1300,https://captaincoaster.com/en/coasters/2284/rexs-racer-shanghai-disneyland,NA,NA,NA,NA
+274,Tokyo Disneyland,Japan,Big Thunder Mountain,39,tokyodisneyland,bigthundermountain,77.1,398,https://captaincoaster.com/en/coasters/1244/big-thunder-mountain-tokyo-disneyland,NA,NA,NA,NA
+274,Tokyo Disneyland,Japan,Gadget's Go Coaster,13,tokyodisneyland,gadgetsgocoaster,15,1772,https://captaincoaster.com/en/coasters/2858/gadgets-go-coaster-tokyo-disneyland,NA,NA,NA,NA
+275,Tokyo DisneySea,Japan,Raging Spirits,46,tokyodisneysea,ragingspirits,59.3,726,https://captaincoaster.com/en/coasters/258/raging-spirits-tokyo-disneysea,NA,NA,NA,NA
+275,Tokyo DisneySea,Japan,Flounder's Flying Fish Coaster,18,tokyodisneysea,floundersflyingfishcoaster,13.6,1821,https://captaincoaster.com/en/coasters/609/flounder-s-flying-fish-coaster-tokyo-disneysea,NA,NA,NA,NA

@@ -453,17 +453,15 @@ Clean Captain Coaster</a></li>
 <li><a href="#clean-coasterpedia" id="toc-clean-coasterpedia">5. Clean
 Coasterpedia</a>
 <ul>
-<li><a href="#identify-operating-roller-coasters" id="toc-identify-operating-roller-coasters">5.1 Identify Operating
-Roller Coasters</a></li>
-<li><a href="#check-coasterpedia-missing-values" id="toc-check-coasterpedia-missing-values">5.2 Check Coasterpedia
+<li><a href="#check-coasterpedia-missing-values" id="toc-check-coasterpedia-missing-values">5.1 Check Coasterpedia
 Missing Values</a></li>
 </ul></li>
 <li><a href="#compare-records-before-and-after-cleaning" id="toc-compare-records-before-and-after-cleaning">6. Compare Records
 Before and After Cleaning</a></li>
 <li><a href="#identify-missing-and-duplicate-data" id="toc-identify-missing-and-duplicate-data">7. Identify Missing and
 Duplicate Data</a></li>
-<li><a href="#match-queue-times-and-captain-coaster" id="toc-match-queue-times-and-captain-coaster">8. Match Queue Times and
-Captain Coaster</a></li>
+<li><a href="#prepare-the-cleaned-data-for-merging" id="toc-prepare-the-cleaned-data-for-merging">8. Prepare the Cleaned
+Data for Merging</a></li>
 <li><a href="#document-additional-matching-limitations" id="toc-document-additional-matching-limitations">9. Document Additional
 Matching Limitations</a></li>
 <li><a href="#save-the-cleaned-data" id="toc-save-the-cleaned-data">10.
@@ -476,12 +474,12 @@ Save the Cleaned Data</a></li>
 <h2>1. Read the Raw Data</h2>
 <p>Our project uses three datasets collected from Queue Times, Captain
 Coaster, and Coasterpedia.</p>
-<p>Queue Times provides historical average wait times for attractions at
-amusement parks. Captain Coaster provides roller coaster quality scores
-and worldwide rankings. Coasterpedia provides additional information
-about roller coasters, including operating status and ride
-characteristics.</p>
-<p>We import the raw CSV files saved during the acquisition stage. The
+<p>The Queue Times data set provides historical average wait times for
+attractions at amusement parks. The Captain Coaster dataset provides
+roller coaster quality scores and worldwide rankings. The Coasterpedia
+dataset provides additional information about roller coasters, including
+operating status and ride characteristics.</p>
+<p>We imported the raw CSV files saved during the acquisition stage. The
 original files are preserved so our cleaning procedures can be
 reproduced.</p>
 <pre class="r"><code>library(tidyverse)
@@ -548,11 +546,10 @@ kable(raw_summary)</code></pre>
 </div>
 <div id="standardize-names" class="section level2">
 <h2>2. Standardize Names</h2>
-<p>One challenge when combining datasets from different websites is
-inconsistent naming conventions.</p>
+<p>One challenge we ran into when combining datasets from different
+websites is inconsistent naming conventions.</p>
 <p>For example, two websites may refer to the same roller coaster using
-different capitalization, punctuation, spacing, or accented
-characters.</p>
+different capitalization, punctuation, spacing, or characters.</p>
 <p>We created a function that standardizes names by: - Converting text
 to lowercase - Removing accented characters - Removing punctuation -
 Removing spaces and other special characters</p>
@@ -634,9 +631,10 @@ cat(&quot;Cleaned Queue Times records:&quot;, nrow(queue_clean), &quot;\n&quot;)
 <pre><code>## Invalid records: 61</code></pre>
 <pre class="r"><code>cat(&quot;Duplicate matching keys:&quot;, nrow(queue_duplicates), &quot;\n&quot;)</code></pre>
 <pre><code>## Duplicate matching keys: 2</code></pre>
-<p>We do not automatically remove multiple records with the same cleaned
-coaster name. Such cases may represent different tracks, duplicated
-entries, or naming inconsistencies requiring investigation.</p>
+<p>We did not automatically remove multiple records with the same
+cleaned coaster name. Such cases may represent different tracks,
+duplicated entries, or naming inconsistencies requiring us to dive
+deeper and investigate further.</p>
 </div>
 <div id="clean-captain-coaster" class="section level2">
 <h2>4. Clean Captain Coaster</h2>
@@ -646,7 +644,12 @@ each roller coaster.</p>
 rankings to numeric types, and identify duplicate webpage URLs.</p>
 <p>We preserve missing scores rather than replacing them with invented
 values.</p>
-<pre class="r"><code>captain_clean &lt;- captain_raw |&gt;
+<pre class="r"><code>## Manually input data from html minor scraping issue
+captain_raw[1,1] &lt;- &quot;Six Flags Qiddiya City&quot;
+captain_raw[1,3] &lt;- 100.0
+
+
+captain_clean &lt;- captain_raw |&gt;
   mutate(
     park_name = str_squish(as.character(park_name)),
     ride = str_squish(as.character(ride)),
@@ -708,7 +711,7 @@ captain_duplicates &lt;- captain_clean |&gt;
   filter(n &gt; 1)
 
 cat(&quot;Captain Coaster records:&quot;, nrow(captain_clean), &quot;\n&quot;)</code></pre>
-<pre><code>## Captain Coaster records: 2113</code></pre>
+<pre><code>## Captain Coaster records: 2114</code></pre>
 <pre class="r"><code>cat(&quot;Duplicated URL rows:&quot;,
     nrow(captain_duplicate_urls), &quot;\n&quot;)</code></pre>
 <pre><code>## Duplicated URL rows: 112</code></pre>
@@ -718,7 +721,7 @@ cat(&quot;Captain Coaster records:&quot;, nrow(captain_clean), &quot;\n&quot;)</
 <pre class="r"><code>cat(&quot;Duplicate matching keys:&quot;,
     nrow(captain_duplicates), &quot;\n&quot;)</code></pre>
 <pre><code>## Duplicate matching keys: 0</code></pre>
-<p>We use coaster URLs to identify repeated Captain Coaster records
+<p>We used coaster URLs to identify repeated Captain Coaster records
 because each webpage is intended to represent a specific coaster
 entry.</p>
 <p>Duplicate park-and-ride keys are flagged separately because coasters
@@ -727,13 +730,20 @@ with similar names may represent distinct tracks or attractions.</p>
 <div id="clean-coasterpedia" class="section level2">
 <h2>5. Clean Coasterpedia</h2>
 <p>Coasterpedia provides additional coaster information, including
-unique coaster IDs, coaster names, operating statuses, and technical
-specifications.</p>
-<p>Our raw Coasterpedia dataset contains 124 variables.</p>
+unique coaster IDs, coaster names, operating statuses, park/location
+information, and technical specifications.</p>
+<p>Our raw Coasterpedia dataset contains 124 variables. Because the
+park-identification field is important for later record linkage, we
+retain the source columns in the cleaned dataset rather than selecting
+only a small set of variables.</p>
 <p>We standardize coaster names and operating status, remove records
-missing essential identifiers, and eliminate duplicated coaster IDs.</p>
+missing essential coaster identifiers, and eliminate duplicated coaster
+IDs.</p>
 <p>We retain all operating statuses in the complete cleaned dataset so
-the original inventory is not unnecessarily restricted.</p>
+the original inventory is not unnecessarily restricted. The cleaned
+Coasterpedia file will be used in the merge stage to generate
+park-specific fuzzy-match suggestions for manual verification; coaster
+names alone will not be treated as sufficient evidence of a match.</p>
 <pre class="r"><code>coasterpedia_clean &lt;- coasterpedia_raw |&gt;
   mutate(
     id = as.numeric(id),
@@ -806,33 +816,11 @@ kable(status_summary)</code></pre>
 </tr>
 </tbody>
 </table>
-<div id="identify-operating-roller-coasters" class="section level3">
-<h3>5.1 Identify Operating Roller Coasters</h3>
-<p>Operating status matters because an amusement park should not receive
-credit for attractions that are permanently closed or unavailable.</p>
-<p>We create a separate dataset containing only coasters classified as
-operating in Coasterpedia.</p>
-<pre class="r"><code>coasterpedia_operating &lt;- coasterpedia_clean |&gt;
-  filter(status == &quot;operating&quot;)
-
-cat(&quot;Total cleaned coaster records:&quot;,
-    nrow(coasterpedia_clean), &quot;\n&quot;)</code></pre>
-<pre><code>## Total cleaned coaster records: 4425</code></pre>
-<pre class="r"><code>cat(&quot;Recorded as operating:&quot;,
-    nrow(coasterpedia_operating), &quot;\n&quot;)</code></pre>
-<pre><code>## Recorded as operating: 2905</code></pre>
-<pre class="r"><code>cat(&quot;Other or missing statuses:&quot;,
-    nrow(coasterpedia_clean) -
-      nrow(coasterpedia_operating), &quot;\n&quot;)</code></pre>
-<pre><code>## Other or missing statuses: 1520</code></pre>
-<p>This classification reflects Coasterpedia’s recorded operating
-statuses, not real-time attraction availability.</p>
-</div>
 <div id="check-coasterpedia-missing-values" class="section level3">
-<h3>5.2 Check Coasterpedia Missing Values</h3>
+<h3>5.1 Check Coasterpedia Missing Values</h3>
 <p>Because Coasterpedia contains many variables, we evaluate missing
 values before selecting variables for our final analysis.</p>
-<p>We do not automatically remove rows with missing technical
+<p>We did not automatically remove rows with missing technical
 specifications, since some coasters may still have valid information in
 other fields.</p>
 <pre class="r"><code>coasterpedia_missing &lt;- coasterpedia_clean |&gt;
@@ -853,154 +841,81 @@ other fields.</p>
       2
     )
   ) |&gt;
-  arrange(desc(missing_pct))
+  arrange(desc(missing_pct))</code></pre>
+<p>We reviewed which Coasterpedia variables we want to keep based on how
+important we think they could be for an analysis and the completion
+rate.</p>
+<p>We removed all of the columns that were completely or largely
+empty.</p>
+<pre class="r"><code># Remove unnecessary Coasterpedia columns
+coasterpedia_clean &lt;- coasterpedia_clean |&gt;
+  select(
+    -any_of(c(
+      &quot;manufacturers&quot;,
+      &quot;products&quot;,
+      &quot;designers&quot;,
+      &quot;videos&quot;,
+      &quot;restraints&quot;,
+      &quot;categories&quot;,
+      &quot;replaced_by&quot;,
+      &quot;replaced&quot;,
+      &quot;builders&quot;,
+      &quot;coaster.elements&quot;,
+      &quot;coaster.trains&quot;,
+      &quot;coaster.train_manufacturers&quot;,
+      &quot;history.names&quot;,
+      &quot;history.locations&quot;,
+      &quot;coaster.tracks&quot;,
+      &quot;restrictions.min_height_upside_down.value&quot;,
+      &quot;restrictions.min_height_upside_down.unit&quot;,
+      &quot;restrictions.min_height_upside_down.entered.value&quot;,
+      &quot;restrictions.min_height_upside_down.entered.unit&quot;,
+      &quot;restrictions.children_only&quot;,
+      &quot;restrictions.max_age&quot;,
+      &quot;restrictions.max_height_without_child.value&quot;,
+      &quot;restrictions.max_height_without_child.unit&quot;,
+      &quot;restrictions.max_height_without_child.entered.value&quot;,
+      &quot;restrictions.max_height_without_child.entered.unit&quot;,
+      &quot;restrictions.max_weight.value&quot;,
+      &quot;restrictions.max_weight.unit&quot;,
+      &quot;restrictions.max_weight.entered.value&quot;,
+      &quot;restrictions.max_weight.entered.unit&quot;,
+      &quot;dates.closing.edtf&quot;,
+      &quot;dates.closing.earliest&quot;,
+      &quot;dates.closing.latest&quot;,
+      &quot;stats.bank_angle&quot;,
+      &quot;restrictions.min_age&quot;,
+      &quot;restrictions.min_age_unaccompanied&quot;,
+      &quot;location.area.subsection&quot;,
+      &quot;stats.elevation_difference.value&quot;,
+      &quot;stats.elevation_difference.unit&quot;,
+      &quot;stats.elevation_difference.entered.value&quot;,
+      &quot;stats.elevation_difference.entered.unit&quot;,
+      &quot;settlement.pending_revision&quot;,
+      &quot;settlement.settles_at&quot;,
+      &quot;location.owner.id&quot;,
+      &quot;dates.opening.edtf&quot;,
+      &quot;dates.opening.earliest&quot;,
+      &quot;dates.opening.latest&quot;,
+      &quot;stats.inversions.rider&quot;,
+      &quot;coaster.support_material&quot;,
+      &quot;restrictions.max_height.value&quot;,
+      &quot;restrictions.max_height.unit&quot;,
+      &quot;restrictions.max_height.entered.value&quot;,
+      &quot;restrictions.max_height.entered.unit&quot;,
+      &quot;location.owner.name&quot;,
+      &quot;stats.max_angle&quot;,
+      &quot;cost.text&quot;,
+      &quot;restrictions.min_height_unaccompanied.value&quot;,
+      &quot;restrictions.min_height_unaccompanied.unit&quot;,
+      &quot;restrictions.min_height_unaccompanied.entered.value&quot;,
+      &quot;restrictions.min_height_unaccompanied.entered.unit&quot;
+    ))
+  )
 
-kable(
-  head(coasterpedia_missing, 25),
-  caption = &quot;25 Coasterpedia variables with the most missing data&quot;
-)</code></pre>
-<table>
-<caption>25 Coasterpedia variables with the most missing data</caption>
-<colgroup>
-<col width="66%" />
-<col width="17%" />
-<col width="15%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th align="left">variable</th>
-<th align="right">missing_count</th>
-<th align="right">missing_pct</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td align="left">manufacturers</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">products</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">designers</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">videos</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">restraints</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">categories</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">replaced_by</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">replaced</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">builders</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">coaster.elements</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">coaster.trains</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">coaster.train_manufacturers</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">history.names</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">history.locations</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">coaster.tracks</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">restrictions.min_height_upside_down.value</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">restrictions.min_height_upside_down.unit</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">restrictions.min_height_upside_down.entered.value</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="odd">
-<td align="left">restrictions.min_height_upside_down.entered.unit</td>
-<td align="right">4425</td>
-<td align="right">100.00</td>
-</tr>
-<tr class="even">
-<td align="left">restrictions.children_only</td>
-<td align="right">4424</td>
-<td align="right">99.98</td>
-</tr>
-<tr class="odd">
-<td align="left">restrictions.max_age</td>
-<td align="right">4422</td>
-<td align="right">99.93</td>
-</tr>
-<tr class="even">
-<td align="left">restrictions.max_height_without_child.value</td>
-<td align="right">4421</td>
-<td align="right">99.91</td>
-</tr>
-<tr class="odd">
-<td align="left">restrictions.max_height_without_child.unit</td>
-<td align="right">4421</td>
-<td align="right">99.91</td>
-</tr>
-<tr class="even">
-<td align="left">restrictions.max_height_without_child.entered.value</td>
-<td align="right">4421</td>
-<td align="right">99.91</td>
-</tr>
-<tr class="odd">
-<td align="left">restrictions.max_height_without_child.entered.unit</td>
-<td align="right">4421</td>
-<td align="right">99.91</td>
-</tr>
-</tbody>
-</table>
+# Check the remaining number of columns
+cat(&quot;Remaining Coasterpedia columns:&quot;, ncol(coasterpedia_clean), &quot;\n&quot;)</code></pre>
+<pre><code>## Remaining Coasterpedia columns: 66</code></pre>
 </div>
 </div>
 <div id="compare-records-before-and-after-cleaning" class="section level2">
@@ -1067,9 +982,9 @@ kable(cleaning_summary)</code></pre>
 <tr class="even">
 <td align="left">Captain Coaster</td>
 <td align="right">2212</td>
-<td align="right">2113</td>
-<td align="right">99</td>
-<td align="right">95.52</td>
+<td align="right">2114</td>
+<td align="right">98</td>
+<td align="right">95.57</td>
 </tr>
 <tr class="odd">
 <td align="left">Coasterpedia</td>
@@ -1124,83 +1039,45 @@ kable(
 </tbody>
 </table>
 </div>
-<div id="match-queue-times-and-captain-coaster" class="section level2">
-<h2>8. Match Queue Times and Captain Coaster</h2>
-<p>After cleaning the individual datasets, we identify roller coasters
-appearing in both Queue Times and Captain Coaster.</p>
-<p>We use the standardized park and coaster names as matching
-identifiers.</p>
-<p>To avoid creating incorrect many-to-many matches, we exclude
-ambiguous matching keys from the automatic join and retain them for
-additional review.</p>
-<pre class="r"><code># Find keys that occur exactly once in each dataset
-
-queue_unique &lt;- queue_clean |&gt;
-  add_count(park_key, ride_key, name = &quot;key_count&quot;) |&gt;
-  filter(key_count == 1) |&gt;
-  select(-key_count)
-
-captain_unique &lt;- captain_clean |&gt;
-  add_count(park_key, ride_key, name = &quot;key_count&quot;) |&gt;
-  filter(key_count == 1) |&gt;
-  select(-key_count)
-
-# Join matching roller coasters
-exact_matches &lt;- queue_unique |&gt;
-  inner_join(
-    captain_unique |&gt;
-      select(
-        park_key,
-        ride_key,
-        coaster_score,
-        world_rank,
-        coaster_url
-      ),
-    by = c(&quot;park_key&quot;, &quot;ride_key&quot;),
-    relationship = &quot;one-to-one&quot;
-  )
-
-# Identify unmatched Captain Coaster records
-unmatched_coasters &lt;- captain_clean |&gt;
-  anti_join(
-    exact_matches,
-    by = &quot;coaster_url&quot;
-  )
-
-cat(&quot;Exact matched records:&quot;,
-    nrow(exact_matches), &quot;\n&quot;)</code></pre>
-<pre><code>## Exact matched records: 442</code></pre>
-<pre class="r"><code>cat(&quot;Unmatched Captain Coaster records:&quot;,
-    nrow(unmatched_coasters), &quot;\n&quot;)</code></pre>
-<pre><code>## Unmatched Captain Coaster records: 1671</code></pre>
-<pre class="r"><code>cat(&quot;Parks represented by exact matches:&quot;,
-    n_distinct(exact_matches$park_key), &quot;\n&quot;)</code></pre>
-<pre><code>## Parks represented by exact matches: 75</code></pre>
-<p>This initial join identifies exact standardized matches. Unmatched
-records are not automatically considered incorrect because the websites
-may use different names or have different coverage.</p>
+<div id="prepare-the-cleaned-data-for-merging" class="section level2">
+<h2>8. Prepare the Cleaned Data for Merging</h2>
+<p>The cleaned Queue Times and Captain Coaster datasets both contain
+standardized <code>park_key</code> and <code>ride_key</code>
+identifiers. These keys will be used in the separate merging stage.</p>
+<p>The cleaned Coasterpedia dataset contains a standardized
+<code>ride_key</code> and retains its original park/location columns.
+Matching by coaster name alone may incorrectly combine different
+attractions at different parks. The merge document therefore inspects
+the Coasterpedia park-identification fields, creates park-specific
+fuzzy-match suggestions, and requires manual approval before adding
+Coasterpedia metadata to the Queue Times–Captain Coaster matches.</p>
+<p>The merge document imports the cleaned files from
+<code>../data/processed/</code>, checks ambiguous Queue Times and
+Captain Coaster keys, performs the exact two-source join, and documents
+records that do not match.</p>
 </div>
 <div id="document-additional-matching-limitations" class="section level2">
 <h2>9. Document Additional Matching Limitations</h2>
 <p>Even after standardizing names, some roller coasters may remain
 unmatched because of alternate attraction names, multiple coaster
 tracks, historical ride names, or missing source coverage.</p>
-<p>Fuzzy matching and manual verification can improve the matching
-process. However, similarity scores alone are not sufficient evidence
-that two records refer to the same physical attraction.</p>
-<p>We therefore preserve the unmatched records for review rather than
-automatically combining potentially incorrect matches.</p>
-<p>Coasterpedia also requires additional record linkage before its
-operating statuses can be reliably applied to the Captain Coaster
-records. Matching by coaster name alone may incorrectly combine
-different attractions at different parks.</p>
+<p>The separate merge stage reports unmatched and ambiguous records for
+review rather than automatically combining potentially incorrect
+matches.</p>
+<p>Coasterpedia requires park-specific record linkage before its
+operating statuses can reliably be applied to the Queue Times–Captain
+Coaster matches. The merge stage generates fuzzy-match candidates within
+the same park and leaves the final decision to manual verification;
+similarity alone is not treated as proof of a match.</p>
 </div>
 <div id="save-the-cleaned-data" class="section level2">
 <h2>10. Save the Cleaned Data</h2>
 <p>We export the cleaned datasets to the processed data folder, keeping
 the raw data unchanged.</p>
-<p>These processed files will be used in the analysis stage of the
-project.</p>
+<p>These processed files will be used in the merge and analysis stages
+of the project. Coasterpedia is saved as a complete cleaned source so
+its park/location field can be inspected and used for candidate matching
+in the merge document.</p>
 <pre class="r"><code>dir.create(
   &quot;../data/processed&quot;,
   recursive = TRUE,
@@ -1220,56 +1097,17 @@ write_csv(
 write_csv(
   coasterpedia_clean,
   &quot;../data/processed/coasterpedia_clean.csv&quot;
-)
-
-write_csv(
-  coasterpedia_operating,
-  &quot;../data/processed/coasterpedia_operating.csv&quot;
-)
-
-write_csv(
-  exact_matches,
-  &quot;../data/processed/exact_coaster_matches.csv&quot;
-)
-
-write_csv(
-  unmatched_coasters,
-  &quot;../data/processed/unmatched_coasters.csv&quot;
-)
-
-write_csv(
-  cleaning_summary,
-  &quot;../data/processed/cleaning_summary.csv&quot;
-)
-
-write_csv(
-  coasterpedia_missing,
-  &quot;../data/processed/coasterpedia_missing_summary.csv&quot;
-)
-
-write_csv(
-  queue_duplicates,
-  &quot;../data/processed/queue_duplicate_keys.csv&quot;
-)
-
-write_csv(
-  captain_duplicates,
-  &quot;../data/processed/captain_duplicate_keys.csv&quot;
-)
-
-cat(&quot;Cleaning complete. Processed files saved.\n&quot;)</code></pre>
-<pre><code>## Cleaning complete. Processed files saved.</code></pre>
+)</code></pre>
 </div>
 <div id="summary-and-limitations" class="section level2">
 <h2>11. Summary and Limitations</h2>
-<p>Our data-cleaning process prepares three independently collected
-datasets for further analysis.</p>
 <p>We standardized coaster and park names, converted numerical
 variables, removed identified duplicates, evaluated missing values, and
 created consistent matching identifiers.</p>
 <p>We also separated roller coasters based on their recorded operating
-statuses and identified observations that could not be automatically
-matched between sources.</p>
+statuses and prepared consistent identifiers for the separate merging
+stage. Coasterpedia’s original park/location fields are retained so they
+can support the later park-specific fuzzy-matching review.</p>
 <p>Several limitations remain. First, source coverage varies across the
 three websites. Second, the data may include historical attractions and
 changing ride names. Third, some roller coasters have multiple tracks

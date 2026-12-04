@@ -13,7 +13,7 @@ knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 
 ## Source 1: [Queue-times.com] (web scraping)
 
-```{r}
+```{r queuetimes}
 
 library(tidyverse)
 library(rvest)
@@ -94,7 +94,7 @@ What one row is: [ Each row is a singular ride in a park ]
 
 ## Source 2: [captaincoaster.com] (web scraping)
 
-```{r}
+```{r captaincoaster}
 
 
 library(rvest)
@@ -192,7 +192,7 @@ What one row is: [ Each row is a singular ride in park]
 
 ## Source 3: Coasterpedia
 
-```{r}
+```{r coasterpedia}
 
 
 library(httr)
@@ -256,7 +256,7 @@ details <- bind_rows(detail_pages)
 What one row is: [ Each row is a singular ride ]
 
 ## Save the raw data
-```{r}
+```{r savedata}
 
 # Queue Times: 
 readr::write_csv(park_rankings,"../data/raw/queue_times_park_rankings.csv")

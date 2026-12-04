@@ -10,16 +10,433 @@ output:
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 ```
 
-## Keys
+## 1. Import the Cleaned Data
 
-Which columns link the sources, and how you made them match.
+```{r import-cleaned-data}
+library(tidyverse)
+library(stringi)
+library(stringdist)
+library(knitr)
 
-## Join
+queue_clean <- read_csv(
+  "../data/processed/queue_times_clean.csv",
+  show_col_types = FALSE
+)
 
-## Check the join
+captain_clean <- read_csv(
+  "../data/processed/captain_coaster_clean.csv",
+  show_col_types = FALSE
+)
 
-Rows before and after each join, and the rows that did not match.
+coasterpedia_clean <- read_csv(
+  "../data/processed/coasterpedia_clean.csv",
+  show_col_types = FALSE
+)
 
-## Save the final dataset
+# Re-create the name-standardization function used during cleaning.
+# Each R Markdown document runs in its own R session.
+clean_name <- function(x) {
+  x |>
+    str_to_lower() |>
+    stri_trans_general("Latin-ASCII") |>
+    str_replace_all("[^a-z0-9]", "")
+}
 
-Write to `../data/processed/`.
+# Check the number of cleaned records available for merging
+tibble(
+  source = c("Queue Times", "Captain Coaster", "Coasterpedia"),
+  rows = c(
+    nrow(queue_clean),
+    nrow(captain_clean),
+    nrow(coasterpedia_clean)
+  )
+) |>
+  kable()
+```
+
+## 2. Exact Queue Times and Captain Coaster Matching
+
+### 2.1 Matching keys
+
+Queue Times and Captain Coaster both contain the standardized `park_key`
+and `ride_key` columns created during cleaning. These keys are used together
+to identify the same coaster at the same park.
+
+The cleaning stage standardized names by converting them to lowercase,
+removing accented characters and punctuation, and removing spaces and other
+special characters.
+
+Before joining, we identify keys that occur more than once in either source.
+Ambiguous keys are excluded from the automatic one-to-one join and retained
+for review.
+
+```{r identify-keys}
+queue_key_counts <- queue_clean |>
+  count(park_key, ride_key, name = "key_count")
+
+captain_key_counts <- captain_clean |>
+  count(park_key, ride_key, name = "key_count")
+
+queue_duplicates <- queue_key_counts |>
+  filter(key_count > 1)
+
+captain_duplicates <- captain_key_counts |>
+  filter(key_count > 1)
+
+queue_unique <- queue_clean |>
+  inner_join(
+    queue_key_counts |>
+      filter(key_count == 1) |>
+      select(park_key, ride_key),
+    by = c("park_key", "ride_key"),
+    relationship = "many-to-one"
+  )
+
+captain_unique <- captain_clean |>
+  inner_join(
+    captain_key_counts |>
+      filter(key_count == 1) |>
+      select(park_key, ride_key),
+    by = c("park_key", "ride_key"),
+    relationship = "many-to-one"
+  )
+
+key_summary <- tibble(
+  source = c("Queue Times", "Captain Coaster"),
+  total_rows = c(nrow(queue_clean), nrow(captain_clean)),
+  unique_key_rows = c(nrow(queue_unique), nrow(captain_unique)),
+  ambiguous_key_groups = c(
+    nrow(queue_duplicates),
+    nrow(captain_duplicates)
+  )
+)
+
+kable(key_summary, caption = "Records available for exact matching")
+```
+
+### 2.2 Join Queue Times and Captain Coaster
+
+We use an inner join on `park_key` and `ride_key`. This keeps only records
+that have an unambiguous matching key in both sources. The join is specified
+as one-to-one to prevent accidental many-to-many matches.
+
+```{r join-data}
+exact_matches <- queue_unique |>
+  inner_join(
+    captain_unique |>
+      select(
+        park_key,
+        ride_key,
+        coaster_score,
+        world_rank,
+        coaster_url
+      ),
+    by = c("park_key", "ride_key"),
+    relationship = "one-to-one"
+  )
+
+# The two-source matched dataset used as the base for the three-source merge.
+# This corresponds to the existing combined dataset in the analysis workflow.
+combined_updated <- exact_matches
+
+cat("Queue Times rows before join:", nrow(queue_unique), "\n")
+cat("Captain Coaster rows before join:", nrow(captain_unique), "\n")
+cat("Rows in two-source matched dataset:", nrow(combined_updated), "\n")
+```
+
+### 2.3 Check the exact join
+
+Anti-joins identify records that did not find a match on the other source.
+Records with duplicate matching keys are reported separately because they
+were excluded before the join.
+
+```{r check-exact-join}
+unmatched_queue <- queue_unique |>
+  anti_join(
+    captain_unique,
+    by = c("park_key", "ride_key")
+  )
+
+unmatched_captain <- captain_unique |>
+  anti_join(
+    queue_unique,
+    by = c("park_key", "ride_key")
+  )
+
+join_summary <- tibble(
+  source = c("Queue Times", "Captain Coaster"),
+  rows_before_join = c(nrow(queue_unique), nrow(captain_unique)),
+  matched_rows = c(nrow(combined_updated), nrow(combined_updated)),
+  unmatched_rows = c(nrow(unmatched_queue), nrow(unmatched_captain))
+)
+
+kable(join_summary, caption = "Rows before and after the exact join")
+
+cat("Ambiguous Queue Times key groups:", nrow(queue_duplicates), "\n")
+cat("Ambiguous Captain Coaster key groups:", nrow(captain_duplicates), "\n")
+cat("Unmatched Queue Times rows:", nrow(unmatched_queue), "\n")
+cat("Unmatched Captain Coaster rows:", nrow(unmatched_captain), "\n")
+cat("Exact matched records:", nrow(combined_updated), "\n")
+cat(
+  "Parks represented by exact matches:",
+  n_distinct(combined_updated$park_key),
+  "\n"
+)
+```
+
+## 3. Prepare Coasterpedia for Fuzzy Matching
+
+### 3.2 Create matching versions of the datasets
+
+Coasterpedia and Captain Coaster are prepared with a shared `park_key`.
+Candidate comparisons are restricted to records from the same standardized
+park.
+
+```{r prepare-coasterpedia-matching}
+coasterpedia_match <- coasterpedia_clean |>
+  transmute(
+    coasterpedia_id = id,
+    coasterpedia_park = as.character(location.park.name),
+    coasterpedia_ride = name,
+    coasterpedia_status = status,
+    coasterpedia_speed = stats.speed.value,
+    coasterpedia_duration = stats.duration.value,
+    park_key = clean_name(coasterpedia_park),
+    coasterpedia_key = clean_name(name)
+  ) |>
+  filter(
+    !is.na(park_key),
+    park_key != "",
+    !is.na(coasterpedia_key),
+    coasterpedia_key != ""
+  ) |>
+  distinct(coasterpedia_id, .keep_all = TRUE)
+
+captain_match <- captain_clean |>
+  transmute(
+    coaster_url,
+    park_name,
+    captain_ride = ride,
+    park_key = clean_name(park_name),
+    captain_key = clean_name(ride)
+  ) |>
+  filter(
+    !is.na(coaster_url),
+    coaster_url %in% combined_updated$coaster_url,
+    !is.na(park_key),
+    park_key != "",
+    !is.na(captain_key),
+    captain_key != ""
+  ) |>
+  distinct(coaster_url, .keep_all = TRUE)
+
+cat("Coasterpedia records prepared for matching:",
+    nrow(coasterpedia_match), "\n")
+cat("Captain Coaster records prepared for matching:",
+    nrow(captain_match), "\n")
+```
+
+## 4. Generate Coasterpedia Fuzzy-Match Suggestions
+
+We compare coaster names only within matching parks, calculate
+Jaro-Winkler similarity, and retain up to the three strongest Coasterpedia
+candidates for each Captain Coaster record.
+
+A similarity score is a suggestion, not confirmation that two records
+represent the same physical attraction. Candidate matches must be reviewed
+manually before they are added to the combined dataset.
+
+```{r generate-coasterpedia-matches}
+coasterpedia_matches <- captain_match |>
+  inner_join(
+    coasterpedia_match,
+    by = "park_key",
+    relationship = "many-to-many"
+  ) |>
+  mutate(
+    similarity = 1 - stringdist(
+      captain_key,
+      coasterpedia_key,
+      method = "jw"
+    )
+  ) |>
+  group_by(coaster_url) |>
+  slice_max(
+    similarity,
+    n = 3,
+    with_ties = FALSE
+  ) |>
+  ungroup() |>
+  arrange(desc(similarity))
+
+
+# Select strength of fuzzy matching
+coasterpedia_strong_matches <- coasterpedia_matches |>
+  filter(similarity >= 0.80) |>
+  arrange(desc(similarity))
+
+kable(
+  head(coasterpedia_strong_matches, 20),
+  caption = "Highest-similarity Coasterpedia match suggestions"
+)
+
+cat(
+  "Coasterpedia candidate pairs:",
+  nrow(coasterpedia_matches), "\n"
+)
+
+cat(
+  "High-similarity pairs:",
+  nrow(coasterpedia_strong_matches), "\n"
+)
+```
+
+Export the high-similarity suggestions for review. The `approved` column
+should be filled with `yes` only when the records have been manually
+confirmed to represent the same coaster.
+
+```{r save-coasterpedia-review-file}
+review_file <- "../data/processed/coasterpedia_matches_to_review.csv"
+
+# Create the review file on the first run, but do not overwrite it on later
+# runs because it may contain manual approval decisions.
+if (!file.exists(review_file)) {
+  write_csv(
+    coasterpedia_strong_matches |>
+      mutate(approved = ""),
+    review_file
+  )
+  cat("Created the Coasterpedia review file. Fill in approved = yes, then knit again.\n")
+} else {
+  cat("Existing Coasterpedia review file preserved.\n")
+}
+```
+
+On the first knit, this file is created with blank approval values. We then went in and entered `Yes` to the park id's that we believed accurately matched.
+
+## 5. Import Verified Matches and Add Coasterpedia
+
+This section expects the manually reviewed file to exist and to contain
+the `approved` column. It keeps the existing Queue Times–Captain Coaster
+matches and adds the Coasterpedia ID, operating status, ride speed, and
+ride duration for approved matches.
+
+```{r import-verified-coasterpedia-matches}
+coasterpedia_approved <- read_csv(
+  "../data/processed/coasterpedia_matches_to_review.csv",
+  show_col_types = FALSE
+) |>
+  filter(
+    str_to_lower(
+      str_trim(as.character(approved))
+    ) == "yes"
+  ) |>
+  select(
+    coaster_url,
+    coasterpedia_id
+  ) |>
+  distinct()
+
+# Prevent one-to-many assignments in either direction.
+stopifnot(
+  !anyDuplicated(coasterpedia_approved$coaster_url),
+  !anyDuplicated(coasterpedia_approved$coasterpedia_id)
+)
+```
+
+```{r create-three-source-dataset}
+combined_three_sources <- combined_updated |>
+  left_join(
+    coasterpedia_approved,
+    by = "coaster_url",
+    relationship = "one-to-one"
+  ) |>
+  left_join(
+    coasterpedia_match |>
+      select(
+        coasterpedia_id,
+        coasterpedia_status,
+        coasterpedia_speed,
+        coasterpedia_duration
+      ),
+    by = "coasterpedia_id",
+    relationship = "many-to-one"
+  )
+
+cat(
+  "Total matched coaster records:",
+  nrow(combined_three_sources), "\n"
+)
+
+cat(
+  "With Coasterpedia metadata:",
+  sum(!is.na(combined_three_sources$coasterpedia_id)), "\n"
+)
+
+cat(
+  "Without an approved Coasterpedia match:",
+  sum(is.na(combined_three_sources$coasterpedia_id)), "\n"
+)
+
+kable(
+  combined_three_sources |>
+    summarise(
+      total_records = n(),
+      with_coasterpedia = sum(!is.na(coasterpedia_id)),
+      without_coasterpedia = sum(is.na(coasterpedia_id))
+    ),
+  caption = "Three-source merge coverage"
+)
+```
+
+The Coasterpedia join is a `left_join()`, so all existing
+Queue Times–Captain Coaster matched records are retained. Coasterpedia
+fields remain missing when no approved match exists. Existing wait times,
+scores, and rankings are not replaced.
+
+## 6. Save the Merged Data
+
+```{r save-merged-data}
+
+write_csv(
+  combined_updated,
+  "../data/processed/queue_captain_merged.csv"
+)
+
+write_csv(
+  combined_three_sources,
+  "../data/processed/combined_three_sources.csv"
+)
+
+write_csv(
+  unmatched_queue,
+  "../data/processed/unmatched_queue_times.csv"
+)
+
+write_csv(
+  unmatched_captain,
+  "../data/processed/unmatched_captain_coaster.csv"
+)
+
+```
+
+## 7. Summary and Matching Limitations
+
+The Queue Times and Captain Coaster datasets are joined using exact
+standardized park-and-coaster keys. Keys that are repeated within either
+source are excluded from the automatic join to avoid ambiguous
+many-to-many matches.
+
+Coasterpedia is incorporated through a separate, park-specific fuzzy
+matching process using the verified `location.park.name` field.
+Jaro-Winkler similarity is used to generate up to three candidate matches
+per Captain Coaster coaster. Approved matches add Coasterpedia's operating
+status, ride speed (`stats.speed.value`), and ride duration
+(`stats.duration.value`).
+Similarity scores help prioritize manual review but do not establish that
+two records are the same attraction.
+
+Only manually approved matches are added to the three-source dataset.
+The process preserves the existing two-source dataset and its scores and
+wait times. Coasterpedia status remains missing for records without an
+approved match, rather than being inferred.
