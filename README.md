@@ -1,4 +1,4 @@
-# [Ranking Amusement Park Rides]
+# Ranking Amusement Park Rides
 
 ISA 401 Final Project, Fall 2026, Team 13, Section A
 
