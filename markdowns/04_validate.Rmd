@@ -378,45 +378,7 @@ This identifies how much of our final merged dataset contains complete informati
 
 It does not represent coverage of every roller coaster in the world.
 
-## 10. Validate Operating Status
-
-Coasterpedia supplies an operating-status variable for matched attractions.
-
-We examine the distribution of statuses and distinguish operating, inactive, and missing values.
-
-We do not classify a missing status as operating.
-
-```{r operating-status}
-
-operating_summary <- merged_data |>
-  mutate(
-    status_group = case_when(
-      is.na(coasterpedia_status) ~ "Unknown",
-      coasterpedia_status == "operating" ~ "Operating",
-      TRUE ~ "Other recorded status"
-    )
-  ) |>
-  count(status_group, sort = TRUE) |>
-  mutate(
-    percentage = round(
-      100 * n / sum(n),
-      2
-    )
-  )
-
-kable(operating_summary)
-
-# Examine the original status categories
-merged_data |>
-  count(coasterpedia_status, sort = TRUE) |>
-  kable()
-```
-
-This distinction matters because historical and inactive coasters should not necessarily contribute to a recommendation for a current park visit.
-
-Operating status is a source-reported classification, not confirmation of live availability.
-
-## 11. Validate Coaster Speed and Duration
+## 10. Validate Coaster Speed and Duration
 
 Coasterpedia provides ride speed and duration for some manually matched coasters.
 
@@ -478,190 +440,11 @@ Before comparing speed or duration across coasters, the group must also verify t
 
 Numerical validation alone does not establish that all measurements are directly comparable.
 
-## 12. Calculate Park-Level Matching Coverage
-
-Our project compares amusement parks, so we must evaluate whether each park has sufficient coaster data to support a meaningful ranking.
-
-We use Captain Coaster's cleaned coaster collection as the denominator and the merged coaster records as the matched count.
-
-```{r park-coverage}
-
-park_inventory <- captain_clean |>
-  filter(
-    !is.na(coaster_url),
-    !is.na(park_key)
-  ) |>
-  group_by(park_key) |>
-  summarise(
-    park_name = first(park_name),
-    total_ranked_coasters = n_distinct(coaster_url),
-    .groups = "drop"
-  )
-
-matched_inventory <- merged_data |>
-  group_by(park_key) |>
-  summarise(
-    matched_coasters = n_distinct(coaster_url),
-
-    with_coasterpedia = n_distinct(
-      coaster_url[!is.na(coasterpedia_id)]
-    ),
-
-    .groups = "drop"
-  )
-
-park_coverage <- park_inventory |>
-  left_join(
-    matched_inventory,
-    by = "park_key"
-  ) |>
-  mutate(
-    matched_coasters = replace_na(
-      matched_coasters, 0L
-    ),
-
-    with_coasterpedia = replace_na(
-      with_coasterpedia, 0L
-    ),
-
-    coverage_pct = round(
-      100 * matched_coasters /
-        total_ranked_coasters,
-      2
-    ),
-
-    eligible = (
-      matched_coasters >= 3 &
-      coverage_pct >= 50
-    )
-  ) |>
-  arrange(desc(coverage_pct))
-
-kable(
-  head(park_coverage, 20),
-  caption = "Park-Level Data Coverage"
-)
-```
-
-Our preliminary eligibility rule requires at least three matched coasters and at least 50% coverage of the park's Captain Coaster records.
-
-These thresholds support consistency but do not guarantee that the underlying park inventory is complete or limited to currently operating rides.
-
-## 13. Review Park Eligibility
-
-We separate parks that satisfy our coverage requirements from those requiring more data.
-
-```{r eligibility-summary}
-
-eligibility_summary <- park_coverage |>
-  summarise(
-    total_parks = n(),
-
-    eligible_parks = sum(eligible),
-
-    parks_needing_more_data = sum(!eligible),
-
-    parks_with_no_matches = sum(
-      matched_coasters == 0
-    )
-  )
-
-kable(eligibility_summary)
-
-parks_needing_more_data <- park_coverage |>
-  filter(!eligible)
-```
-
-Parks that fail the coverage requirements are not necessarily poor amusement parks. They simply lack sufficient matched data under our criteria.
-
-## 14. Create the Validation Summary
-
-We combine the most important validation checks into one table.
-
-A zero count indicates that a particular structural or numerical issue was not detected.
-
-Missing source coverage is reported separately because it is a limitation rather than necessarily an error.
-
-```{r validation-summary}
-
-validation_summary <- tibble(
-  check = c(
-    "Duplicate coaster URLs",
-    "Duplicate Coasterpedia assignments",
-    "Unknown Coasterpedia IDs",
-    "Negative wait times",
-    "Invalid coaster scores",
-    "Invalid world rankings",
-    "Negative speed values",
-    "Negative duration values"
-  ),
-
-  issues = c(
-    nrow(duplicate_urls),
-    nrow(coasterpedia_conflicts),
-    nrow(unknown_coasterpedia_ids),
-
-    sum(
-      merged_data$avg_wait_mins < 0,
-      na.rm = TRUE
-    ),
-
-    sum(
-      merged_data$coaster_score < 0 |
-      merged_data$coaster_score > 100,
-      na.rm = TRUE
-    ),
-
-    sum(
-      merged_data$world_rank < 1,
-      na.rm = TRUE
-    ),
-
-    sum(
-      merged_data$coasterpedia_speed_num < 0,
-      na.rm = TRUE
-    ),
-
-    sum(
-      merged_data$coasterpedia_duration_num < 0,
-      na.rm = TRUE
-    )
-  )
-) |>
-  mutate(
-    status = if_else(
-      issues == 0,
-      "PASS",
-      "REVIEW REQUIRED"
-    )
-  )
-
-kable(
-  validation_summary,
-  caption = "Final Data Validation Results"
-)
-```
-
-## 15. Save Validation Outputs
+## 11. Save Validation Outputs
 
 We save the validation results so they can be reviewed and used in subsequent analysis.
 
 ```{r save-validation}
-
-write_csv(
-  validation_summary,
-  "../data/processed/validation_summary.csv"
-)
-
-write_csv(
-  park_coverage,
-  "../data/processed/park_coverage.csv"
-)
-
-write_csv(
-  parks_needing_more_data,
-  "../data/processed/parks_needing_more_data.csv"
-)
 
 write_csv(
   duplicate_urls,
@@ -676,15 +459,13 @@ write_csv(
 cat("Validation reports saved successfully.\n")
 ```
 
-## 16. Conclusion and Limitations
+## 12. Conclusion and Limitations
 
-Our validation process examined the merged roller coaster dataset for duplicate records, invalid numerical measurements, incomplete matching coverage, and operating-status limitations.
+Our validation process examined the merged roller coaster dataset for duplicate records, and invalid numerical measurements.
 
 The validation checks help identify whether the data is sufficiently reliable for further analysis and which observations may require additional review.
 
 A successful validation check does not guarantee that every coaster is represented correctly. In particular, manually approved fuzzy matches
 may still contain errors, and historical wait times may reflect different time periods.
 
-Furthermore, the technical measurements obtained from Coasterpedia require consistent units before they can be meaningfully compared.
-
-Our final amusement park rankings should therefore be interpreted alongside the coverage statistics and limitations identified in this document.
+Our final amusement park rankings should therefore be interpreted alongside the limitations identified in this document.
