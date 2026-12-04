@@ -128,7 +128,9 @@ We identified duplicate records during cleaning and checked for repeated coaster
 
 Not every roller coaster appeared in all three datasets. Different websites also sometimes use different names for the same attraction.
 
-We initially matched Queue Times and Captain Coaster using standardized park and ride names. We then used Jaro-Winkler fuzzy matching to identify potential Coasterpedia matches within the same parks. Matches were manually reviewed before being included in the final dataset.
+We initially matched Queue Times and Captain Coaster using standardized park and ride names. We then used Jaro-Winkler fuzzy matching to identify potential Coasterpedia matches within the same parks. Matches were manually reviewed before being included in the final dataset. 
+
+Some of the top ranked rides did not match namewise between datasets so we had to manually match them within the CSV. 
 
 4. Missing technical information
 
@@ -176,14 +178,10 @@ Although our group manually reviewed potential matches, similarly named attracti
 
 6. Changing operating conditions
 
-Operating statuses can change over time. A coaster classified as operating may still be temporarily closed for maintenance, weather, or other reasons.
+Operating statuses can change over time due to temporary closing for maintenance, weather, or other reasons. We did not include this into the scope of our project.
 
 7. Financial costs are not fully included
 
-Although our project examines which rides provide the greatest experience relative to waiting time and ride duration, it does not fully account for admission prices, travel costs, hotels, or other expenses associated with visiting an amusement park.
-
-8. Differences in ride duration and speed
-
-Technical information may have missing or inconsistent measurement units. Units must be confirmed before directly comparing technical characteristics across rides.
+Although our project examines which rides provide the greatest experience relative to waiting time and ride duration, it does not account for admission prices, travel costs, hotels, or other expenses associated with visiting an amusement park.
 
 Overall, these limitations should be considered when interpreting our findings. Our project helps identify potentially valuable roller coaster experiences, but it cannot guarantee the experience a visitor will have on a particular day.
