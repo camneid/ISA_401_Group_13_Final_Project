@@ -272,7 +272,7 @@ coasterpedia_matches <- captain_match |>
 
 # Select strength of fuzzy matching
 coasterpedia_strong_matches <- coasterpedia_matches |>
-  filter(similarity >= 0.80) |>
+  filter(similarity >= 0.90) |>
   arrange(desc(similarity))
 
 kable(

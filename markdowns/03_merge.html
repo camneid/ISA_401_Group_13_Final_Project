@@ -799,7 +799,7 @@ reviewed manually before they are added to the combined dataset.</p>
 
 # Select strength of fuzzy matching
 coasterpedia_strong_matches &lt;- coasterpedia_matches |&gt;
-  filter(similarity &gt;= 0.80) |&gt;
+  filter(similarity &gt;= 0.90) |&gt;
   arrange(desc(similarity))
 
 kable(
@@ -1152,7 +1152,7 @@ kable(
   &quot;High-similarity pairs:&quot;,
   nrow(coasterpedia_strong_matches), &quot;\n&quot;
 )</code></pre>
-<pre><code>## High-similarity pairs: 426</code></pre>
+<pre><code>## High-similarity pairs: 413</code></pre>
 <p>Export the high-similarity suggestions for review. The
 <code>approved</code> column should be filled with <code>yes</code> only
 when the records have been manually confirmed to represent the same
@@ -1171,7 +1171,7 @@ if (!file.exists(review_file)) {
 } else {
   cat(&quot;Existing Coasterpedia review file preserved.\n&quot;)
 }</code></pre>
-<pre><code>## Created the Coasterpedia review file. Fill in approved = yes, then knit again.</code></pre>
+<pre><code>## Existing Coasterpedia review file preserved.</code></pre>
 <p>On the first knit, this file is created with blank approval values.
 We then went in and entered <code>Yes</code> to the park id’s that we
 believed accurately matched.</p>
@@ -1229,12 +1229,12 @@ cat(
   &quot;With Coasterpedia metadata:&quot;,
   sum(!is.na(combined_three_sources$coasterpedia_id)), &quot;\n&quot;
 )</code></pre>
-<pre><code>## With Coasterpedia metadata: 0</code></pre>
+<pre><code>## With Coasterpedia metadata: 412</code></pre>
 <pre class="r"><code>cat(
   &quot;Without an approved Coasterpedia match:&quot;,
   sum(is.na(combined_three_sources$coasterpedia_id)), &quot;\n&quot;
 )</code></pre>
-<pre><code>## Without an approved Coasterpedia match: 443</code></pre>
+<pre><code>## Without an approved Coasterpedia match: 31</code></pre>
 <pre class="r"><code>kable(
   combined_three_sources |&gt;
     summarise(
@@ -1256,8 +1256,8 @@ cat(
 <tbody>
 <tr class="odd">
 <td align="right">443</td>
-<td align="right">0</td>
-<td align="right">443</td>
+<td align="right">412</td>
+<td align="right">31</td>
 </tr>
 </tbody>
 </table>
