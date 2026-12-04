@@ -7,7 +7,7 @@ ISA 401 Final Project, Fall 2026, Team 13, Section A
 | Item | Link |
 |---|---|
 | Dashboard (Tableau Public or Power BI) | [link] |
-| Recorded technical presentation (YouTube, unlisted) | [link] |
+| Recorded technical presentation (YouTube, unlisted) | https://youtu.be/kzAEa9H2MFA |
 | This repository | https://github.com/camneid/ISA_401_Group_13_Final_Project |
 
 ## Team
