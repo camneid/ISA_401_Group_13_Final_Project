@@ -16,7 +16,7 @@ ISA 401 Final Project, Fall 2026, Team 13, Section A
 |---|---|---|
 | Carson Porter |  Worked on the dataset captain coaster and was able to make the initial rankings list. Although we all worked on each RMD, I primarily focused on the Clean and Validation RMD. I also helped with the graphs, making of the storyboard and the ReadMe.md | https://cporter229.github.io/portfolio/ | 
 | Cameron Neidrich |  I scraped the information for the Queuetimes source in 01_acquire.Rmd, I primarily focused on the 03_Merge.Rmd, making sure the final data set was ready for visualizations, and helped with the visualizations themselves.  | https://camneid.github.io/portfolio/ |
-| Charlie Krzyminski | [ ] | [ ] |
+| Charlie Krzyminski | Focused on obtaining the third source by API access. I also focused on creating the graphs and creating the storyboard. I made sure each graph was interesting and included all of the columns. |  https://charliek0524.github.io/portfolio/  |
 
 ## The Question
 
@@ -70,8 +70,8 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 ## The Final Dataset
 
 - File: [data/processed/combined_three_sources.csv](data/processed/combined_three_sources.csv) 
-- One row is: [ One roller coaster matched between Queue Times and Captain Coaster, with available Coasterpedia information added through manually approved matches. ]
-- Rows and columns: [ 453 rows and 14 columns. ]
+- One row is: One roller coaster matched between Queue Times and Captain Coaster, with available Coasterpedia information added through manually approved matches. 
+- Rows and columns:  453 rows and 14 columns. 
 
 | Column | Type | Description | Source |
 |---|---|---|---|
