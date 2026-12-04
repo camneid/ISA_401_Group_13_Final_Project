@@ -3,8 +3,11 @@
 ISA 401 Final Project, Fall 2026, Team 13, Section A
 
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 ## Submission
 
@@ -13,15 +16,20 @@ ISA 401 Final Project, Fall 2026, Team 13, Section A
 | Dashboard (Tableau Public or Power BI) | [link] |
 | Recorded technical presentation (YouTube, unlisted) | [link] |
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 | This repository | https://github.com/camneid/ISA_401_Group_13_Final_Project |
 =======
 | This repository |  |
+>>>>>>> Stashed changes
+=======
+| This repository | [https://github.com/camneid/ISA_401_Group_13_Final_Project] |
 >>>>>>> Stashed changes
 
 ## Team
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 | Carson Porter |  Worked on the dataset captain coaster and was able to make the initial rankings list. Although we all worked on each RMD, I primarily focused on the Clean and Validation RMD. I also helped with the graphs, making of the storyboard and the ReadMe.md | https://cporter229.github.io/portfolio/ | 
 | Cameron Neidrich |  I scraped the information for the Queuetimes source in 01_acquire.Rmd, I primarily focused on the 03_Merge.Rmd, making sure the final data set was ready for visualizations, and helped with the visualizations themselves.  | https://camneid.github.io/portfolio/  |
@@ -30,6 +38,16 @@ ISA 401 Final Project, Fall 2026, Team 13, Section A
 | Carson Porter | Worked on the dataset captain coaster and was able to make the initial rankings list. Although we all worked on each RMD, I primarily focused on the Clean and Validation RMD. I also helped with the graphs, making of the storyboard and the ReadMe.md | https://cporter229.github.io/portfolio/ |
 | Cameron Neidrich |   |   |
 | Charlie Krzyminski |   |   |
+>>>>>>> Stashed changes
+=======
+| Carson Porter | [for example: the API pulls and the merge] | [https://USERNAME.github.io/portfolio/#...] |
+<<<<<<< HEAD
+| Cameron Neidrich | [ ] | [ ] |
+| Charlie Krzyminski | [ ] | |
+=======
+| Cameron Neidrich | [ I scraped the information for the Queuetimes source in 01_acquire.Rmd, I primarily focused on the 03_Merge.Rmd, making sure the final data set was ready for visualizations, and helped with the visualizations themselves. ] | [https://camneid.github.io/portfolio/ ] |
+| Charlie Krzyminski | [ ] | [ ] |
+>>>>>>> 4a353a288781fc08e830ff9b016e12b9227a0e65
 >>>>>>> Stashed changes
 
 Each member adds this project to their own portfolio site, in their own words, with a link
