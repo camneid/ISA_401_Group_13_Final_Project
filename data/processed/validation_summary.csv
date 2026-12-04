@@ -1,9 +1,0 @@
-check,issues,status
-Duplicate coaster URLs,0,PASS
-Duplicate Coasterpedia assignments,0,PASS
-Unknown Coasterpedia IDs,0,PASS
-Negative wait times,0,PASS
-Invalid coaster scores,0,PASS
-Invalid world rankings,0,PASS
-Negative speed values,0,PASS
-Negative duration values,0,PASS
