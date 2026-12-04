@@ -1,0 +1,615 @@
+park_key,park_name,total_ranked_coasters,matched_coasters,with_coasterpedia,coverage_pct,eligible
+disneycaliforniaadventure,Disney California Adventure,2,2,0,100,FALSE
+ferrariland,Ferrari Land,1,1,1,100,FALSE
+gentingskyworlds,Genting SkyWorlds,2,2,2,100,FALSE
+tokyodisneysea,Tokyo DisneySea,2,2,2,100,FALSE
+everland,Everland,3,2,2,66.67,FALSE
+shanghaidisneyland,Shanghai Disneyland,3,2,2,66.67,FALSE
+tokyodisneyland,Tokyo Disneyland,3,2,2,66.67,FALSE
+oceanpark,Ocean Park,4,2,2,50,FALSE
+sixflagsgreatadventure,Six Flags Great Adventure,20,9,9,45,FALSE
+hersheypark,Hersheypark,16,7,7,43.75,FALSE
+disneyland,Disneyland,5,2,0,40,FALSE
+legolandflorida,Legoland Florida,5,2,2,40,FALSE
+legolandbillund,Legoland Billund,6,2,2,33.33,FALSE
+legolandcalifornia,Legoland California,3,1,1,33.33,FALSE
+lepal,Le Pal,6,2,2,33.33,FALSE
+efteling,Efteling,11,2,2,18.18,FALSE
+plopsalanddeutschland,Plopsaland Deutschland,6,1,1,16.67,FALSE
+fujiqhighland,Fuji-Q Highland,9,1,1,11.11,FALSE
+abiedanter,Abie Danter,1,0,0,0,FALSE
+adventurecityanaheim,Adventure City Anaheim,1,0,0,0,FALSE
+adventurecoastsouthport,Adventure Coast Southport,4,0,0,0,FALSE
+adventuredome,Adventuredome,2,0,0,0,FALSE
+adventureislandsouthendonsea,Adventure Island Southend On Sea,4,0,0,0,FALSE
+adventureland,Adventureland,3,0,0,0,FALSE
+adventurelandiowa,Adventureland Iowa,8,0,0,0,FALSE
+adventurelandlongisland,Adventureland Long Island,2,0,0,0,FALSE
+adventureparkusa,Adventure Park USA,2,0,0,0,FALSE
+adventureworld,Adventure World,1,0,0,0,FALSE
+akturpark,Aktur Park,1,0,0,0,FALSE
+alabamaadventure,Alabama Adventure,3,0,0,0,FALSE
+allwetterrodelbahnweissenfels,Allwetterrodelbahn Weißenfels,1,0,0,0,FALSE
+alpedhuez,Alpe d'Huez,1,0,0,0,FALSE
+alpincenterbottrop,Alpincenter Bottrop,1,0,0,0,FALSE
+alpineslideatmagicmountain,Alpine Slide at Magic Mountain,1,0,0,0,FALSE
+alpseebergwelt,Alpsee Bergwelt,1,0,0,0,FALSE
+alpspitzbahnnesselwang,Alpspitzbahn Nesselwang,1,0,0,0,FALSE
+altmuhlbob,AltmühlBOB,2,0,0,0,FALSE
+amigoland,Amigoland,1,0,0,0,FALSE
+amsterdamdungeon,Amsterdam Dungeon,1,0,0,0,FALSE
+anakeesta,Anakeesta,2,0,0,0,FALSE
+angemichel,Ange Michel,2,0,0,0,FALSE
+antibesland,Antibesland,1,0,0,0,FALSE
+aquashowfamilypark,Aquashow Family Park,2,0,0,0,FALSE
+arnoldspark,Arnolds Park,2,0,0,0,FALSE
+attractieparkslagharen,Attractiepark Slagharen,3,0,0,0,FALSE
+aztlanparqueurbano,Aztlán Parque Urbano,3,0,0,0,FALSE
+azurpark,Azur Park,2,0,0,0,FALSE
+babylonparklondon,Babylon Park London,1,0,0,0,FALSE
+bagatelle,Bagatelle,4,0,0,0,FALSE
+bakken,Bakken,5,0,0,0,FALSE
+balatonibobszabadidopark,Balatonibob Szabadidőpark,2,0,0,0,FALSE
+banulsatraccionessl,Bañuls Atracciones S. L.,1,0,0,0,FALSE
+bardonecchiaalpinecoaster,Bardonecchia Alpine Coaster,1,0,0,0,FALSE
+barryislandpleasurepark,Barry Island Pleasure Park,1,0,0,0,FALSE
+baseregionaledeloisirsdetampes,Base Régionale de Loisirs d'Étampes,1,0,0,0,FALSE
+baybeachamusementpark,Bay Beach Amusement Park,1,0,0,0,FALSE
+bayernpark,Bayern-Park,3,0,0,0,FALSE
+beechbend,Beech Bend,2,0,0,0,FALSE
+beijingshijingshanamusementpark,Beijing Shijingshan Amusement Park,1,0,0,0,FALSE
+belantis,Belantis,3,0,0,0,FALSE
+belmontpark,Belmont Park,1,0,0,0,FALSE
+benyland,Benyland,3,0,0,0,FALSE
+berjayatimessquarethemepark,Berjaya Times Square Theme Park,1,0,0,0,FALSE
+bigsheep,Big Sheep,1,0,0,0,FALSE
+billybirdhemelrijk,BillyBird Hemelrijk,1,0,0,0,FALSE
+blombergbahn,Blombergbahn,1,0,0,0,FALSE
+blvdworld,BLVD World,2,0,0,0,FALSE
+bobbahndonnstetten,Bobbahn Donnstetten,1,0,0,0,FALSE
+bobovkalipno,Bobovka Lipno,1,0,0,0,FALSE
+bobovkaumlyna,Bobovka u mlýna,1,0,0,0,FALSE
+bommelwereld,Bommelwereld,1,0,0,0,FALSE
+bonbonland,BonBon-Land,3,0,0,0,FALSE
+bonneau,Bonneau,1,0,0,0,FALSE
+boomers,Boomers!,1,0,0,0,FALSE
+bossi,Bossi,1,0,0,0,FALSE
+bostancilunapark,Bostanci Luna Park,1,0,0,0,FALSE
+bottonspleasurebeach,Botton's Pleasure Beach,1,0,0,0,FALSE
+boudewijnseapark,Boudewijn Seapark,1,0,0,0,FALSE
+bradlaurier,Brad Laurier,1,0,0,0,FALSE
+bransonmountainadventurepark,Branson Mountain Adventure Park,1,0,0,0,FALSE
+bransonsawmill,Branson Sawmill,1,0,0,0,FALSE
+brazilianparkwashuzanhighland,Brazilian Park Washuzan Highland,3,0,0,0,FALSE
+breanthemepark,Brean Theme Park,3,0,0,0,FALSE
+brightonpalacepier,Brighton Palace Pier,2,0,0,0,FALSE
+brockencoaster,Brocken Coaster,1,0,0,0,FALSE
+buffalobillsresortcasino,Buffalo Bill's Resort & Casino,1,0,0,0,FALSE
+camdenpark,Camden Park,1,0,0,0,FALSE
+camelbackmountainadventures,Camelback Mountain Adventures,1,0,0,0,FALSE
+camelotthemepark,Camelot Theme Park,1,0,0,0,FALSE
+campfimfotexashillcountry,Camp Fimfo Texas Hill Country,1,0,0,0,FALSE
+canobielakepark,Canobie Lake Park,3,0,0,0,FALSE
+capdecouverte,Cap Découverte,1,0,0,0,FALSE
+carlopicci,Carlo Picci,1,0,0,0,FALSE
+casinopier,Casino Pier,2,0,0,0,FALSE
+castlepark,Castle Park,2,0,0,0,FALSE
+castlesncoasters,Castles n' Coasters,1,0,0,0,FALSE
+cavallinomatto,Cavallino Matto,4,0,0,0,FALSE
+centuryparkshanghai,Century Park Shanghai,1,0,0,0,FALSE
+chauveau,Chauveau,1,0,0,0,FALSE
+chiemgaucoaster,Chiemgau Coaster,1,0,0,0,FALSE
+childrensgrandpark,Children's Grand Park,1,0,0,0,FALSE
+chimelongoceankingdom,Chimelong Ocean Kingdom,4,0,0,0,FALSE
+chimelongparadise,Chimelong Paradise,7,0,0,0,FALSE
+chinadinosaurspark,China Dinosaurs Park,3,0,0,0,FALSE
+churpfalzpark,Churpfalzpark,2,0,0,0,FALSE
+cigoland,Cigoland,1,0,0,0,FALSE
+cinecittaworld,CineCittà World,3,0,0,0,FALSE
+cjbarrymoresfamilyentertainmentcenter,CJ Barrymore's Family Entertainment Center,1,0,0,0,FALSE
+clactonpier,Clacton Pier,2,0,0,0,FALSE
+clarencepier,Clarence Pier,2,0,0,0,FALSE
+clarkkiener,Clark Kiener,1,0,0,0,FALSE
+clecygliss,Clécy Gliss,1,0,0,0,FALSE
+cliffsamusementpark,Cliff's Amusement Park,2,0,0,0,FALSE
+cobacparc,Cobac Parc,1,0,0,0,FALSE
+colinbuwalda,Colin Buwalda,4,0,0,0,FALSE
+colourfulyunnanparadise,Colourful Yunnan Paradise,2,0,0,0,FALSE
+columbuszooandaquarium,Columbus Zoo and Aquarium,2,0,0,0,FALSE
+comotown,Como Town,1,0,0,0,FALSE
+coneyislandcincinnati,Coney Island Cincinnati,1,0,0,0,FALSE
+conneautlakepark,Conneaut Lake Park,1,0,0,0,FALSE
+connyland,Conny-Land,2,0,0,0,FALSE
+cotaland,Cotaland,3,0,0,0,FALSE
+cracoweye,Cracow Eye,1,0,0,0,FALSE
+crealyadventurepark,Crealy Adventure Park,2,0,0,0,FALSE
+damsenpark,Dam Sen Park,1,0,0,0,FALSE
+degousee,Degousée,1,0,0,0,FALSE
+delgrossossamusementpark,DelGrossos's Amusement Park,1,0,0,0,FALSE
+dennlysparc,Dennlys Parc,2,0,0,0,FALSE
+denoswonderwheelamusementpark,Deno's Wonder Wheel Amusement Park,1,0,0,0,FALSE
+devalkenier,De Valkenier,1,0,0,0,FALSE
+dewaarbeek,De Waarbeek,1,0,0,0,FALSE
+didiland,Didi'Land,2,0,0,0,FALSE
+dippiedoeattractiepark,DippieDoe Attractiepark,1,0,0,0,FALSE
+discoveryland,Discoveryland,2,0,0,0,FALSE
+discoveryworld,Discovery World,2,0,0,0,FALSE
+disneylandparisdisneyadventureworld,Disneyland Paris - Disney Adventure World,3,0,0,0,FALSE
+disneylandparisdisneylandpark,Disneyland Paris - Disneyland Park,3,0,0,0,FALSE
+dixielandin,Dixie Landin',2,0,0,0,FALSE
+domainedesplanards,Domaine des Planards,1,0,0,0,FALSE
+draytonmanor,Drayton Manor,6,0,0,0,FALSE
+dreamlandmargate,Dreamland Margate,3,0,0,0,FALSE
+dreamworld,Dreamworld,9,0,0,0,FALSE
+drievlietfamilypark,Drievliet Family Park,4,0,0,0,FALSE
+drodelbahnstenglmar,D'Rodelbahn St. Englmar,2,0,0,0,FALSE
+dubaihillsmall,Dubai Hills Mall,1,0,0,0,FALSE
+duinrell,Duinrell,4,0,0,0,FALSE
+dutchwonderland,Dutch Wonderland,2,0,0,0,FALSE
+eberhardgobel,Eberhard & Göbel,1,0,0,0,FALSE
+edathemepark,E-DA Theme Park,4,0,0,0,FALSE
+edelwies,Edelwies,2,0,0,0,FALSE
+eifelpark,Eifelpark,2,0,0,0,FALSE
+elitchgardens,Elitch Gardens,6,0,0,0,FALSE
+emeraldpark,Emerald Park,5,0,0,0,FALSE
+enakyowonderland,Enakyo Wonderland,3,0,0,0,FALSE
+enchantedforest,Enchanted Forest,2,0,0,0,FALSE
+energylandia,Energylandia,14,0,0,0,FALSE
+erlebnisarenaruhla,Erlebnis-Arena-Ruhla,1,0,0,0,FALSE
+erlebnisbergsternrodt,Erlebnisberg Sternrodt,1,0,0,0,FALSE
+erlebnisbocksberg,ErlebnisBocksBerg,1,0,0,0,FALSE
+erlebnisfelsenpottenstein,Erlebnisfelsen Pottenstein,2,0,0,0,FALSE
+erlebnisparkschlossthurn,Erlebnispark Schloss Thurn,1,0,0,0,FALSE
+erlebnisparktripsdrill,Erlebnispark Tripsdrill,6,0,0,0,FALSE
+erlebnisparkvoglsam,Erlebnispark Voglsam,1,0,0,0,FALSE
+erlebnisrittisberg,Erlebnis Rittisberg,1,0,0,0,FALSE
+erlebnisweltseilbahnenthale,Erlebniswelt Seilbahnen Thale,3,0,0,0,FALSE
+erseparkuetze,Erse Park Uetze,1,0,0,0,FALSE
+espacesanbernardo,Espace San Bernardo,1,0,0,0,FALSE
+etnaland,Etnaland,3,0,0,0,FALSE
+europarkmilanoidroscalo,EuroPark Milano Idroscalo,5,0,0,0,FALSE
+eworld,E-World,3,0,0,0,FALSE
+fabrikusworld,Fabrikus World,5,0,0,0,FALSE
+familiebruch,Familie Bruch,1,0,0,0,FALSE
+familykingdomamusementpark,Family Kingdom Amusement Park,2,0,0,0,FALSE
+familypark,Familypark,2,0,0,0,FALSE
+familyparkmonts,Family Park Monts,1,0,0,0,FALSE
+fantaparkgloriousorientningbo,Fanta Park Glorious Orient Ningbo,2,0,0,0,FALSE
+fantasiana,Fantasiana,3,0,0,0,FALSE
+fantasyislandingoldmells,Fantasy Island Ingoldmells,7,0,0,0,FALSE
+fantawildadventurezhuzhou,Fantawild Adventure Zhuzhou,2,0,0,0,FALSE
+fantawildasianlegend,Fantawild Asian Legend,2,0,0,0,FALSE
+fantawilddreamlandwuhu,Fantawild Dreamland Wuhu,1,0,0,0,FALSE
+fantawilddreamlandzhengzhou,Fantawild Dreamland Zhengzhou,2,0,0,0,FALSE
+fantawilddreamlandzhuzhou,Fantawild Dreamland Zhuzhou,1,0,0,0,FALSE
+fantawildland,Fantawild Land,1,0,0,0,FALSE
+ferienzentrumschlossdankern,Ferienzentrum Schloss Dankern,1,0,0,0,FALSE
+ferrariworldabudhabi,Ferrari World Abu Dhabi,7,0,0,0,FALSE
+festyland,Festyland,3,0,0,0,FALSE
+fiabilandia,Fiabilandia,1,0,0,0,FALSE
+flambardsvillagethemepark,Flambards Village Theme Park,1,0,0,0,FALSE
+flumserberg,Flumserberg,1,0,0,0,FALSE
+formosanaboriginalculturevillage,Formosan Aboriginal Culture Village,3,0,0,0,FALSE
+fortfunabenteuerland,Fort Fun Abenteuerland,4,0,0,0,FALSE
+fraispertuiscity,Fraispertuis-City,4,0,0,0,FALSE
+fratellireccanello,Fratelli Reccanello,1,0,0,0,FALSE
+freizeitlandgeiselwind,Freizeit-Land Geiselwind,7,0,0,0,FALSE
+freizeitparkfamilienland,Freizeitpark Familienland,1,0,0,0,FALSE
+freizeitparkmontekaolino,Freizeitpark Monte Kaolino,1,0,0,0,FALSE
+freizeitparkplohn,Freizeitpark Plohn,6,0,0,0,FALSE
+freizeitparkruhpolding,Freizeitpark Ruhpolding,1,0,0,0,FALSE
+freizeitparktraumland,Freizeitpark Traumland,1,0,0,0,FALSE
+freizeitseetriolago,Freizeitsee Triolago,1,0,0,0,FALSE
+fteahrend,FTE Ahrend,1,0,0,0,FALSE
+funlandamusementparkhaylingisland,Funland Amusement Park Hayling Island,1,0,0,0,FALSE
+funlandthemepark,Funland Theme Park,2,0,0,0,FALSE
+funlandtowyn,Fun Land Towyn,1,0,0,0,FALSE
+funspotamericaatlanta,Fun Spot America Atlanta,2,0,0,0,FALSE
+funspotamericakissimmee,Fun Spot America Kissimmee,3,0,0,0,FALSE
+funspotamericaorlando,Fun Spot America Orlando,2,0,0,0,FALSE
+funtownsplashtownusa,Funtown Splashtown USA,2,0,0,0,FALSE
+furuvik,Furuvik,2,0,0,0,FALSE
+futuroscope,Futuroscope,2,0,0,0,FALSE
+galaxyland,Galaxyland,3,0,0,0,FALSE
+galvestonislandhistoricpleasurepier,Galveston Island Historic Pleasure Pier,1,0,0,0,FALSE
+geaugalake,Geauga Lake,10,0,0,0,FALSE
+gebruderboos,Gebrüder Boos,1,0,0,0,FALSE
+georgiamountaincoaster,Georgia Mountain Coaster,1,0,0,0,FALSE
+gilroygardensfamilythemepark,Gilroy Gardens Family Theme Park,1,0,0,0,FALSE
+ginopaillet,Gino Paillet,1,0,0,0,FALSE
+ginoventrice,Gino Ventrice,1,0,0,0,FALSE
+glenwoodcavernsadventurepark,Glenwood Caverns Adventure Park,3,0,0,0,FALSE
+globalvillage,Global Village,1,0,0,0,FALSE
+goatsontheroofofthesmokies,Goats on the Roof of the Smokies,1,0,0,0,FALSE
+goldreefcity,Gold Reef City,3,0,0,0,FALSE
+golm,Golm,1,0,0,0,FALSE
+gorakamiensk,Góra Kamieńsk,1,0,0,0,FALSE
+gorazar,Góra Żar,1,0,0,0,FALSE
+gorskiparkrownica,Górski Park Równica,1,0,0,0,FALSE
+greatyarmouthpleasurebeach,Great Yarmouth Pleasure Beach,2,0,0,0,FALSE
+greenland,Greenland,9,0,0,0,FALSE
+gregorykopp,Gregory Kopp,1,0,0,0,FALSE
+greutherkeller,Greuther Keller,1,0,0,0,FALSE
+gronalund,Gröna Lund,6,0,0,0,FALSE
+guangzhousunacland,Guangzhou Sunac Land,4,0,0,0,FALSE
+gulliversworldresort,Gulliver's World Resort,1,0,0,0,FALSE
+guntherstarck,Gunther Starck,1,0,0,0,FALSE
+gyeongjuworld,Gyeongju World,4,0,0,0,FALSE
+hamanakopalpal,Hamanako Pal Pal,1,0,0,0,FALSE
+hanayashiki,Hanayashiki,1,0,0,0,FALSE
+hansapark,Hansa-Park,8,0,0,0,FALSE
+hansdevoer,Hans de Voer,1,0,0,0,FALSE
+happyvalleybeijing,Happy Valley Beijing,7,0,0,0,FALSE
+happyvalleychengdu,Happy Valley Chengdu,6,0,0,0,FALSE
+happyvalleychongqing,Happy Valley Chongqing,4,0,0,0,FALSE
+happyvalleynanjing,Happy Valley Nanjing,5,0,0,0,FALSE
+happyvalleyshanghai,Happy Valley Shanghai,6,0,0,0,FALSE
+happyvalleyshenzhen,Happy Valley Shenzhen,6,0,0,0,FALSE
+happyvalleytianjin,Happy Valley Tianjin,3,0,0,0,FALSE
+happyvalleywuhan,Happy Valley Wuhan,6,0,0,0,FALSE
+hasenhornrodelbahn,Hasenhorn Rodelbahn,1,0,0,0,FALSE
+hefeisunacland,Hefei Sunac Land,4,0,0,0,FALSE
+heideparkresort,Heide Park Resort,8,0,0,0,FALSE
+heikopeggyschierenbeck,Heiko & Peggy Schierenbeck,1,0,0,0,FALSE
+heimwehfluh,Heimwehfluh,1,0,0,0,FALSE
+heiparktosovice,HEIpark Tošovice,1,0,0,0,FALSE
+henriquestarck,Henrique Starck,1,0,0,0,FALSE
+higashiyamazoo,Higashiyama Zoo,1,0,0,0,FALSE
+highlandsoutpost,Highlands Outpost,1,0,0,0,FALSE
+himejicentralpark,Himeji Central Park,5,0,0,0,FALSE
+hirakatapark,Hirakata Park,4,0,0,0,FALSE
+hokkaidogreenland,Hokkaido Greenland,3,0,0,0,FALSE
+holidayworld,Holiday World,5,0,0,0,FALSE
+hongkongdisneyland,Hong Kong Disneyland,4,0,0,0,FALSE
+hossoland,Hossoland,3,0,0,0,FALSE
+huachangdragonvalley,Huachang Dragon Valley,1,0,0,0,FALSE
+hunderfosseneventyrpark,Hunderfossen Eventyrpark,1,0,0,0,FALSE
+idlewildsoakzone,Idlewild & SoakZone,2,0,0,0,FALSE
+imgworldsofadventure,IMG Worlds of Adventure,3,0,0,0,FALSE
+imsterbergbahnen,Imster Bergbahnen,1,0,0,0,FALSE
+indianabeach,Indiana Beach,8,0,0,0,FALSE
+inselsbergfunpark,Inselsberg Funpark,1,0,0,0,FALSE
+isabergmountainresort,Isaberg Mountain Resort,1,0,0,0,FALSE
+islamagica,Isla Magica,1,0,0,0,FALSE
+islandoflegends,Island of Legends,1,0,0,0,FALSE
+jacquier,Jacquier,1,0,0,0,FALSE
+jacquouparc,Jacquou Parc,1,0,0,0,FALSE
+jaderpark,Jaderpark,1,0,0,0,FALSE
+jamesmellors,James Mellors,2,0,0,0,FALSE
+jamesmontaletang,James Montalétang,1,0,0,0,FALSE
+janfusunfancyworld,Janfusun Fancyworld,3,0,0,0,FALSE
+japanmonkeypark,Japan Monkey Park,2,0,0,0,FALSE
+jardindacclimatation,Jardin d'Acclimatation,5,0,0,0,FALSE
+jauden,Jauden,1,0,0,0,FALSE
+jinjiangactionpark,Jin Jiang Action Park,3,0,0,0,FALSE
+jollyrogeramusementpark,Jolly Roger Amusement Park,2,0,0,0,FALSE
+jollyrogeratthepier,Jolly Roger at the Pier,1,0,0,0,FALSE
+joylandchangzhou,Joyland Changzhou,3,0,0,0,FALSE
+joylandchildrensfunpark,Joyland Childrens Fun Park,2,0,0,0,FALSE
+joypolis,Joypolis,1,0,0,0,FALSE
+julianatoren,Julianatoren,1,0,0,0,FALSE
+kaisereggbahnenschwarzsee,Kaisereggbahnen Schwarzsee,1,0,0,0,FALSE
+karlserlebnisdorfelstal,Karls Erlebnis-Dorf Elstal,1,0,0,0,FALSE
+karlvancraeyenest,Karl Vancraeyenest,1,0,0,0,FALSE
+kemahboardwalk,Kemah Boardwalk,1,0,0,0,FALSE
+kentuckykingdom,Kentucky Kingdom,12,0,0,0,FALSE
+kerniesfamilienpark,Kernie's Familienpark,1,0,0,0,FALSE
+kidparc,Kid Parc,1,0,0,0,FALSE
+kijimaamusementpark,Kijima Amusement Park,4,0,0,0,FALSE
+kingoland,Kingoland,2,0,0,0,FALSE
+kitamifamilyland,Kitami Family Land,1,0,0,0,FALSE
+knightvalley,Knight Valley,1,0,0,0,FALSE
+kolbensattel,Kolbensattel,1,0,0,0,FALSE
+kolmarden,Kolmården,3,0,0,0,FALSE
+kronbergbobbahn,Kronberg Bobbahn,1,0,0,0,FALSE
+kurpfalzpark,Kurpfalz Park,1,0,0,0,FALSE
+labressehohneck,La Bresse Hohneck,1,0,0,0,FALSE
+lacoccinelle,La Coccinelle,1,0,0,0,FALSE
+lagoon,Lagoon,10,0,0,0,FALSE
+lagunasia,Lagunasia,3,0,0,0,FALSE
+lakecompounce,Lake Compounce,4,0,0,0,FALSE
+lakemontpark,Lakemont Park,3,0,0,0,FALSE
+lakesideamusementpark,Lakeside Amusement Park,2,0,0,0,FALSE
+lakewinnie,Lake Winnie,2,0,0,0,FALSE
+lalugealpineduplanincline,La Luge Alpine du Plan Incliné,1,0,0,0,FALSE
+lamerdesable,La Mer de Sable,4,0,0,0,FALSE
+landofgiants,Land of Giants,6,0,0,0,FALSE
+landoflegendsthemepark,Land of Legends Theme Park,3,0,0,0,FALSE
+lanormaskiresort,La Norma Ski Resort,1,0,0,0,FALSE
+laperebufkens,Lapère & Bufkens,1,0,0,0,FALSE
+lapereroopers,Lapere & Roopers,1,0,0,0,FALSE
+larecredes3cures,La Récré des 3 Curés,2,0,0,0,FALSE
+laronde,La Ronde,10,0,0,0,FALSE
+lasambuy,La Sambuy,1,0,0,0,FALSE
+lefleury,Le Fleury,2,0,0,0,FALSE
+legendia,Legendia,4,0,0,0,FALSE
+legolanddeutschland,Legoland Deutschland,3,0,0,0,FALSE
+legolanddubai,Legoland Dubai,1,0,0,0,FALSE
+legolandjapan,Legoland Japan,1,0,0,0,FALSE
+legolandnewyork,Legoland New York,1,0,0,0,FALSE
+legolandwindsor,Legoland Windsor,4,0,0,0,FALSE
+lelioran,Le Lioran,1,0,0,0,FALSE
+leocharlesrannou,Léo Charles Rannou,2,0,0,0,FALSE
+leofoovillagethemepark,Leofoo Village Theme Park,3,0,0,0,FALSE
+leolandia,Leolandia,4,0,0,0,FALSE
+les7laux,Les 7 Laux,1,0,0,0,FALSE
+lescarroz,Les Carroz,1,0,0,0,FALSE
+lesgets,Les Gets,1,0,0,0,FALSE
+lesmenuires,Les Menuires,1,0,0,0,FALSE
+lesorres,Les Orres,1,0,0,0,FALSE
+lesportesdumontblanc,Les Portes du Mont-Blanc,1,0,0,0,FALSE
+lightwatervalley,Lightwater Valley,4,0,0,0,FALSE
+lileauxgeants,L'Île aux Géants,1,0,0,0,FALSE
+linnanmaki,Linnanmäki,9,0,0,0,FALSE
+liseberg,Liseberg,7,0,0,0,FALSE
+littleamerricka,Little Amerricka,3,0,0,0,FALSE
+lostislandthemepark,Lost Island Theme Park,3,0,0,0,FALSE
+lostminemountaincoasterminigolf,Lost Mine Mountain Coaster & Mini-Golf,1,0,0,0,FALSE
+lotteworldadventure,Lotte World Adventure,4,0,0,0,FALSE
+lotteworldadventurebusanmagicforest,Lotte World Adventure Busan - Magic Forest,3,0,0,0,FALSE
+loubacmountain,Lou Bac Mountain,1,0,0,0,FALSE
+luckyflitzerflachau,Lucky Flitzer Flachau,1,0,0,0,FALSE
+ludwigrieger,Ludwig Rieger,1,0,0,0,FALSE
+lugesdetelaschlucht,Luges d'Été La Schlucht,1,0,0,0,FALSE
+lunaparkagde,Lunapark Agde,4,0,0,0,FALSE
+lunaparkbrooklyn,Luna Park Brooklyn,6,0,0,0,FALSE
+lunaparkdargelessurmer,Luna Park d'Argelès-sur-Mer,1,0,0,0,FALSE
+lunaparkdepalavas,Luna Park de Palavas,1,0,0,0,FALSE
+lunaparkfrejus,Lunapark Fréjus,3,0,0,0,FALSE
+lunaparklapalmyre,Luna Park La Palmyre,2,0,0,0,FALSE
+lunaparkmelbourne,Luna Park Melbourne,1,0,0,0,FALSE
+lunaparkriccione,Lunapark Riccione,1,0,0,0,FALSE
+lunaparksydney,Luna Park Sydney,3,0,0,0,FALSE
+lutzvorlop,Lutz Vorlop,3,0,0,0,FALSE
+magicland,MagicLand,4,0,0,0,FALSE
+magicparkland,Magic Park Land,2,0,0,0,FALSE
+magicparkverden,Magic Park Verden,1,0,0,0,FALSE
+magicspringscrystalfalls,Magic Springs & Crystal Falls,4,0,0,0,FALSE
+magicworld,Magic World,3,0,0,0,FALSE
+majalandkownaty,Majaland Kownaty,2,0,0,0,FALSE
+majalandpraha,Majaland Praha,1,0,0,0,FALSE
+mandoria,Mandoria,3,0,0,0,FALSE
+marchenwaldimisartal,Märchenwald im Isartal,1,0,0,0,FALSE
+marinelandthemepark,Marineland Theme Park,1,0,0,0,FALSE
+marksteingrandballon,Markstein Grand-Ballon,1,0,0,0,FALSE
+maxeberhard,Max Eberhard,2,0,0,0,FALSE
+mdsscotlandsthemepark,M&Ds Scotland's Theme Park,1,0,0,0,FALSE
+mehliskopf,Mehliskopf,1,0,0,0,FALSE
+mirabilandia,Mirabilandia,11,0,0,0,FALSE
+mirokunosato,Miroku no Sato,1,0,0,0,FALSE
+moipark,MOİ Park,1,0,0,0,FALSE
+moleson,Moléson,1,0,0,0,FALSE
+montgenevre,Montgenèvre,1,0,0,0,FALSE
+moonshinemountaincoaster,Moonshine Mountain Coaster,1,0,0,0,FALSE
+moreyspiers,Morey's Piers,7,0,0,0,FALSE
+motiongate,Motiongate,7,0,0,0,FALSE
+movielandpark,Movieland Park,2,0,0,0,FALSE
+mtolympuswaterthemepark,Mt. Olympus Water & Theme Park,5,0,0,0,FALSE
+nagashimaspaland,Nagashima Spa Land,14,0,0,0,FALSE
+nanchangsunacland,Nanchang Sunac Land,5,0,0,0,FALSE
+nascarcafe,Nascar Café,1,0,0,0,FALSE
+nasuhighlandpark,Nasu Highland Park,7,0,0,0,FALSE
+naturland,Naturland,1,0,0,0,FALSE
+newjesolandia,New Jesolandia,2,0,0,0,FALSE
+newreomaworld,New Reoma World,3,0,0,0,FALSE
+newyorknewyorkhotelcasino,"New York, New York Hotel & Casino",1,0,0,0,FALSE
+niagaraamusementparksplashworld,Niagara Amusement Park & Splash World,3,0,0,0,FALSE
+nickelodeonuniverse,Nickelodeon Universe,4,0,0,0,FALSE
+nickelodeonuniversethemepark,Nickelodeon Universe Theme Park,5,0,0,0,FALSE
+nicobuwalda,Nico Buwalda,1,0,0,0,FALSE
+nicolofrabetti,Nicolo Frabetti,1,0,0,0,FALSE
+noahkarlheinzstarck,Noah & Karl-Heinz Starck,2,0,0,0,FALSE
+nokkakivipark,Nokkakivi Park,1,0,0,0,FALSE
+normandieluge,Normandie Luge,1,0,0,0,FALSE
+oaksamusementpark,Oaks Amusement Park,1,0,0,0,FALSE
+oakwoodthemepark,Oakwood Theme Park,4,0,0,0,FALSE
+oberstdorfkleinwalsertalbergbahnen,Oberstdorf Kleinwalsertal Bergbahnen,1,0,0,0,FALSE
+oedberg,Oedberg,1,0,0,0,FALSE
+okcorral,OK Corral,4,0,0,0,FALSE
+oldtown,Old Town,1,0,0,0,FALSE
+orientalheritagechangsha,Oriental Heritage Changsha,3,0,0,0,FALSE
+orientalheritagejinan,Oriental Heritage Jinan,3,0,0,0,FALSE
+orientalheritageningbo,Oriental Heritage Ningbo,3,0,0,0,FALSE
+orientalheritagewuhu,Oriental Heritage Wuhu,3,0,0,0,FALSE
+orientalheritagexiamen,Oriental Heritage Xiamen,1,0,0,0,FALSE
+orientalpearltower,Oriental Pearl Tower,1,0,0,0,FALSE
+osteriaaipioppi,Osteria Ai Pioppi,4,0,0,0,FALSE
+ottobarth,Otto Barth,1,0,0,0,FALSE
+pacificpark,Pacific Park,1,0,0,0,FALSE
+palaceplayland,Palace Playland,1,0,0,0,FALSE
+papeaparc,Papéa Parc,3,0,0,0,FALSE
+parcasterix,Parc Astérix,9,0,0,0,FALSE
+parcdattractionsmarseillanplage,Parc d'Attractions Marseillan-Plage,2,0,0,0,FALSE
+parcdelavallee,Parc de la Vallée,1,0,0,0,FALSE
+parcdescombes,Parc des Combes,3,0,0,0,FALSE
+parcdesnaudieres,Parc des Naudières,1,0,0,0,FALSE
+parcdolhain,Parc d'Olhain,1,0,0,0,FALSE
+parcdubocasse,Parc du Bocasse,3,0,0,0,FALSE
+parcdupetitprince,Parc du Petit Prince,2,0,0,0,FALSE
+parcfenestre,Parc Fenestre,1,0,0,0,FALSE
+parcsaintpaul,Parc Saint Paul,6,0,0,0,FALSE
+parcspirouprovence,Parc Spirou Provence,4,0,0,0,FALSE
+parquedeatraccionesdemadrid,Parque de Atracciones de Madrid,5,0,0,0,FALSE
+parquedeatraccionesdezaragoza,Parque de Atracciones de Zaragoza,2,0,0,0,FALSE
+parquedeatraccionesmonteigueldo,Parque de Atracciones Monte Igueldo,1,0,0,0,FALSE
+parqueespanashimaspainvillage,Parque Espana-Shima Spain Village,4,0,0,0,FALSE
+pfausser,Pfausser,2,0,0,0,FALSE
+pigeonforgeracingcoaster,Pigeon Forge Racing Coaster,2,0,0,0,FALSE
+piratparc,Pirat' Parc,2,0,0,0,FALSE
+playland,Playland,3,0,0,0,FALSE
+playlandpark,Playland Park,3,0,0,0,FALSE
+playlandscastawaycove,Playland's Castaway Cove,4,0,0,0,FALSE
+pleasurebeachresort,Pleasure Beach Resort,15,0,0,0,FALSE
+pleasuregarden,Pleasure Garden,1,0,0,0,FALSE
+pleasureislandfamilythemepark,Pleasure Island Family Theme Park,2,0,0,0,FALSE
+pleasurewoodhills,Pleasurewood Hills,4,0,0,0,FALSE
+plopsaindoorcoevorden,Plopsa Indoor Coevorden,1,0,0,0,FALSE
+plopsaindoorhasselt,Plopsa Indoor Hasselt,1,0,0,0,FALSE
+plopsalandardennes,Plopsaland Ardennes,2,0,0,0,FALSE
+polapark,Pola Park,1,0,0,0,FALSE
+pottspark,Potts Park,3,0,0,0,FALSE
+powerpark,PowerPark,6,0,0,0,FALSE
+ppsparkplatjadaro,PPS Park Platja d'Aro,1,0,0,0,FALSE
+prairieplayland,Prairie Playland,1,0,0,0,FALSE
+quanchengeuropark,Quancheng Euro Park,4,0,0,0,FALSE
+quassyamusementpark,Quassy Amusement Park,1,0,0,0,FALSE
+quest,Quest,3,0,0,0,FALSE
+rastiland,Rasti-Land,3,0,0,0,FALSE
+ravensburgerspieleland,Ravensburger Spieleland,1,0,0,0,FALSE
+realmadridworld,Real Madrid World,1,0,0,0,FALSE
+regiedessaisies,Régie des Saisies,1,0,0,0,FALSE
+renateundpetermunch,Renate und Peter Münch,2,0,0,0,FALSE
+renebufkens,René Bufkens,1,0,0,0,FALSE
+ripleysmountaincoaster,Ripley's Mountain Coaster,1,0,0,0,FALSE
+rmromalandriyadhmarinamall,RM Roma Land Riyadh Marina Mall,1,0,0,0,FALSE
+robellafunparc,Robella Fun Parc,1,0,0,0,FALSE
+robotland,Robotland,1,0,0,0,FALSE
+rockytopmountaincoaster,Rocky Top Mountain Coaster,1,0,0,0,FALSE
+rodelbahnpetersberg,Rodelbahn Petersberg,1,0,0,0,FALSE
+rodelbahnpradaschier,Rodelbahn Pradaschier,1,0,0,0,FALSE
+rowdybearssmokymountainsnowpark,Rowdy Bear's Smoky Mountain Snowpark,2,0,0,0,FALSE
+rudolfbarth,Rudolf Barth,1,0,0,0,FALSE
+rusutsuresort,Rusutsu Resort,7,0,0,0,FALSE
+ryancrow,Ryan Crow,1,0,0,0,FALSE
+safarilandstukenbrock,Safariland Stukenbrock,2,0,0,0,FALSE
+saintfrancoislongchamp,Saint François Longchamp,1,0,0,0,FALSE
+santacruzbeachboardwalk,Santa Cruz Beach Boardwalk,3,0,0,0,FALSE
+santasvillageamusementandwaterpark,Santa's Village Amusement and Water Park,1,0,0,0,FALSE
+santasvillagejefferson,Santa's Village Jefferson,1,0,0,0,FALSE
+sarkanniemiamusementpark,Särkänniemi Amusement Park,6,0,0,0,FALSE
+scandiafamilyfuncenter,Scandia Family Fun Center,1,0,0,0,FALSE
+scharmutzelbob,Scharmützel Bob,1,0,0,0,FALSE
+schneidercoohg,Schneider & Co. oHG,1,0,0,0,FALSE
+schwabenpark,Schwaben Park,5,0,0,0,FALSE
+seabreeze,Seabreeze,3,0,0,0,FALSE
+seaparadise,Sea Paradise,1,0,0,0,FALSE
+seaworld,Sea World,4,0,0,0,FALSE
+seaworldyasislandabudhabi,"SeaWorld Yas Island, Abu Dhabi",2,0,0,0,FALSE
+seilschwebebahnenamochsenkopf,Seilschwebebahnen am Ochsenkopf,1,0,0,0,FALSE
+sela,Sela,2,0,0,0,FALSE
+sendaviva,Sendaviva,1,0,0,0,FALSE
+seoulland,Seoul Land,3,0,0,0,FALSE
+serengetipark,Serengeti-Park,3,0,0,0,FALSE
+serfausfissladis,Serfaus Fiss Ladis,1,0,0,0,FALSE
+sesameplace,Sesame Place,2,0,0,0,FALSE
+sesameplacesandiego,Sesame Place San Diego,1,0,0,0,FALSE
+shanghaihaichangoceanpark,Shanghai Haichang Ocean Park,1,0,0,0,FALSE
+shepherdsadventurepark,Shepherd's Adventure Park,1,0,0,0,FALSE
+siamamazingpark,Siam Amazing Park,2,0,0,0,FALSE
+silberbergbahnbodenmais,Silberbergbahn Bodenmais,1,0,0,0,FALSE
+silberseebob,Silbersee Bob,1,0,0,0,FALSE
+silkroadparadise,Silk Road Paradise,3,0,0,0,FALSE
+silverwoodthemepark,Silverwood Theme Park,6,0,0,0,FALSE
+sixflagsamerica,Six Flags America,10,0,0,0,FALSE
+sixflagsastroworld,Six Flags AstroWorld,8,0,0,0,FALSE
+sixflagsgreatescape,Six Flags Great Escape,6,0,0,0,FALSE
+sixflagsneworleans,Six Flags New Orleans,6,0,0,0,FALSE
+skarasommarland,Skara Sommarland,3,0,0,0,FALSE
+skiliftkarussellwinterberg,Skiliftkarussell Winterberg,2,0,0,0,FALSE
+skistarhammarbybacken,SkiStar Hammarbybacken,1,0,0,0,FALSE
+skiundrodelarenawasserkuppe,Ski- und Rodelarena Wasserkuppe,2,0,0,0,FALSE
+skylandranch,SkyLand Ranch,1,0,0,0,FALSE
+skylinepark,Skyline Park,8,0,0,0,FALSE
+smokymountainalpinecoaster,Smoky Mountain Alpine Coaster,1,0,0,0,FALSE
+snowworld,SnowWorld,1,0,0,0,FALSE
+sommerlandsjaelland,Sommerland Sjælland,1,0,0,0,FALSE
+sommerrodelbahnbodenwerder,Sommer-Rodelbahn Bodenwerder,1,0,0,0,FALSE
+sommerrodelbahnerbeskopf,Sommerrodelbahn Erbeskopf,1,0,0,0,FALSE
+sommerrodelbahngrafenau,Sommerrodelbahn Grafenau,1,0,0,0,FALSE
+sommerrodelbahngutach,Sommerrodelbahn Gutach,1,0,0,0,FALSE
+sommerrodelbahnwaldmichelbach,Sommerrodelbahn Wald Michelbach,1,0,0,0,FALSE
+southpier,South Pier,1,0,0,0,FALSE
+spaceworld,Space World,5,0,0,0,FALSE
+sparkysabudhabi,Sparky's Abu Dhabi,1,0,0,0,FALSE
+sparkysriyadhpanoramamall,Sparky's Riyadh Panorama Mall,1,0,0,0,FALSE
+sparkysriyadhsalammall,Sparky's Riyadh Salam Mall,1,0,0,0,FALSE
+speedlugevercors,Speed Luge Vercors,1,0,0,0,FALSE
+stationdemetabief,Station de Métabief,1,0,0,0,FALSE
+steelpier,Steel Pier,1,0,0,0,FALSE
+steinwasenpark,Steinwasen Park,3,0,0,0,FALSE
+stoaningeralm,Stoaninger Alm,1,0,0,0,FALSE
+storyland,Story Land,2,0,0,0,FALSE
+stratospheretower,Stratosphere Tower,1,0,0,0,FALSE
+strazabled,Straža Bled,1,0,0,0,FALSE
+strickersgrove,Stricker's Grove,2,0,0,0,FALSE
+sunpark,Sun Park,2,0,0,0,FALSE
+sunworlddanangdowntown,Sun World Danang Downtown,2,0,0,0,FALSE
+sunworldhonthomexoticavillage,Sun World Hon Thom - Exotica Village,1,0,0,0,FALSE
+superbesse,Super Besse,1,0,0,0,FALSE
+suzhouamusementlandforestworld,Suzhou Amusement Land Forest World,3,0,0,0,FALSE
+suzhouyangchengpeninsulathemepark,Suzhou Yangcheng Peninsula Theme Park,3,0,0,0,FALSE
+suzukacircuit,Suzuka Circuit,4,0,0,0,FALSE
+syndicatmixtedesmontsjura,Syndicat Mixte des Monts Jura,1,0,0,0,FALSE
+taipeichildrensamusementpark,Taipei Children's Amusement Park,1,0,0,0,FALSE
+tatzmanialoffingen,Tatzmania Löffingen,1,0,0,0,FALSE
+taunuswunderland,Taunus Wunderland,2,0,0,0,FALSE
+terramitica,Terra Mítica,3,0,0,0,FALSE
+themilkywayadventurepark,The Milky Way Adventure Park,2,0,0,0,FALSE
+thilojanssen,Thilo Janßen,1,0,0,0,FALSE
+tibidabo,Tibidabo,3,0,0,0,FALSE
+ticiland,Ticiland,1,0,0,0,FALSE
+tierundfreizeitparkthule,Tier- und Freizeitpark Thüle,3,0,0,0,FALSE
+timberfallsadventurepark,Timber Falls Adventure Park,1,0,0,0,FALSE
+tivolifriheden,Tivoli Friheden,4,0,0,0,FALSE
+tivoligardens,Tivoli Gardens,4,0,0,0,FALSE
+tobuzoopark,Tobu Zoo Park,3,0,0,0,FALSE
+tokushimafamilyland,Tokushima Familyland,2,0,0,0,FALSE
+tokyodomecity,Tokyo Dome City,3,0,0,0,FALSE
+toshimaen,Toshimaen,3,0,0,0,FALSE
+trampolinofamilienundfreizeitpark,Trampolino Familien- und Freizeitpark,1,0,0,0,FALSE
+trickytrackstationdulacblanc,Tricky Track - Station du Lac Blanc,1,0,0,0,FALSE
+trimpersrides,Trimper's Rides,2,0,0,0,FALSE
+tropicfallsthemepark,Tropic Falls Theme Park,2,0,0,0,FALSE
+tusenfryd,TusenFryd,6,0,0,0,FALSE
+twinlakespark,Twinlakes Park,1,0,0,0,FALSE
+tykkimaki,Tykkimäki,1,0,0,0,FALSE
+universalepicuniverse,Universal Epic Universe,5,0,0,0,FALSE
+universalislandsofadventure,Universal Islands of Adventure,6,0,0,0,FALSE
+universalstudiosflorida,Universal Studios Florida,4,0,0,0,FALSE
+universalstudiossingapore,Universal Studios Singapore,6,0,0,0,FALSE
+unknowncypriotshowman,Unknown Cypriot Showman,1,0,0,0,FALSE
+unknownromanianshowman,Unknown Romanian Showman,1,0,0,0,FALSE
+valleyfair,Valleyfair!,7,0,0,0,FALSE
+verkeersenattractieparkduinenzathe,Verkeers- en Attractiepark Duinen Zathe,1,0,0,0,FALSE
+vialand,Vialand,2,0,0,0,FALSE
+viaportmarinatemapark,Viaport Marina Tema Park,2,0,0,0,FALSE
+vicentetormo,Vicente Tormo,1,0,0,0,FALSE
+vinwondersphuquoc,VinWonders Phu Quoc,3,0,0,0,FALSE
+vrpark,VR Park,1,0,0,0,FALSE
+vulcania,Vulcania,1,0,0,0,FALSE
+waldameer,Waldameer,3,0,0,0,FALSE
+waltdisneyworlddisneysanimalkingdom,Walt Disney World - Disney's Animal Kingdom,3,0,0,0,FALSE
+waltdisneyworlddisneyshollywoodstudios,Walt Disney World - Disney's Hollywood Studios,2,0,0,0,FALSE
+waltdisneyworldepcot,Walt Disney World - Epcot,1,0,0,0,FALSE
+waltdisneyworldmagickingdom,Walt Disney World - Magic Kingdom,6,0,0,0,FALSE
+walygatorgrandest,Walygator Grand Est,3,0,0,0,FALSE
+walygatorsudouest,Walygator Sud-Ouest,3,0,0,0,FALSE
+warnerbrosworldabudhabi,Warner Bros. World Abu Dhabi,2,0,0,0,FALSE
+washingtonstatefair,Washington State Fair,2,0,0,0,FALSE
+westernplayland,Western Playland,2,0,0,0,FALSE
+westmidlandssafaripark,West Midlands Safari Park,2,0,0,0,FALSE
+wexlarena,Wexl Arena,1,0,0,0,FALSE
+wicksteedpark,Wicksteed Park,1,0,0,0,FALSE
+wienerprater,Wiener Prater,16,0,0,0,FALSE
+wildadventures,Wild Adventures,6,0,0,0,FALSE
+wildlandsadventurezooemmen,Wildlands Adventure Zoo Emmen,2,0,0,0,FALSE
+wildundfreizeitparkklottencochem,Wild- und Freizeitpark Klotten/Cochem,2,0,0,0,FALSE
+wildwavesthemepark,Wild Waves Theme Park,3,0,0,0,FALSE
+wilfriedtroisne,Wilfried Troisne,1,0,0,0,FALSE
+willyklunder,Willy Klünder,1,0,0,0,FALSE
+windowonchinathemepark,Window on China Theme Park,1,0,0,0,FALSE
+winnoland,Winnoland,1,0,0,0,FALSE
+wipperiafunpark,Wipperia Funpark,1,0,0,0,FALSE
+wisconsindellsmountaincoaster,Wisconsin Dells Mountain Coaster,1,0,0,0,FALSE
+wonderlandamusementpark,Wonderland Amusement Park,4,0,0,0,FALSE
+wurzelrudiserlebniswelt,WurzelRudi's ErlebnisWelt,1,0,0,0,FALSE
+wuxisunacland,Wuxi Sunac Land,4,0,0,0,FALSE
+yaswaterworld,Yas Waterworld,1,0,0,0,FALSE
+yogibearsjellystoneparkcampresort,Yogi Bear's Jellystone Park Camp-Resort,1,0,0,0,FALSE
+yokohamacosmoworld,Yokohama Cosmoworld,2,0,0,0,FALSE
+yomiuriland,Yomiuriland,5,0,0,0,FALSE
+zdtsamusementpark,ZDT's Amusement Park,1,0,0,0,FALSE
+zinkenliftebaddurrnberg,Zinkenlifte Bad Dürrnberg,1,0,0,0,FALSE
+zipworldfforest,Zip World Fforest,1,0,0,0,FALSE
+zoomarine,Zoomarine,1,0,0,0,FALSE
+zoosafarifasanolandia,Zoosafari Fasanolandia,4,0,0,0,FALSE
