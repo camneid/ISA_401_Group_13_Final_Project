@@ -190,7 +190,7 @@ head(captain_rankings_raw)
 
 What one row is: [ Each row is a singular ride in park]
 
-## Source 3: Coasterpedia
+## Source 3: Coasterpedia [API]
 
 ```{r coasterpedia}
 
@@ -253,7 +253,7 @@ details <- bind_rows(detail_pages)
 ```
 
 
-What one row is: [ Each row is a singular ride ]
+What one row is: [ Each row is a singular ride in a park ]
 
 ## Save the raw data
 ```{r savedata}

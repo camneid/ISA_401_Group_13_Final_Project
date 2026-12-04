@@ -1,6 +1,6 @@
-# [Project Title]
+# Ranking Amusement Park Rides 
 
-ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
+ISA 401 Final Project, Fall 2026, Team 13, Section A 
 
 <!--
 How to use this template (delete this comment block once your team is set up):
@@ -39,9 +39,13 @@ and of their `business_intelligence` README with skills they used in this projec
 
 ## The Question
 
-[The research question or business problem, in one or two sentences.]
+[The research question or business problem, in one or two sentences.] 
+Problem - As amusement parks become more expensive, what rides provide the best value and are the most worth visiting?
+Research Question - What amusement park rides provide the most value? (wait time, rankings, duration)
 
 [Why it matters, and what makes it interesting or new compared with analyzing an existing dataset.]
+This matters because we wanted to figure out the best rides not just based on popular rides, but also accounting for wait times and duration of the ride. 
+This is interesting because most websites provide rankings of rides, but don't account for the value the rider gets based on how long they wait and how long the ride is. 
 
 ## Data Sources
 
@@ -49,10 +53,10 @@ At least three real-world sources, collected with at least two methods (web scra
 LLM extraction from text).
 
 | Source | Link | Method | One row is | Code |
-|---|---|---|---|---|
-| [name] | [url] | [web scraping / API / LLM extraction] | [one listing on one date] | `markdowns/01_acquire.Rmd` |
-| [name] | [url] | [ ] | [ ] | [ ] |
-| [name] | [url] | [ ] | [ ] | [ ] |
+
+| [Queue-times] | [https://queue-times.com/pages/api?] | [web scraping] | [ Each row is a singular ride in a park ] | `markdowns/01_acquire.Rmd` |
+| [CaptainCoaster] | [https://captaincoaster.com/en/ranking/?] | [web scraping] | [ Each row is a singular ride in a park ] | [ ] |
+| [Coasterpedia] | [https://coasterpedia.net/wiki/Coasters] | [API] | [ Each row is a singular ride in a park ] | [ ] |
 
 ## Pipeline
 
