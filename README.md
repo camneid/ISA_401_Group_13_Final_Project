@@ -2,21 +2,35 @@
 
 ISA 401 Final Project, Fall 2026, Team 13, Section A
 
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
 ## Submission
 
 | Item | Link |
 |---|---|
 | Dashboard (Tableau Public or Power BI) | [link] |
 | Recorded technical presentation (YouTube, unlisted) | [link] |
-| This repository | [https://github.com/camneid/ISA_401_Group_13_Final_Project] |
+<<<<<<< Updated upstream
+| This repository | https://github.com/camneid/ISA_401_Group_13_Final_Project |
+=======
+| This repository |  |
+>>>>>>> Stashed changes
 
 ## Team
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
-| Carson Porter | [for example: the API pulls and the merge] | [https://USERNAME.github.io/portfolio/#...] |
-| Cameron Neidrich | [ I scraped the information for the Queuetimes source in 01_acquire.Rmd, I primarily focused on the 03_Merge.Rmd, making sure the final data set was ready for visualizations, and helped with the visualizations themselves. ] | [https://camneid.github.io/portfolio/ ] |
+<<<<<<< Updated upstream
+| Carson Porter |  Worked on the dataset captain coaster and was able to make the initial rankings list. Although we all worked on each RMD, I primarily focused on the Clean and Validation RMD. I also helped with the graphs, making of the storyboard and the ReadMe.md | https://cporter229.github.io/portfolio/ | 
+| Cameron Neidrich |  I scraped the information for the Queuetimes source in 01_acquire.Rmd, I primarily focused on the 03_Merge.Rmd, making sure the final data set was ready for visualizations, and helped with the visualizations themselves.  | https://camneid.github.io/portfolio/  |
 | Charlie Krzyminski | [ ] | [ ] |
+=======
+| Carson Porter | Worked on the dataset captain coaster and was able to make the initial rankings list. Although we all worked on each RMD, I primarily focused on the Clean and Validation RMD. I also helped with the graphs, making of the storyboard and the ReadMe.md | https://cporter229.github.io/portfolio/ |
+| Cameron Neidrich |   |   |
+| Charlie Krzyminski |   |   |
+>>>>>>> Stashed changes
 
 Each member adds this project to their own portfolio site, in their own words, with a link
 back to this repository and the dashboard, and updates the Skills section of their portfolio
