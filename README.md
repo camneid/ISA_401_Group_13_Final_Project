@@ -45,7 +45,7 @@ Problem - As amusement parks become more expensive, what rides provide the best 
 
 ## Data Sources
 
-| Source | Link | Method | One row represents  | Code |
+| Source | Link | Method | One row is  | Code |
 |---|---|---|---|---|
 | Queue Times | [Queue Times](https://queue-times.com/) | Web scraping | Each row is a singular ride in a park with its average wait time | [01_acquire.Rmd](markdowns/01_acquire.Rmd) |
 | Captain Coaster | [Captain Coaster Rankings](https://captaincoaster.com/en/ranking/) | Web scraping | Each row is a singular ranked roller coaster in a park | [01_acquire.Rmd](markdowns/01_acquire.Rmd) |
@@ -78,6 +78,9 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
    - [01_acquire.Rmd](markdowns/01_acquire.Rmd)
    - [02_clean.Rmd](markdowns/02_clean.Rmd)
    - [03_merge.Rmd](markdowns/03_merge.Rmd)
+      - Go into coasterpedia_matches_to_review.csv and enter the yes into the approved column
+      - Save File
+      - Re-knit 03_merge.Rmd
    - [04_validate.Rmd](markdowns/04_validate.Rmd)
 
    The Merge stage requires manual review of potential Coasterpedia fuzzy matches before the approved matches are incorporated into the final dataset.
@@ -109,25 +112,25 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## Data Issues and How We Handled Them
 
-**1. Inconsistent ride and park names**
+1. Inconsistent ride and park names
 
 The three websites do not always use the same naming conventions. Some rides have different punctuation, capitalization, spacing, or accented characters.
 
 We standardized names by converting them to lowercase and removing special characters, spaces, and accents. These standardized identifiers allowed us to match rides more consistently across datasets.
 
-**2. Duplicate records**
+2. Duplicate records
 
 Some records contained duplicate identifiers or repeated coaster information. If left unaddressed, these duplicates could result in individual roller coasters being counted multiple times.
 
 We identified duplicate records during cleaning and checked for repeated coaster URLs and Coasterpedia IDs during validation.
 
-**3. Unmatched roller coasters**
+3. Unmatched roller coasters
 
 Not every roller coaster appeared in all three datasets. Different websites also sometimes use different names for the same attraction.
 
 We initially matched Queue Times and Captain Coaster using standardized park and ride names. We then used Jaro-Winkler fuzzy matching to identify potential Coasterpedia matches within the same parks. Matches were manually reviewed before being included in the final dataset.
 
-**4. Missing technical information**
+4. Missing technical information
 
 Some roller coasters did not contain complete speed, duration, or operating-status information.
 
@@ -151,35 +154,35 @@ codes, failed joins). Produced in `markdowns/04_validate.Rmd`.
 
 ## Limitations
 
-**1. Historical wait times**
+1. Historical wait times
 
 The average waiting times provided by Queue Times represent historical observations rather than real-time conditions. Actual wait times can vary depending on the day, season, weather, and number of visitors.
 
-**2. Incomplete roller coaster coverage**
+2. Incomplete roller coaster coverage
 
 Not every roller coaster in the world appears in all three datasets. Because our final dataset requires successful matching between Queue Times and Captain Coaster, some attractions and amusement parks are excluded from our comparisons.
 
-**3. Subjective coaster rankings**
+3. Subjective coaster rankings
 
 Captain Coaster ratings represent evaluations of roller coaster quality, but different riders may have different preferences. Some visitors may value intensity and speed, while others may prioritize comfort, theme, or ride duration.
 
-**4. Missing technical characteristics**
+4. Missing technical characteristics
 
 Not every Coasterpedia record includes complete technical information. Missing speed or duration values reduce the number of roller coasters available for certain comparisons.
 
-**5. Potential fuzzy matching errors**
+5. Potential fuzzy matching errors
 
 Although our group manually reviewed potential matches, similarly named attractions, renamed rides, or roller coasters with multiple tracks could result in occasional matching errors.
 
-**6. Changing operating conditions**
+6. Changing operating conditions
 
 Operating statuses can change over time. A coaster classified as operating may still be temporarily closed for maintenance, weather, or other reasons.
 
-**7. Financial costs are not fully included**
+7. Financial costs are not fully included
 
 Although our project examines which rides provide the greatest experience relative to waiting time and ride duration, it does not fully account for admission prices, travel costs, hotels, or other expenses associated with visiting an amusement park.
 
-**8. Differences in ride duration and speed**
+8. Differences in ride duration and speed
 
 Technical information may have missing or inconsistent measurement units. Units must be confirmed before directly comparing technical characteristics across rides.
 
