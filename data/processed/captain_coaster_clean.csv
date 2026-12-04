@@ -2,7 +2,7 @@ park_name,ride,coaster_score,world_rank,coaster_url,park_key,ride_key
 Six Flags Qiddiya City,Falcons Flight,100,1,https://captaincoaster.com/en/coasters/5906/six-flags-qiddiya-city-falcons-flight,sixflagsqiddiyacity,falconsflight
 Cedar Point,Steel Vengeance,99.9,2,https://captaincoaster.com/en/coasters/2268/steel-vengeance-cedar-point,cedarpoint,steelvengeance
 Busch Gardens Tampa,Iron Gwazi,99.8,3,https://captaincoaster.com/en/coasters/3056/iron-gwazi-busch-gardens-tampa,buschgardenstampa,irongwazi
-Universal Islands of Adventure,VelociCoaster,99.7,4,https://captaincoaster.com/en/coasters/3144/velocicoaster-universal-studios-islands-of-adventure,universalislandsofadventure,velocicoaster
+Universal Islands of Adventure,VelociCoaster,99.7,4,https://captaincoaster.com/en/coasters/3144/velocicoaster-universal-studios-islands-of-adventure,universalislandsofadventure,jurassicworldvelocicoaster
 Energylandia,Zadra,99.7,5,https://captaincoaster.com/en/coasters/2832/zadra-energylandia,energylandia,zadra
 Plopsaland Belgium,Ride to Happiness,99.7,6,https://captaincoaster.com/en/coasters/3308/ride-to-happiness-plopsaland-de-panne,plopsalandbelgium,ridetohappiness
 Fun Spot America Atlanta,ArieForce One,99.6,7,https://captaincoaster.com/en/coasters/5356/arieforce-one-fun-spot-america-atlanta,funspotamericaatlanta,arieforceone
@@ -1139,7 +1139,7 @@ Phantasialand,Crazy Bats,39.9,1137,https://captaincoaster.com/en/coasters/443/cr
 Fort Fun Abenteuerland,Speedsnake FREE,39.7,1138,https://captaincoaster.com/en/coasters/905/speedsnake-free-fort-fun-abenteuerland,fortfunabenteuerland,speedsnakefree
 Ryan Crow,Spinning Coaster / Ice Mountain Coaster,39.7,1139,https://captaincoaster.com/en/coasters/2885/ryan-crow-spinning-coaster-ice-mountain-coaster,ryancrow,spinningcoastericemountaincoaster
 Frontier City,Wildcat,39.6,1140,https://captaincoaster.com/en/coasters/1567/wildcat-frontier-city,frontiercity,wildcat
-Busch Gardens Tampa,Gwazi - Lion,39.6,1141,https://captaincoaster.com/en/coasters/490/gwazi-lion-busch-gardens-tampa,buschgardenstampa,gwazilion
+Busch Gardens Tampa Bay,Gwazi - Lion,39.6,1141,https://captaincoaster.com/en/coasters/490/gwazi-lion-busch-gardens-tampa,buschgardenstampabay,gwazilion
 Knott's Berry Farm,Pony Express,39.6,1142,https://captaincoaster.com/en/coasters/1372/pony-express-knott-s-berry-farm,knottsberryfarm,ponyexpress
 Lagunasia,Pirates' Blast,39.6,1143,https://captaincoaster.com/en/coasters/1065/pirates-blast-lagunasia,lagunasia,piratesblast
 Les Menuires,Mine,39.6,1144,https://captaincoaster.com/en/coasters/3091/les-menuires-mine,lesmenuires,mine

@@ -96,6 +96,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 276,Bellewaerde,Belgium,Huracan,21,bellewaerde,huracan,64.1,626,https://captaincoaster.com/en/coasters/2132/huracan-bellewaerde,NA,NA,NA,NA
 276,Bellewaerde,Belgium,Boomerang,14,bellewaerde,boomerang,16.8,1706,https://captaincoaster.com/en/coasters/173/boomerang-bellewaerde,NA,NA,NA,NA
 276,Bellewaerde,Belgium,Wakala,13,bellewaerde,wakala,72.9,475,https://captaincoaster.com/en/coasters/3155/wakala-bellewaerde,NA,NA,NA,NA
+9,Parc Astérix,France,By Toutatis!,57,parcasterix,toutatis,98.9,20,https://captaincoaster.com/en/coasters/3044/toutatis-parc-asterix,13140,operating,107,100
 14,Walibi Belgium,Belgium,TIKI-WAKA,30,walibibelgium,tikiwaka,67.9,553,https://captaincoaster.com/en/coasters/2324/tiki-waka-walibi-belgium,15631,operating,55,NA
 14,Walibi Belgium,Belgium,KONDAA,21,walibibelgium,kondaa,98.5,25,https://captaincoaster.com/en/coasters/2329/kondaa-walibi-belgium,11919,operating,113,90
 14,Walibi Belgium,Belgium,LOUP-GAROU,21,walibibelgium,loupgarou,45.5,1008,https://captaincoaster.com/en/coasters/27/loup-garou-walibi-belgium,3762,operating,80,125
@@ -118,6 +119,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 301,Walibi Rhône-Alpes,France,Mystic,23,walibirhonealpes,mystic,89.1,189,https://captaincoaster.com/en/coasters/2809/mystic-walibi-rhone-alpes,12296,operating,84,NA
 301,Walibi Rhône-Alpes,France,Timber,18,walibirhonealpes,timber,75,441,https://captaincoaster.com/en/coasters/2184/timber-walibi-rhone-alpes,10505,operating,64.4,NA
 301,Walibi Rhône-Alpes,France,Generator,16,walibirhonealpes,generator,32.8,1290,https://captaincoaster.com/en/coasters/9/generator-walibi-rhone-alpes,9304,operating,75.6,108
+51,Europa-Park,Germany,Voltron Nevera powered by Rimac,37,europapark,voltron,99.1,17,https://captaincoaster.com/en/coasters/5403/voltron-europa-park,NA,NA,NA,NA
 51,Europa-Park,Germany,WODAN - Timburcoaster,29,europapark,wodantimburcoaster,93.8,103,https://captaincoaster.com/en/coasters/2045/europa-park-wodan-timbur-coaster,4964,operating,100,205
 51,Europa-Park,Germany,ARTHUR,26,europapark,arthur,74.4,453,https://captaincoaster.com/en/coasters/2194/arthur-europa-park,9706,operating,31,270
 51,Europa-Park,Germany,blue fire Megacoaster,24,europapark,bluefiremegacoaster,89.1,187,https://captaincoaster.com/en/coasters/1635/blue-fire-megacoaster-europa-park,219,operating,100,140
@@ -182,6 +184,8 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 290,Djurs Sommerland,Denmark,T-Rex Family Coaster,12,djurssommerland,trexfamilycoaster,37.5,1191,https://captaincoaster.com/en/coasters/3753/t-rex-family-coaster-djurs-sommerland,43881,operating,NA,NA
 160,Efteling,Netherlands,Baron 1898,26,efteling,baron1898,85.8,250,https://captaincoaster.com/en/coasters/2215/baron-1898-efteling,8708,operating,90,130
 160,Efteling,Netherlands,Vogel Rok,14,efteling,vogelrok,64.2,621,https://captaincoaster.com/en/coasters/405/vogel-rok-efteling,9675,operating,65,96
+317,Energylandia,Poland,Zadra (154),18,energylandia,zadra,99.7,5,https://captaincoaster.com/en/coasters/2832/zadra-energylandia,13940,operating,121,110
+317,Energylandia,Poland,Hyperion (141),17,energylandia,hyperion,98.5,27,https://captaincoaster.com/en/coasters/2245/hyperion-energylandia,11141,operating,142,NA
 18,Fårup Sommerland,Denmark,Flagermusen,12,farupsommerland,flagermusen,20.8,1600,https://captaincoaster.com/en/coasters/789/flagermusen-farup-sommerland,16278,operating,46.8,90
 18,Fårup Sommerland,Denmark,FØNIX,10,farupsommerland,fonix,96.9,55,https://captaincoaster.com/en/coasters/5365/fonix-farup-sommerland,39950,operating,95,NA
 18,Fårup Sommerland,Denmark,Lynet,8,farupsommerland,lynet,78.8,363,https://captaincoaster.com/en/coasters/1410/lynet-farup-sommerland,9978,operating,80,61
@@ -196,6 +200,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 300,Flamingoland,England,Twistosaurus,24,flamingoland,twistosaurus,13.4,1831,https://captaincoaster.com/en/coasters/2636/twistosaurus-flamingo-land,6852,operating,27,NA
 300,Flamingoland,England,Sik,19,flamingoland,sik,82.8,307,https://captaincoaster.com/en/coasters/3355/sik-flamingo-land,15277,operating,85,NA
 337,Fuji-Q Highland,Japan,ZOKKON,63,fujiqhighland,zokkon,78.6,367,https://captaincoaster.com/en/coasters/3405/zokkon-fuji-q-highland,50789,operating,73,155
+337,Fuji-Q Highland,Japan,Eejanaika - 4th Dimension Hypercoaster,45,fujiqhighland,eejanaika,99.5,8,https://captaincoaster.com/en/coasters/716/eejanaika-fuji-q-highland,427,operating,126,130
 340,Genting SkyWorlds,Malaysia,Samba Gliders,22,gentingskyworlds,sambagliders,28.8,1382,https://captaincoaster.com/en/coasters/4633/samba-gliders-genting-skyworlds,71415,operating,NA,NA
 340,Genting SkyWorlds,Malaysia,Acorn Adventure,18,gentingskyworlds,acornadventure,50.4,912,https://captaincoaster.com/en/coasters/4631/acorn-adventure-genting-skyworlds,71414,operating,NA,NA
 15,Hersheypark,United States,Candymonium,44,hersheypark,candymonium,91.9,136,https://captaincoaster.com/en/coasters/3069/candymonium-hersheypark,13866,operating,122.3,146
@@ -212,6 +217,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 314,Knoebels,United States,Black Diamond,10,knoebels,blackdiamond,38.3,1174,https://captaincoaster.com/en/coasters/3276/black-diamond-knoebels,NA,NA,NA,NA
 303,Le Pal,France,Yukon Quad,24,lepal,yukonquad,86.6,233,https://captaincoaster.com/en/coasters/2115/yukon-quad-le-pal,11811,operating,85,NA
 303,Le Pal,France,Fjord Explorer,21,lepal,fjordexplorer,72.9,477,https://captaincoaster.com/en/coasters/3274/fjord-explorer-le-pal,78543,operating,79,NA
+11,Liseberg,Sweden,[Archived] Helix,26,liseberg,helix,98.2,31,https://captaincoaster.com/en/coasters/2135/helix-liseberg,5232,operating,100,130
 336,Nigloland,France,Noisette Express,23,nigloland,noisetteexpress,40.2,1131,https://captaincoaster.com/en/coasters/3172/noisette-express-nigloland,54278,operating,NA,80
 336,Nigloland,France,GoldMine Train,19,nigloland,goldminetrain,38.7,1166,https://captaincoaster.com/en/coasters/70/goldmine-train-nigloland,46350,operating,NA,NA
 336,Nigloland,France,Krampus Expédition,18,nigloland,krampusexpedition,65.2,604,https://captaincoaster.com/en/coasters/3738/krampus-expedition-nigloland,31708,operating,79,240
@@ -264,9 +270,11 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 54,Plopsaland Belgium,Belgium,Heidi The Ride,21,plopsalandbelgium,heiditheride,78.7,365,https://captaincoaster.com/en/coasters/2185/heidi-the-ride-plopsaland-de-panne,10260,operating,71,NA
 54,Plopsaland Belgium,Belgium,K3 Roller Skater,16,plopsalandbelgium,k3rollerskater,15.5,1751,https://captaincoaster.com/en/coasters/764/k3-roller-skater-plopsaland-de-panne,10363,operating,45.9,66
 54,Plopsaland Belgium,Belgium,SuperSplash,14,plopsalandbelgium,supersplash,36.8,1209,https://captaincoaster.com/en/coasters/765/supersplash-plopsaland-de-panne,10230,operating,70,NA
+54,Plopsaland Belgium,Belgium,The Ride to Happiness by Tomorrowland,14,plopsalandbelgium,ridetohappiness,99.7,6,https://captaincoaster.com/en/coasters/3308/ride-to-happiness-plopsaland-de-panne,NA,NA,NA,NA
 54,Plopsaland Belgium,Belgium,Anubis The Ride,13,plopsalandbelgium,anubistheride,82.5,312,https://captaincoaster.com/en/coasters/1626/anubis-the-ride-plopsaland-de-panne,3761,operating,90,NA
 54,Plopsaland Belgium,Belgium,Draconis,11,plopsalandbelgium,draconis,26.1,1460,https://captaincoaster.com/en/coasters/763/plopsaland-de-panne-draconis,2807,operating,36,NA
 54,Plopsaland Belgium,Belgium,#LikeMe Coaster,10,plopsalandbelgium,likemecoaster,8.2,1955,https://captaincoaster.com/en/coasters/762/likeme-coaster-plopsaland-de-panne,10229,operating,36,NA
+302,Plopsaland Deutschland,Germany,bigFM Expedition GeForce,9,plopsalanddeutschland,expeditiongeforce,97.9,35,https://captaincoaster.com/en/coasters/21/expedition-geforce-holiday-park,198,operating,120,75
 302,Plopsaland Deutschland,Germany,Sky Scream,3,plopsalanddeutschland,skyscream,79.7,353,https://captaincoaster.com/en/coasters/2179/sky-scream-holiday-park,7226,operating,100,NA
 277,Ferrari Land,Spain,Red Force,55,ferrariland,redforce,93.2,113,https://captaincoaster.com/en/coasters/2190/red-force-ferrari-land,8547,operating,180,24
 19,PortAventura Park,Spain,Furius Baco,51,portaventurapark,furiusbaco,76.1,412,https://captaincoaster.com/en/coasters/923/furius-baco-portaventura-park,234,operating,135,55
@@ -279,8 +287,8 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 24,Busch Gardens Tampa,United States,Cheetah Hunt,37,buschgardenstampa,cheetahhunt,88.3,201,https://captaincoaster.com/en/coasters/1880/cheetah-hunt-busch-gardens-tampa,1875,operating,96.6,NA
 24,Busch Gardens Tampa,United States,Cobra's Curse,31,buschgardenstampa,cobrascurse,67.3,570,https://captaincoaster.com/en/coasters/2350/cobra-s-curse-busch-gardens-tampa,10389,operating,64.4,210
 24,Busch Gardens Tampa,United States,Iron Gwazi,29,buschgardenstampa,irongwazi,99.8,3,https://captaincoaster.com/en/coasters/3056/iron-gwazi-busch-gardens-tampa,14090,operating,122.3,110
-24,Busch Gardens Tampa,United States,Phoenix Rising,17,buschgardenstampa,phoenixrising,45.2,1019,https://captaincoaster.com/en/coasters/6043/phoenix-rising-busch-gardens-tampa,51707,operating,72.4,NA
 24,Busch Gardens Tampa,United States,SheiKra,17,buschgardenstampa,sheikra,90,170,https://captaincoaster.com/en/coasters/176/sheikra-busch-gardens-tampa,915,operating,112.7,140
+24,Busch Gardens Tampa,United States,Phoenix Rising,16,buschgardenstampa,phoenixrising,45.2,1019,https://captaincoaster.com/en/coasters/6043/phoenix-rising-busch-gardens-tampa,51707,operating,72.4,NA
 24,Busch Gardens Tampa,United States,Tigris,16,buschgardenstampa,tigris,68.1,548,https://captaincoaster.com/en/coasters/3055/tigris-busch-gardens-tampa,13838,operating,99.8,NA
 24,Busch Gardens Tampa,United States,Montu,14,buschgardenstampa,montu,95.1,83,https://captaincoaster.com/en/coasters/284/montu-busch-gardens-tampa,910,operating,96.6,180
 24,Busch Gardens Tampa,United States,Air Grover,6,buschgardenstampa,airgrover,3.3,2067,https://captaincoaster.com/en/coasters/1914/air-grover-busch-gardens-tampa,903,operating,35.4,NA
@@ -408,25 +416,27 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key,coaster_score,wor
 34,Six Flags Over Texas,United States,Runaway Mine Train,13,sixflagsovertexas,runawayminetrain,23.6,1520,https://captaincoaster.com/en/coasters/416/runaway-mine-train-six-flags-over-texas,474,operating,43.5,180
 34,Six Flags Over Texas,United States,Shock Wave,11,sixflagsovertexas,shockwave,78.1,375,https://captaincoaster.com/en/coasters/418/six-flags-over-texas-shock-wave,477,standing_but_not_operating,96.6,120
 34,Six Flags Over Texas,United States,Judge Roy Scream,9,sixflagsovertexas,judgeroyscream,42.5,1073,https://captaincoaster.com/en/coasters/419/judge-roy-scream-six-flags-over-texas,465,operating,72.4,90
-335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,26,sixflagsqiddiyacity,falconsflight,100,1,https://captaincoaster.com/en/coasters/5906/six-flags-qiddiya-city-falcons-flight,41256,operating,250,NA
+335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,27,sixflagsqiddiyacity,falconsflight,100,1,https://captaincoaster.com/en/coasters/5906/six-flags-qiddiya-city-falcons-flight,41256,operating,250,NA
 335,Six Flags Qiddiya City,Saudi Arabia,Colossus,12,sixflagsqiddiyacity,colossus,94.8,89,https://captaincoaster.com/en/coasters/5911/colossus-six-flags-qiddiya,52276,operating,NA,NA
 335,Six Flags Qiddiya City,Saudi Arabia,Iron Rattler,11,sixflagsqiddiyacity,ironrattler,98.2,32,https://captaincoaster.com/en/coasters/5914/iron-rattler-six-flags-qiddiya,60227,operating,118,NA
 335,Six Flags Qiddiya City,Saudi Arabia,Sea Stallion,11,sixflagsqiddiyacity,seastallion,40.8,1113,https://captaincoaster.com/en/coasters/5916/sea-stallion-six-flags-qiddiya,63203,operating,70,63
 335,Six Flags Qiddiya City,Saudi Arabia,Spitfire,9,sixflagsqiddiyacity,spitfire,93.5,109,https://captaincoaster.com/en/coasters/5912/spitfire-six-flags-qiddiya,60233,operating,127,NA
 335,Six Flags Qiddiya City,Saudi Arabia,Saw Mill Falls,7,sixflagsqiddiyacity,sawmillfalls,46.6,979,https://captaincoaster.com/en/coasters/5915/saw-mill-falls-six-flags-qiddiya,69650,operating,NA,NA
 335,Six Flags Qiddiya City,Saudi Arabia,Twilight Express,5,sixflagsqiddiyacity,twilightexpress,23.6,1519,https://captaincoaster.com/en/coasters/5913/six-flags-qiddiya-city-twilight-express,68070,operating,40,NA
+64,Islands Of Adventure At Universal Orlando,United States,Jurassic World VelociCoaster,56,universalislandsofadventure,jurassicworldvelocicoaster,99.7,4,https://captaincoaster.com/en/coasters/3144/velocicoaster-universal-studios-islands-of-adventure,NA,NA,NA,NA
 328,Universal Studios Beijing,China,Jurassic Flyers,63,universalstudiosbeijing,jurassicflyers,50.8,904,https://captaincoaster.com/en/coasters/4021/jurassic-flyers-universal-studios-beijing,41887,operating,NA,NA
 328,Universal Studios Beijing,China,Flight of the Hippogriff™,53,universalstudiosbeijing,flightofthehippogriff,27.8,1411,https://captaincoaster.com/en/coasters/4022/flight-of-the-hippogriff-universal-studios-beijing,41386,operating,NA,NA
 328,Universal Studios Beijing,China,Loop-Dee Doop-Dee,42,universalstudiosbeijing,loopdeedoopdee,16.2,1730,https://captaincoaster.com/en/coasters/4036/loop-dee-doop-dee-universal-studios-beijing,41387,operating,NA,NA
 328,Universal Studios Beijing,China,Decepticoaster,29,universalstudiosbeijing,decepticoaster,86.7,231,https://captaincoaster.com/en/coasters/4020/decepticoaster-universal-studios-beijing,29802,operating,108,135
-66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,92,universalstudioshollywood,fastfurioushollywooddrift,97.5,44,https://captaincoaster.com/en/coasters/5956/universal-studios-hollywood-fast-furious-hollywood-drift,64201,operating,115.9,NA
+66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,91,universalstudioshollywood,fastfurioushollywooddrift,97.5,44,https://captaincoaster.com/en/coasters/5956/universal-studios-hollywood-fast-furious-hollywood-drift,64201,operating,115.9,NA
 66,Universal Studios Hollywood,United States,Revenge of the Mummy – The Ride,28,universalstudioshollywood,revengeofthemummytheride,79.7,351,https://captaincoaster.com/en/coasters/2361/revenge-of-the-mummy-the-ride-universal-studios-hollywood,9769,operating,64.4,NA
 66,Universal Studios Hollywood,United States,Flight of the Hippogriff™,18,universalstudioshollywood,flightofthehippogriff,27.3,1427,https://captaincoaster.com/en/coasters/2360/flight-of-the-hippogriff-universal-studios-hollywood,10755,operating,NA,NA
 284,Universal Studios Japan,Japan,Mine Cart Madness™,142,universalstudiosjapan,minecartmadness,69.1,540,https://captaincoaster.com/en/coasters/5471/universal-studios-japan-mine-cart-madness,60539,operating,NA,NA
 284,Universal Studios Japan,Japan,Flight of the Hippogriff™,76,universalstudiosjapan,flightofthehippogriff,24.7,1498,https://captaincoaster.com/en/coasters/2355/flight-of-the-hippogriff-universal-studios-japan,9252,operating,NA,NA
 284,Universal Studios Japan,Japan,Hollywood Dream - The Ride,66,universalstudiosjapan,hollywooddreamtheride,90.5,161,https://captaincoaster.com/en/coasters/924/hollywood-dream-the-ride-universal-studios-japan,10238,operating,90,151
+284,Universal Studios Japan,Japan,The Flying Dinosaur,59,universalstudiosjapan,flyingdinosaur,98.1,33,https://captaincoaster.com/en/coasters/2354/flying-dinosaur-universal-studios-japan,10517,operating,99.8,NA
 284,Universal Studios Japan,Japan,Snoopy's Flying Ace Adventure,42,universalstudiosjapan,snoopysflyingaceadventure,15.4,1755,https://captaincoaster.com/en/coasters/6702/universal-studios-japan-snoopys-flying-ace-adventure,67856,operating,NA,NA
-342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,42,warnerbrosmovieworld,dcrivalshypercoaster,97,51,https://captaincoaster.com/en/coasters/2186/dc-rivals-hypercoaster-warner-bros-movie-world,11359,operating,115,NA
+342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,43,warnerbrosmovieworld,dcrivalshypercoaster,97,51,https://captaincoaster.com/en/coasters/2186/dc-rivals-hypercoaster-warner-bros-movie-world,11359,operating,115,NA
 342,Warner Bros. Movie World,Australia,SCOOBY-DOO! Spooky Coaster,42,warnerbrosmovieworld,scoobydoospookycoaster,54.3,828,https://captaincoaster.com/en/coasters/999/scooby-doo-spooky-coaster-warner-bros-movie-world,10007,operating,NA,NA
 342,Warner Bros. Movie World,Australia,SUPERMAN Escape,29,warnerbrosmovieworld,supermanescape,85.5,263,https://captaincoaster.com/en/coasters/996/superman-escape-warner-bros-movie-world,2033,operating,100,NA
 342,Warner Bros. Movie World,Australia,Flight of the Wicked Witch,25,warnerbrosmovieworld,flightofthewickedwitch,43.6,1047,https://captaincoaster.com/en/coasters/5735/flight-of-the-wicked-witch,54178,operating,67,NA

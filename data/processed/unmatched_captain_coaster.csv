@@ -1,23 +1,13 @@
 park_name,ride,coaster_score,world_rank,coaster_url,park_key,ride_key
-Universal Islands of Adventure,VelociCoaster,99.7,4,https://captaincoaster.com/en/coasters/3144/velocicoaster-universal-studios-islands-of-adventure,universalislandsofadventure,velocicoaster
-Energylandia,Zadra,99.7,5,https://captaincoaster.com/en/coasters/2832/zadra-energylandia,energylandia,zadra
-Plopsaland Belgium,Ride to Happiness,99.7,6,https://captaincoaster.com/en/coasters/3308/ride-to-happiness-plopsaland-de-panne,plopsalandbelgium,ridetohappiness
 Fun Spot America Atlanta,ArieForce One,99.6,7,https://captaincoaster.com/en/coasters/5356/arieforce-one-fun-spot-america-atlanta,funspotamericaatlanta,arieforceone
-Fuji-Q Highland,Eejanaika,99.5,8,https://captaincoaster.com/en/coasters/716/eejanaika-fuji-q-highland,fujiqhighland,eejanaika
 Universal Epic Universe,Stardust Racers (Green),99.5,9,https://captaincoaster.com/en/coasters/5702/universal-epic-universe-stardust-racers-green,universalepicuniverse,stardustracersgreen
 China Dinosaurs Park,Dinoconda,99.4,10,https://captaincoaster.com/en/coasters/1981/dinoconda-china-dinosaurs-park,chinadinosaurspark,dinoconda
 Universal Epic Universe,Stardust Racers (Yellow),99.4,11,https://captaincoaster.com/en/coasters/3275/universal-epic-universe-stardust-racers-yellow,universalepicuniverse,stardustracersyellow
 Linnanmäki,Taiga,99.3,12,https://captaincoaster.com/en/coasters/2827/taiga-linnanmaki,linnanmaki,taiga
 Nagashima Spa Land,Hakugei,99.3,13,https://captaincoaster.com/en/coasters/2898/hakugei-nagashima-spa-land,nagashimaspaland,hakugei
-Europa Park,Voltron,99.1,17,https://captaincoaster.com/en/coasters/5403/voltron-europa-park,europapark,voltron
-Parc Astérix,Toutatis,98.9,20,https://captaincoaster.com/en/coasters/3044/toutatis-parc-asterix,parcasterix,toutatis
 Kolmården,Wildfire,98.8,22,https://captaincoaster.com/en/coasters/2183/wildfire-kolmarden,kolmarden,wildfire
 Suzhou Amusement Land Forest World,Beyond the Cloud,98.5,26,https://captaincoaster.com/en/coasters/4052/beyond-the-cloud-suzhou-amusement-land-forest-world,suzhouamusementlandforestworld,beyondthecloud
-Energylandia,Hyperion,98.5,27,https://captaincoaster.com/en/coasters/2245/hyperion-energylandia,energylandia,hyperion
 Holiday World,Voyage,98.3,30,https://captaincoaster.com/en/coasters/494/holiday-world-voyage,holidayworld,voyage
-Liseberg,Helix,98.2,31,https://captaincoaster.com/en/coasters/2135/helix-liseberg,liseberg,helix
-Universal Studios Japan,Flying Dinosaur,98.1,33,https://captaincoaster.com/en/coasters/2354/flying-dinosaur-universal-studios-japan,universalstudiosjapan,flyingdinosaur
-Plopsaland Deutschland,Expedition GeForce,97.9,35,https://captaincoaster.com/en/coasters/21/expedition-geforce-holiday-park,plopsalanddeutschland,expeditiongeforce
 Six Flags Magic Mountain,X2,97.7,41,https://captaincoaster.com/en/coasters/178/x2-six-flags-magic-mountain,sixflagsmagicmountain,x2
 Hansa-Park,Schwur des Kärnan,97.4,46,https://captaincoaster.com/en/coasters/2292/schwur-des-karnan-hansa-park,hansapark,schwurdeskarnan
 Legendia,Lech Coaster,97.2,48,https://captaincoaster.com/en/coasters/2247/lech-coaster-legendia-slaskie-wesole-miasteczko,legendia,lechcoaster
@@ -808,7 +798,7 @@ Cedar Point,Mantis,40.1,1135,https://captaincoaster.com/en/coasters/3183/mantis-
 Balatonibob Szabadidőpark,Tunnel Track,40,1136,https://captaincoaster.com/en/coasters/4057/tunnel-track-balatonibob-szabadidopark,balatonibobszabadidopark,tunneltrack
 Fort Fun Abenteuerland,Speedsnake FREE,39.7,1138,https://captaincoaster.com/en/coasters/905/speedsnake-free-fort-fun-abenteuerland,fortfunabenteuerland,speedsnakefree
 Ryan Crow,Spinning Coaster / Ice Mountain Coaster,39.7,1139,https://captaincoaster.com/en/coasters/2885/ryan-crow-spinning-coaster-ice-mountain-coaster,ryancrow,spinningcoastericemountaincoaster
-Busch Gardens Tampa,Gwazi - Lion,39.6,1141,https://captaincoaster.com/en/coasters/490/gwazi-lion-busch-gardens-tampa,buschgardenstampa,gwazilion
+Busch Gardens Tampa Bay,Gwazi - Lion,39.6,1141,https://captaincoaster.com/en/coasters/490/gwazi-lion-busch-gardens-tampa,buschgardenstampabay,gwazilion
 Lagunasia,Pirates' Blast,39.6,1143,https://captaincoaster.com/en/coasters/1065/pirates-blast-lagunasia,lagunasia,piratesblast
 Les Menuires,Mine,39.6,1144,https://captaincoaster.com/en/coasters/3091/les-menuires-mine,lesmenuires,mine
 Six Flags Great Escape,Alpine Bobsled,39.6,1145,https://captaincoaster.com/en/coasters/272/alpine-bobsled-great-escape,sixflagsgreatescape,alpinebobsled

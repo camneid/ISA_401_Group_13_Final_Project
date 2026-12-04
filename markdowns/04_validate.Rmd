@@ -15,7 +15,7 @@ knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 
 This document validates the datasets produced during the cleaning and merging stages of our ISA 401 project.
 
-Our goal is to determine whether the merged roller coaster data is accurate, consistent, and sufficientlycomplete for analyzing amusement parks.
+Our goal is to determine whether the merged roller coaster data is accurate, consistent, and sufficiently complete for analyzing amusement parks.
 
 To do this we evaluated duplicate records, numerical values, matching accuracy, missing data, operating status, and coverage across the three sources.
 

@@ -521,7 +521,7 @@ tibble(
 <tbody>
 <tr class="odd">
 <td align="left">Queue Times</td>
-<td align="right">3156</td>
+<td align="right">3155</td>
 </tr>
 <tr class="even">
 <td align="left">Captain Coaster</td>
@@ -529,7 +529,7 @@ tibble(
 </tr>
 <tr class="odd">
 <td align="left">Coasterpedia</td>
-<td align="right">4425</td>
+<td align="right">4427</td>
 </tr>
 </tbody>
 </table>
@@ -602,8 +602,8 @@ kable(key_summary, caption = &quot;Records available for exact matching&quot;)</
 <tbody>
 <tr class="odd">
 <td align="left">Queue Times</td>
-<td align="right">3156</td>
-<td align="right">3152</td>
+<td align="right">3155</td>
+<td align="right">3151</td>
 <td align="right">2</td>
 </tr>
 <tr class="even">
@@ -640,11 +640,11 @@ prevent accidental many-to-many matches.</p>
 combined_updated &lt;- exact_matches
 
 cat(&quot;Queue Times rows before join:&quot;, nrow(queue_unique), &quot;\n&quot;)</code></pre>
-<pre><code>## Queue Times rows before join: 3152</code></pre>
+<pre><code>## Queue Times rows before join: 3151</code></pre>
 <pre class="r"><code>cat(&quot;Captain Coaster rows before join:&quot;, nrow(captain_unique), &quot;\n&quot;)</code></pre>
 <pre><code>## Captain Coaster rows before join: 2114</code></pre>
 <pre class="r"><code>cat(&quot;Rows in two-source matched dataset:&quot;, nrow(combined_updated), &quot;\n&quot;)</code></pre>
-<pre><code>## Rows in two-source matched dataset: 443</code></pre>
+<pre><code>## Rows in two-source matched dataset: 453</code></pre>
 </div>
 <div id="check-the-exact-join" class="section level3">
 <h3>2.3 Check the exact join</h3>
@@ -684,15 +684,15 @@ kable(join_summary, caption = &quot;Rows before and after the exact join&quot;)<
 <tbody>
 <tr class="odd">
 <td align="left">Queue Times</td>
-<td align="right">3152</td>
-<td align="right">443</td>
-<td align="right">2709</td>
+<td align="right">3151</td>
+<td align="right">453</td>
+<td align="right">2698</td>
 </tr>
 <tr class="even">
 <td align="left">Captain Coaster</td>
 <td align="right">2114</td>
-<td align="right">443</td>
-<td align="right">1671</td>
+<td align="right">453</td>
+<td align="right">1661</td>
 </tr>
 </tbody>
 </table>
@@ -701,17 +701,17 @@ kable(join_summary, caption = &quot;Rows before and after the exact join&quot;)<
 <pre class="r"><code>cat(&quot;Ambiguous Captain Coaster key groups:&quot;, nrow(captain_duplicates), &quot;\n&quot;)</code></pre>
 <pre><code>## Ambiguous Captain Coaster key groups: 0</code></pre>
 <pre class="r"><code>cat(&quot;Unmatched Queue Times rows:&quot;, nrow(unmatched_queue), &quot;\n&quot;)</code></pre>
-<pre><code>## Unmatched Queue Times rows: 2709</code></pre>
+<pre><code>## Unmatched Queue Times rows: 2698</code></pre>
 <pre class="r"><code>cat(&quot;Unmatched Captain Coaster rows:&quot;, nrow(unmatched_captain), &quot;\n&quot;)</code></pre>
-<pre><code>## Unmatched Captain Coaster rows: 1671</code></pre>
+<pre><code>## Unmatched Captain Coaster rows: 1661</code></pre>
 <pre class="r"><code>cat(&quot;Exact matched records:&quot;, nrow(combined_updated), &quot;\n&quot;)</code></pre>
-<pre><code>## Exact matched records: 443</code></pre>
+<pre><code>## Exact matched records: 453</code></pre>
 <pre class="r"><code>cat(
   &quot;Parks represented by exact matches:&quot;,
   n_distinct(combined_updated$park_key),
   &quot;\n&quot;
 )</code></pre>
-<pre><code>## Parks represented by exact matches: 75</code></pre>
+<pre><code>## Parks represented by exact matches: 79</code></pre>
 </div>
 </div>
 <div id="prepare-coasterpedia-for-fuzzy-matching" class="section level2">
@@ -760,10 +760,10 @@ captain_match &lt;- captain_clean |&gt;
 
 cat(&quot;Coasterpedia records prepared for matching:&quot;,
     nrow(coasterpedia_match), &quot;\n&quot;)</code></pre>
-<pre><code>## Coasterpedia records prepared for matching: 4057</code></pre>
+<pre><code>## Coasterpedia records prepared for matching: 4058</code></pre>
 <pre class="r"><code>cat(&quot;Captain Coaster records prepared for matching:&quot;,
     nrow(captain_match), &quot;\n&quot;)</code></pre>
-<pre><code>## Captain Coaster records prepared for matching: 443</code></pre>
+<pre><code>## Captain Coaster records prepared for matching: 453</code></pre>
 </div>
 </div>
 <div id="generate-coasterpedia-fuzzy-match-suggestions" class="section level2">
@@ -1147,12 +1147,12 @@ kable(
   &quot;Coasterpedia candidate pairs:&quot;,
   nrow(coasterpedia_matches), &quot;\n&quot;
 )</code></pre>
-<pre><code>## Coasterpedia candidate pairs: 1269</code></pre>
+<pre><code>## Coasterpedia candidate pairs: 1299</code></pre>
 <pre class="r"><code>cat(
   &quot;High-similarity pairs:&quot;,
   nrow(coasterpedia_strong_matches), &quot;\n&quot;
 )</code></pre>
-<pre><code>## High-similarity pairs: 413</code></pre>
+<pre><code>## High-similarity pairs: 420</code></pre>
 <p>Export the high-similarity suggestions for review. The
 <code>approved</code> column should be filled with <code>yes</code> only
 when the records have been manually confirmed to represent the same
@@ -1224,17 +1224,17 @@ cat(
   &quot;Total matched coaster records:&quot;,
   nrow(combined_three_sources), &quot;\n&quot;
 )</code></pre>
-<pre><code>## Total matched coaster records: 443</code></pre>
+<pre><code>## Total matched coaster records: 453</code></pre>
 <pre class="r"><code>cat(
   &quot;With Coasterpedia metadata:&quot;,
   sum(!is.na(combined_three_sources$coasterpedia_id)), &quot;\n&quot;
 )</code></pre>
-<pre><code>## With Coasterpedia metadata: 412</code></pre>
+<pre><code>## With Coasterpedia metadata: 419</code></pre>
 <pre class="r"><code>cat(
   &quot;Without an approved Coasterpedia match:&quot;,
   sum(is.na(combined_three_sources$coasterpedia_id)), &quot;\n&quot;
 )</code></pre>
-<pre><code>## Without an approved Coasterpedia match: 31</code></pre>
+<pre><code>## Without an approved Coasterpedia match: 34</code></pre>
 <pre class="r"><code>kable(
   combined_three_sources |&gt;
     summarise(
@@ -1255,9 +1255,9 @@ cat(
 </thead>
 <tbody>
 <tr class="odd">
-<td align="right">443</td>
-<td align="right">412</td>
-<td align="right">31</td>
+<td align="right">453</td>
+<td align="right">419</td>
+<td align="right">34</td>
 </tr>
 </tbody>
 </table>

@@ -139,6 +139,35 @@ queue_clean <- queue_clean |>
     ride_key
   )
 
+# Manually update certain top ranked coaster keys to match
+queue_clean <- queue_clean |>
+  mutate(
+    ride_key = case_when(
+      ride == "The Ride to Happiness by Tomorrowland" ~ "ridetohappiness",
+      ride == "Zadra (154)" ~ "zadra",
+      ride == "Eejanaika - 4th Dimension Hypercoaster" ~ "eejanaika",
+      ride == "Stardust Racers" ~ "stardustracersgreen",
+      ride == "Voltron Nevera powered by Rimac" ~ "voltron",
+      ride == "By Toutatis!" ~ "toutatis",
+      ride == "Hyperion (141)" ~ "hyperion",
+      ride == "[Archived] Helix" ~ "helix",
+      ride == "The Flying Dinosaur" ~ "flyingdinosaur",
+      ride == "bigFM Expedition GeForce" ~ "expeditiongeforce",
+      ride == "[Archived] Helix" ~ "helix",
+      ride == "[Archived] Helix" ~ "helix",
+      TRUE ~ ride_key
+    )
+  )
+
+queue_clean <- queue_clean |>
+  mutate(
+    park_key = case_when(
+      ride == "Jurassic World VelociCoaster" ~
+        "universalislandsofadventure",
+      TRUE ~ park_key
+    )
+  )
+
 # Check for remaining duplicate matching keys
 queue_duplicates <- queue_clean |>
   count(park_key, ride_key) |>
@@ -178,6 +207,14 @@ captain_clean <- captain_raw |>
 
     park_key = clean_name(park_name),
     ride_key = clean_name(ride)
+  )
+
+captain_clean <- captain_clean |>
+  mutate(
+    ride_key = case_when(
+      ride == "VelociCoaster" ~ "jurassicworldvelocicoaster",
+      TRUE ~ ride_key
+    )
   )
 
 # Identify duplicated coaster URLs

@@ -18,6 +18,7 @@ sixflagsqiddiyacity,Six Flags Qiddiya City,8,7,7,87.5,TRUE
 worldsoffun,Worlds of Fun,8,7,7,87.5,TRUE
 djurssommerland,Djurs Sommerland,7,6,6,85.71,TRUE
 parquewarnermadrid,Parque Warner Madrid,7,6,6,85.71,TRUE
+universalstudiosjapan,Universal Studios Japan,6,5,5,83.33,TRUE
 walibibelgium,Walibi Belgium,12,10,10,83.33,TRUE
 walibirhonealpes,Walibi Rhône-Alpes,6,5,5,83.33,TRUE
 chessingtonworldofadventures,Chessington World of Adventures,5,4,4,80,TRUE
@@ -41,22 +42,21 @@ knottsberryfarm,Knott's Berry Farm,12,8,8,66.67,TRUE
 michigansadventure,Michigan's Adventure,6,4,4,66.67,TRUE
 shanghaidisneyland,Shanghai Disneyland,3,2,2,66.67,FALSE
 tokyodisneyland,Tokyo Disneyland,3,2,2,66.67,FALSE
-universalstudiosjapan,Universal Studios Japan,6,4,4,66.67,TRUE
 bobbejaanland,Bobbejaanland,11,7,7,63.64,TRUE
+plopsalandbelgium,Plopsaland Belgium,11,7,6,63.64,TRUE
 sixflagsdiscoverykingdom,Six Flags Discovery Kingdom,11,7,7,63.64,TRUE
 walibiholland,Walibi Holland,11,7,7,63.64,TRUE
 cedarpoint,Cedar Point,24,15,15,62.5,TRUE
 nigloland,Nigloland,8,5,5,62.5,TRUE
+buschgardenstampa,Busch Gardens Tampa,13,8,8,61.54,TRUE
 sixflagsnewengland,Six Flags New England,13,8,8,61.54,TRUE
 kingsdominion,Kings Dominion,18,11,11,61.11,TRUE
 californiasgreatamerica,California's Great America,10,6,6,60,TRUE
 dorneypark,Dorney Park,10,6,0,60,TRUE
+europapark,Europa Park,15,9,8,60,TRUE
 warnerbrosmovieworld,Warner Bros. Movie World,10,6,6,60,TRUE
-buschgardenstampa,Busch Gardens Tampa,14,8,8,57.14,TRUE
 seaworldsanantonio,SeaWorld San Antonio,7,4,4,57.14,TRUE
 portaventurapark,PortAventura Park,9,5,5,55.56,TRUE
-plopsalandbelgium,Plopsaland Belgium,11,6,6,54.55,TRUE
-europapark,Europa Park,15,8,8,53.33,TRUE
 bellewaerde,Bellewaerde,6,3,0,50,TRUE
 buschgardenswilliamsburg,Busch Gardens Williamsburg,14,7,7,50,TRUE
 kingsisland,Kings Island,22,11,11,50,TRUE
@@ -71,9 +71,13 @@ legolandflorida,Legoland Florida,5,2,2,40,FALSE
 legolandbillund,Legoland Billund,6,2,2,33.33,FALSE
 legolandcalifornia,Legoland California,3,1,1,33.33,FALSE
 lepal,Le Pal,6,2,2,33.33,FALSE
+plopsalanddeutschland,Plopsaland Deutschland,6,2,2,33.33,FALSE
+fujiqhighland,Fuji-Q Highland,9,2,2,22.22,FALSE
 efteling,Efteling,11,2,2,18.18,FALSE
-plopsalanddeutschland,Plopsaland Deutschland,6,1,1,16.67,FALSE
-fujiqhighland,Fuji-Q Highland,9,1,1,11.11,FALSE
+universalislandsofadventure,Universal Islands of Adventure,6,1,0,16.67,FALSE
+energylandia,Energylandia,14,2,2,14.29,FALSE
+liseberg,Liseberg,7,1,1,14.29,FALSE
+parcasterix,Parc Astérix,9,1,1,11.11,FALSE
 abiedanter,Abie Danter,1,0,0,0,FALSE
 adventurecityanaheim,Adventure City Anaheim,1,0,0,0,FALSE
 adventurecoastsouthport,Adventure Coast Southport,4,0,0,0,FALSE
@@ -142,6 +146,7 @@ breanthemepark,Brean Theme Park,3,0,0,0,FALSE
 brightonpalacepier,Brighton Palace Pier,2,0,0,0,FALSE
 brockencoaster,Brocken Coaster,1,0,0,0,FALSE
 buffalobillsresortcasino,Buffalo Bill's Resort & Casino,1,0,0,0,FALSE
+buschgardenstampabay,Busch Gardens Tampa Bay,1,0,0,0,FALSE
 camdenpark,Camden Park,1,0,0,0,FALSE
 camelbackmountainadventures,Camelback Mountain Adventures,1,0,0,0,FALSE
 camelotthemepark,Camelot Theme Park,1,0,0,0,FALSE
@@ -211,7 +216,6 @@ elitchgardens,Elitch Gardens,6,0,0,0,FALSE
 emeraldpark,Emerald Park,5,0,0,0,FALSE
 enakyowonderland,Enakyo Wonderland,3,0,0,0,FALSE
 enchantedforest,Enchanted Forest,2,0,0,0,FALSE
-energylandia,Energylandia,14,0,0,0,FALSE
 erlebnisarenaruhla,Erlebnis-Arena-Ruhla,1,0,0,0,FALSE
 erlebnisbergsternrodt,Erlebnisberg Sternrodt,1,0,0,0,FALSE
 erlebnisbocksberg,ErlebnisBocksBerg,1,0,0,0,FALSE
@@ -398,7 +402,6 @@ lesportesdumontblanc,Les Portes du Mont-Blanc,1,0,0,0,FALSE
 lightwatervalley,Lightwater Valley,4,0,0,0,FALSE
 lileauxgeants,L'Île aux Géants,1,0,0,0,FALSE
 linnanmaki,Linnanmäki,9,0,0,0,FALSE
-liseberg,Liseberg,7,0,0,0,FALSE
 littleamerricka,Little Amerricka,3,0,0,0,FALSE
 lostislandthemepark,Lost Island Theme Park,3,0,0,0,FALSE
 lostminemountaincoasterminigolf,Lost Mine Mountain Coaster & Mini-Golf,1,0,0,0,FALSE
@@ -475,7 +478,6 @@ ottobarth,Otto Barth,1,0,0,0,FALSE
 pacificpark,Pacific Park,1,0,0,0,FALSE
 palaceplayland,Palace Playland,1,0,0,0,FALSE
 papeaparc,Papéa Parc,3,0,0,0,FALSE
-parcasterix,Parc Astérix,9,0,0,0,FALSE
 parcdattractionsmarseillanplage,Parc d'Attractions Marseillan-Plage,2,0,0,0,FALSE
 parcdelavallee,Parc de la Vallée,1,0,0,0,FALSE
 parcdescombes,Parc des Combes,3,0,0,0,FALSE
@@ -621,7 +623,6 @@ tusenfryd,TusenFryd,6,0,0,0,FALSE
 twinlakespark,Twinlakes Park,1,0,0,0,FALSE
 tykkimaki,Tykkimäki,1,0,0,0,FALSE
 universalepicuniverse,Universal Epic Universe,5,0,0,0,FALSE
-universalislandsofadventure,Universal Islands of Adventure,6,0,0,0,FALSE
 universalstudiosflorida,Universal Studios Florida,4,0,0,0,FALSE
 universalstudiossingapore,Universal Studios Singapore,6,0,0,0,FALSE
 unknowncypriotshowman,Unknown Cypriot Showman,1,0,0,0,FALSE

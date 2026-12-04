@@ -377,7 +377,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 291,Futuroscope,France,Futuropolis,8,futuroscope,futuropolis
 291,Futuroscope,France,Pulse ! The Electric Odyssey,7,futuroscope,pulsetheelectricodyssey
 291,Futuroscope,France,The Greenhouse of Worlds,6,futuroscope,thegreenhouseofworlds
-9,Parc Astérix,France,By Toutatis!,57,parcasterix,bytoutatis
+9,Parc Astérix,France,By Toutatis!,57,parcasterix,toutatis
 9,Parc Astérix,France,Thunder 2 Zeus,52,parcasterix,thunder2zeus
 9,Parc Astérix,France,Osiris Convolvulis,49,parcasterix,osirisconvolvulis
 9,Parc Astérix,France,Justforkix,47,parcasterix,justforkix
@@ -465,7 +465,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 301,Walibi Rhône-Alpes,France,Les P'tits Chaudrons,2,walibirhonealpes,lesptitschaudrons
 301,Walibi Rhône-Alpes,France,Volt-O-Vent,2,walibirhonealpes,voltovent
 301,Walibi Rhône-Alpes,France,W.A.B Band Tour,2,walibirhonealpes,wabbandtour
-51,Europa-Park,Germany,Voltron Nevera powered by Rimac,37,europapark,voltronneverapoweredbyrimac
+51,Europa-Park,Germany,Voltron Nevera powered by Rimac,37,europapark,voltron
 51,Europa-Park,Germany,VirtualLine: Voltron Nevera powered by Rimac,34,europapark,virtuallinevoltronneverapoweredbyrimac
 51,Europa-Park,Germany,VirtualLine: Water Rollercoaster Poseidon,32,europapark,virtuallinewaterrollercoasterposeidon
 51,Europa-Park,Germany,VirtualLine: Voletarium,30,europapark,virtuallinevoletarium
@@ -826,13 +826,13 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 285,Legoland Japan,Japan,Submarine Adventure,8,legolandjapan,submarineadventure
 285,Legoland Japan,Japan,The Dragon,8,legolandjapan,thedragon
 285,Legoland Japan,Japan,Beetle Bounce,7,legolandjapan,beetlebounce
-285,Legoland Japan,Japan,Brick Party,7,legolandjapan,brickparty
 285,Legoland Japan,Japan,Cat Cloud Busters,7,legolandjapan,catcloudbusters
 285,Legoland Japan,Japan,City Airport,7,legolandjapan,cityairport
 285,Legoland Japan,Japan,Driving School,7,legolandjapan,drivingschool
 285,Legoland Japan,Japan,Lost Kingdom Adventure,7,legolandjapan,lostkingdomadventure
 285,Legoland Japan,Japan,Splash Battle,7,legolandjapan,splashbattle
 285,Legoland Japan,Japan,Anchors Away!,6,legolandjapan,anchorsaway
+285,Legoland Japan,Japan,Brick Party,6,legolandjapan,brickparty
 285,Legoland Japan,Japan,Cargo Ace,6,legolandjapan,cargoace
 285,Legoland Japan,Japan,DUPLO® Express,6,legolandjapan,duploexpress
 285,Legoland Japan,Japan,Merlin's Challenge,6,legolandjapan,merlinschallenge
@@ -920,7 +920,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 319,Beto Carrero World,Brazil,Rebuliço,34,betocarreroworld,rebulico
 319,Beto Carrero World,Brazil,Roda-Gigante,33,betocarreroworld,rodagigante
 319,Beto Carrero World,Brazil,Ferrovia DinoMagic,30,betocarreroworld,ferroviadinomagic
-319,Beto Carrero World,Brazil,NERF Arcade!,23,betocarreroworld,nerfarcade
+319,Beto Carrero World,Brazil,NERF Arcade!,22,betocarreroworld,nerfarcade
 319,Beto Carrero World,Brazil,Autopista (bate-bate),21,betocarreroworld,autopistabatebate
 319,Beto Carrero World,Brazil,Baby Elefante,18,betocarreroworld,babyelefante
 319,Beto Carrero World,Brazil,Montanha-russa Dum Dum,17,betocarreroworld,montanharussadumdum
@@ -1023,9 +1023,9 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 317,Energylandia,Poland,Space Booster (49),19,energylandia,spacebooster49
 317,Energylandia,Poland,Abyssus (184),18,energylandia,abyssus184
 317,Energylandia,Poland,Obsessive House,18,energylandia,obsessivehouse
-317,Energylandia,Poland,Zadra (154),18,energylandia,zadra154
+317,Energylandia,Poland,Zadra (154),18,energylandia,zadra
 317,Energylandia,Poland,Formula (73),17,energylandia,formula73
-317,Energylandia,Poland,Hyperion (141),17,energylandia,hyperion141
+317,Energylandia,Poland,Hyperion (141),17,energylandia,hyperion
 317,Energylandia,Poland,Kopalnia Zlota (40),17,energylandia,kopalniazlota40
 317,Energylandia,Poland,Speed (80),17,energylandia,speed80
 317,Energylandia,Poland,Aztec Swing (47),14,energylandia,aztecswing47
@@ -1116,7 +1116,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 337,Fuji-Q Highland,Japan,ZOKKON,63,fujiqhighland,zokkon
 337,Fuji-Q Highland,Japan,Attack on Titan THE RIDE,51,fujiqhighland,attackontitantheride
 337,Fuji-Q Highland,Japan,Takabisha - Steepest Roller Coaster,46,fujiqhighland,takabishasteepestrollercoaster
-337,Fuji-Q Highland,Japan,Eejanaika - 4th Dimension Hypercoaster,45,fujiqhighland,eejanaika4thdimensionhypercoaster
+337,Fuji-Q Highland,Japan,Eejanaika - 4th Dimension Hypercoaster,45,fujiqhighland,eejanaika
 337,Fuji-Q Highland,Japan,Nagashimasuka - Shoot the Chute,39,fujiqhighland,nagashimasukashootthechute
 337,Fuji-Q Highland,Japan,Fujiyama - King of Coasters,37,fujiqhighland,fujiyamakingofcoasters
 337,Fuji-Q Highland,Japan,Lisa and Gaspard Dairy of Sky Journey,36,fujiqhighland,lisaandgasparddairyofskyjourney
@@ -1380,7 +1380,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 11,Liseberg,Sweden,[Archived] Tomtebyn,31,liseberg,archivedtomtebyn
 11,Liseberg,Sweden,[Archived] Zombie,31,liseberg,archivedzombie
 11,Liseberg,Sweden,[Archived] Gasten,27,liseberg,archivedgasten
-11,Liseberg,Sweden,[Archived] Helix,26,liseberg,archivedhelix
+11,Liseberg,Sweden,[Archived] Helix,26,liseberg,helix
 11,Liseberg,Sweden,[Archived] Spökhotellet Gasten,26,liseberg,archivedspokhotelletgasten
 11,Liseberg,Sweden,[Archived] The Experiment,25,liseberg,archivedtheexperiment
 11,Liseberg,Sweden,[Archived] Tomtehuset,25,liseberg,archivedtomtehuset
@@ -1807,7 +1807,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 54,Plopsaland Belgium,Belgium,DinoSplash,16,plopsalandbelgium,dinosplash
 54,Plopsaland Belgium,Belgium,K3 Roller Skater,16,plopsalandbelgium,k3rollerskater
 54,Plopsaland Belgium,Belgium,SuperSplash,14,plopsalandbelgium,supersplash
-54,Plopsaland Belgium,Belgium,The Ride to Happiness by Tomorrowland,14,plopsalandbelgium,theridetohappinessbytomorrowland
+54,Plopsaland Belgium,Belgium,The Ride to Happiness by Tomorrowland,14,plopsalandbelgium,ridetohappiness
 54,Plopsaland Belgium,Belgium,Anubis The Ride,13,plopsalandbelgium,anubistheride
 54,Plopsaland Belgium,Belgium,Bumba's World Trip,11,plopsalandbelgium,bumbasworldtrip
 54,Plopsaland Belgium,Belgium,Draconis,11,plopsalandbelgium,draconis
@@ -1859,7 +1859,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 302,Plopsaland Deutschland,Germany,Wickie Splash,19,plopsalanddeutschland,wickiesplash
 302,Plopsaland Deutschland,Germany,100% Wolf – The family roller coaster,12,plopsalanddeutschland,100wolfthefamilyrollercoaster
 302,Plopsaland Deutschland,Germany,The Big Wave,11,plopsalanddeutschland,thebigwave
-302,Plopsaland Deutschland,Germany,bigFM Expedition GeForce,9,plopsalanddeutschland,bigfmexpeditiongeforce
+302,Plopsaland Deutschland,Germany,bigFM Expedition GeForce,9,plopsalanddeutschland,expeditiongeforce
 302,Plopsaland Deutschland,Germany,Flower Tower,8,plopsalanddeutschland,flowertower
 302,Plopsaland Deutschland,Germany,Sky Fly,8,plopsalanddeutschland,skyfly
 302,Plopsaland Deutschland,Germany,Tabaluga’s Rollercoaster,7,plopsalanddeutschland,tabalugasrollercoaster
@@ -1969,10 +1969,10 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 125,Everland,South Korea,Racing Coaster,16,everland,racingcoaster
 125,Everland,South Korea,Sky Way(Bottom),16,everland,skywaybottom
 125,Everland,South Korea,Festival train,15,everland,festivaltrain
-125,Everland,South Korea,Flying Elephant,15,everland,flyingelephant
 125,Everland,South Korea,Magic Swing,15,everland,magicswing
 125,Everland,South Korea,Royal Jubilee Carousel,15,everland,royaljubileecarousel
 125,Everland,South Korea,Columbus Adventure,14,everland,columbusadventure
+125,Everland,South Korea,Flying Elephant,14,everland,flyingelephant
 125,Everland,South Korea,Human Sky(Top),14,everland,humanskytop
 125,Everland,South Korea,Sky Cruise(Bottom),14,everland,skycruisebottom
 125,Everland,South Korea,Championship Rodeo,13,everland,championshiprodeo
@@ -2006,8 +2006,8 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 24,Busch Gardens Tampa,United States,Ubanga-Banga Bumper Cars,26,buschgardenstampa,ubangabangabumpercars
 24,Busch Gardens Tampa,United States,Congo River Rapids,21,buschgardenstampa,congoriverrapids
 24,Busch Gardens Tampa,United States,Grand Caravan Carousel,18,buschgardenstampa,grandcaravancarousel
-24,Busch Gardens Tampa,United States,Phoenix Rising,17,buschgardenstampa,phoenixrising
 24,Busch Gardens Tampa,United States,SheiKra,17,buschgardenstampa,sheikra
+24,Busch Gardens Tampa,United States,Phoenix Rising,16,buschgardenstampa,phoenixrising
 24,Busch Gardens Tampa,United States,Tigris,16,buschgardenstampa,tigris
 24,Busch Gardens Tampa,United States,Montu,14,buschgardenstampa,montu
 24,Busch Gardens Tampa,United States,Serengeti Flyer,14,buschgardenstampa,serengetiflyer
@@ -2452,7 +2452,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 32,Six Flags Magic Mountain,United States,Taz’s Tazmanian Train Tours,3,sixflagsmagicmountain,tazstazmaniantraintours
 32,Six Flags Magic Mountain,United States,TEEN TITANS™ Turbo Spin,3,sixflagsmagicmountain,teentitansturbospin
 32,Six Flags Magic Mountain,United States,Camp Duck Amuck Fun Fort,2,sixflagsmagicmountain,campduckamuckfunfort
-47,Six Flags Mexico,Mexico,Crazanity,38,sixflagsmexico,crazanity
+47,Six Flags Mexico,Mexico,Crazanity,37,sixflagsmexico,crazanity
 47,Six Flags Mexico,Mexico,Medusa Steel Coaster,35,sixflagsmexico,medusasteelcoaster
 47,Six Flags Mexico,Mexico,The Joker,32,sixflagsmexico,thejoker
 47,Six Flags Mexico,Mexico,Superman El Último Escape,30,sixflagsmexico,supermanelultimoescape
@@ -2609,7 +2609,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 34,Six Flags Over Texas,United States,Cloud Bouncer,4,sixflagsovertexas,cloudbouncer
 34,Six Flags Over Texas,United States,Looney Tunes Adventure Camp,4,sixflagsovertexas,looneytunesadventurecamp
 34,Six Flags Over Texas,United States,Sylvester and Tweety Pounce and Bounce,4,sixflagsovertexas,sylvesterandtweetypounceandbounce
-335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,26,sixflagsqiddiyacity,falconsflight
+335,Six Flags Qiddiya City,Saudi Arabia,Falcons Flight,27,sixflagsqiddiyacity,falconsflight
 335,Six Flags Qiddiya City,Saudi Arabia,Sirocco Tower,14,sixflagsqiddiyacity,siroccotower
 335,Six Flags Qiddiya City,Saudi Arabia,Colossus,12,sixflagsqiddiyacity,colossus
 335,Six Flags Qiddiya City,Saudi Arabia,Gyrospin,12,sixflagsqiddiyacity,gyrospin
@@ -2662,13 +2662,13 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 334,Epic Universe,United States,Curse of the Werewolf,31,epicuniverse,curseofthewerewolf
 334,Epic Universe,United States,Dragon Racer's Rally,25,epicuniverse,dragonracersrally
 334,Epic Universe,United States,Yoshi's Adventure™,24,epicuniverse,yoshisadventure
-334,Epic Universe,United States,Stardust Racers,23,epicuniverse,stardustracers
+334,Epic Universe,United States,Stardust Racers,23,epicuniverse,stardustracersgreen
 334,Epic Universe,United States,Fyre Drill,20,epicuniverse,fyredrill
 334,Epic Universe,United States,Monsters Unchained: The Frankenstein Experiment,17,epicuniverse,monstersunchainedthefrankensteinexperiment
 334,Epic Universe,United States,Constellation Carousel,14,epicuniverse,constellationcarousel
 334,Epic Universe,United States,Bowser Jr. Challenge,6,epicuniverse,bowserjrchallenge
 64,Islands Of Adventure At Universal Orlando,United States,Hagrid's Magical Creatures Motorbike Adventure™,94,islandsofadventureatuniversalorlando,hagridsmagicalcreaturesmotorbikeadventure
-64,Islands Of Adventure At Universal Orlando,United States,Jurassic World VelociCoaster,56,islandsofadventureatuniversalorlando,jurassicworldvelocicoaster
+64,Islands Of Adventure At Universal Orlando,United States,Jurassic World VelociCoaster,56,universalislandsofadventure,jurassicworldvelocicoaster
 64,Islands Of Adventure At Universal Orlando,United States,Skull Island: Reign of Kong,35,islandsofadventureatuniversalorlando,skullislandreignofkong
 64,Islands Of Adventure At Universal Orlando,United States,Flight of the Hippogriff™,34,islandsofadventureatuniversalorlando,flightofthehippogriff
 64,Islands Of Adventure At Universal Orlando,United States,Harry Potter and the Forbidden Journey™,32,islandsofadventureatuniversalorlando,harrypotterandtheforbiddenjourney
@@ -2716,7 +2716,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 328,Universal Studios Beijing,China,Kung Fu Panda Journey of the Dragon Warrior,10,universalstudiosbeijing,kungfupandajourneyofthedragonwarrior
 328,Universal Studios Beijing,China,Carousel of Kung Fu Heroes,8,universalstudiosbeijing,carouselofkungfuheroes
 328,Universal Studios Beijing,China,Lights Camera Action!,5,universalstudiosbeijing,lightscameraaction
-66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,92,universalstudioshollywood,fastfurioushollywooddrift
+66,Universal Studios Hollywood,United States,Fast & Furious: Hollywood Drift,91,universalstudioshollywood,fastfurioushollywooddrift
 66,Universal Studios Hollywood,United States,Mario Kart™: Bowser’s Challenge,45,universalstudioshollywood,mariokartbowserschallenge
 66,Universal Studios Hollywood,United States,The Simpsons Ride™,37,universalstudioshollywood,thesimpsonsride
 66,Universal Studios Hollywood,United States,TRANSFORMERS™: The Ride-3D,34,universalstudioshollywood,transformerstheride3d
@@ -2738,7 +2738,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 284,Universal Studios Japan,Japan,Hollywood Dream - The Ride,66,universalstudiosjapan,hollywooddreamtheride
 284,Universal Studios Japan,Japan,Yoshi's Adventure™,64,universalstudiosjapan,yoshisadventure
 284,Universal Studios Japan,Japan,Harry Potter and the Forbidden Journey™,61,universalstudiosjapan,harrypotterandtheforbiddenjourney
-284,Universal Studios Japan,Japan,The Flying Dinosaur,59,universalstudiosjapan,theflyingdinosaur
+284,Universal Studios Japan,Japan,The Flying Dinosaur,59,universalstudiosjapan,flyingdinosaur
 284,Universal Studios Japan,Japan,Despicable Me Minion Mayhem,51,universalstudiosjapan,despicablememinionmayhem
 284,Universal Studios Japan,Japan,Space Fantasy – The Ride,43,universalstudiosjapan,spacefantasytheride
 284,Universal Studios Japan,Japan,Snoopy's Flying Ace Adventure,42,universalstudiosjapan,snoopysflyingaceadventure
@@ -2783,7 +2783,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 338,Sea World Gold Coast,Australia,Patrick's Jellyfish Frenzy,6,seaworldgoldcoast,patricksjellyfishfrenzy
 338,Sea World Gold Coast,Australia,Castaway Bay - The Reef,5,seaworldgoldcoast,castawaybaythereef
 338,Sea World Gold Coast,Australia,Vortex,5,seaworldgoldcoast,vortex
-342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,42,warnerbrosmovieworld,dcrivalshypercoaster
+342,Warner Bros. Movie World,Australia,DC Rivals HyperCoaster,43,warnerbrosmovieworld,dcrivalshypercoaster
 342,Warner Bros. Movie World,Australia,SCOOBY-DOO! Spooky Coaster,42,warnerbrosmovieworld,scoobydoospookycoaster
 342,Warner Bros. Movie World,Australia,Wild West Falls Adventure Ride,31,warnerbrosmovieworld,wildwestfallsadventureride
 342,Warner Bros. Movie World,Australia,SUPERMAN Escape,29,warnerbrosmovieworld,supermanescape
@@ -2808,13 +2808,13 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 146,Wet 'n' Wild Gold Coast,Australia,Kamikaze,19,wetnwildgoldcoast,kamikaze
 146,Wet 'n' Wild Gold Coast,Australia,Mammoth Falls,19,wetnwildgoldcoast,mammothfalls
 146,Wet 'n' Wild Gold Coast,Australia,River Rapids,19,wetnwildgoldcoast,riverrapids
+146,Wet 'n' Wild Gold Coast,Australia,Super 8 Aqua Racer,19,wetnwildgoldcoast,super8aquaracer
+146,Wet 'n' Wild Gold Coast,Australia,Tornado,19,wetnwildgoldcoast,tornado
 146,Wet 'n' Wild Gold Coast,Australia,Double Barrel,18,wetnwildgoldcoast,doublebarrel
-146,Wet 'n' Wild Gold Coast,Australia,Super 8 Aqua Racer,18,wetnwildgoldcoast,super8aquaracer
-146,Wet 'n' Wild Gold Coast,Australia,Tornado,18,wetnwildgoldcoast,tornado
-146,Wet 'n' Wild Gold Coast,Australia,Super Ripper,17,wetnwildgoldcoast,superripper
+146,Wet 'n' Wild Gold Coast,Australia,Super Ripper,18,wetnwildgoldcoast,superripper
 146,Wet 'n' Wild Gold Coast,Australia,Calypso Beach,10,wetnwildgoldcoast,calypsobeach
-146,Wet 'n' Wild Gold Coast,Australia,Whirlpool Springs,10,wetnwildgoldcoast,whirlpoolsprings
 146,Wet 'n' Wild Gold Coast,Australia,H2OASIS,9,wetnwildgoldcoast,h2oasis
+146,Wet 'n' Wild Gold Coast,Australia,Whirlpool Springs,9,wetnwildgoldcoast,whirlpoolsprings
 146,Wet 'n' Wild Gold Coast,Australia,Giant Wave Pool,8,wetnwildgoldcoast,giantwavepool
 146,Wet 'n' Wild Gold Coast,Australia,Wet'n'Wild Junior Slides,8,wetnwildgoldcoast,wetnwildjuniorslides
 8,Animal Kingdom,United States,Avatar Flight of Passage,80,animalkingdom,avatarflightofpassage
@@ -2932,7 +2932,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 16,Disneyland,United States,Space Mountain,46,disneyland,spacemountain
 16,Disneyland,United States,Indiana Jones™ Adventure,43,disneyland,indianajonesadventure
 16,Disneyland,United States,Matterhorn Bobsleds,40,disneyland,matterhornbobsleds
-16,Disneyland,United States,Tiana's Bayou Adventure,36,disneyland,tianasbayouadventure
+16,Disneyland,United States,Tiana's Bayou Adventure,35,disneyland,tianasbayouadventure
 16,Disneyland,United States,Mickey & Minnie's Runaway Railway,34,disneyland,mickeyminniesrunawayrailway
 16,Disneyland,United States,Haunted Mansion Holiday,33,disneyland,hauntedmansionholiday
 16,Disneyland,United States,Millennium Falcon: Smugglers Run,33,disneyland,millenniumfalconsmugglersrun
@@ -2968,10 +2968,10 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 16,Disneyland,United States,The Many Adventures of Winnie the Pooh,10,disneyland,themanyadventuresofwinniethepooh
 16,Disneyland,United States,Disneyland Railroad - New Orleans Square,9,disneyland,disneylandrailroadneworleanssquare
 16,Disneyland,United States,"Disneyland Railroad Main Street, U.S.A. Station",9,disneyland,disneylandrailroadmainstreetusastation
+16,Disneyland,United States,Disneyland Railroad - Tomorrowland,8,disneyland,disneylandrailroadtomorrowland
 16,Disneyland,United States,King Arthur Carrousel,8,disneyland,kingarthurcarrousel
 16,Disneyland,United States,Walt Disney's Enchanted Tiki Room,8,disneyland,waltdisneysenchantedtikiroom
 16,Disneyland,United States,Disneyland Monorail,7,disneyland,disneylandmonorail
-16,Disneyland,United States,Disneyland Railroad - Tomorrowland,7,disneyland,disneylandrailroadtomorrowland
 16,Disneyland,United States,Pirate's Lair on Tom Sawyer Island,5,disneyland,pirateslairontomsawyerisland
 31,Disneyland Hong Kong,Hong Kong,Meet LinaBell at Duffy and Friends Play House,74,disneylandhongkong,meetlinabellatduffyandfriendsplayhouse
 31,Disneyland Hong Kong,Hong Kong,Meet CookieAnn at Duffy and Friends Play House,56,disneylandhongkong,meetcookieannatduffyandfriendsplayhouse
@@ -3058,7 +3058,6 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 5,Epcot,United States,Turtle Talk With Crush,14,epcot,turtletalkwithcrush
 5,Epcot,United States,Awesome Planet,12,epcot,awesomeplanet
 5,Epcot,United States,Journey Into Imagination With Figment,12,epcot,journeyintoimaginationwithfigment
-5,Epcot,United States,Living with the Land,11,epcot,livingwiththeland
 5,Epcot,United States,The Seas with Nemo & Friends,11,epcot,theseaswithnemofriends
 5,Epcot,United States,Gran Fiesta Tour Starring The Three Caballeros,10,epcot,granfiestatourstarringthethreecaballeros
 5,Epcot,United States,Disney and Pixar Short Film Festival,8,epcot,disneyandpixarshortfilmfestival
@@ -3097,7 +3096,7 @@ park_id,park_name,country,ride,avg_wait_mins,park_key,ride_key
 274,Tokyo Disneyland,Japan,"Monsters, Inc. Ride & Go Seek!",41,tokyodisneyland,monstersincridegoseek
 274,Tokyo Disneyland,Japan,Big Thunder Mountain,39,tokyodisneyland,bigthundermountain
 274,Tokyo Disneyland,Japan,Pooh's Hunny Hunt,39,tokyodisneyland,poohshunnyhunt
-274,Tokyo Disneyland,Japan,Haunted Mansion “Holiday Nightmare”,28,tokyodisneyland,hauntedmansionholidaynightmare
+274,Tokyo Disneyland,Japan,Haunted Mansion “Holiday Nightmare”,29,tokyodisneyland,hauntedmansionholidaynightmare
 274,Tokyo Disneyland,Japan,Peter Pan's Flight,25,tokyodisneyland,peterpansflight
 274,Tokyo Disneyland,Japan,Dumbo The Flying Elephant,24,tokyodisneyland,dumbotheflyingelephant
 274,Tokyo Disneyland,Japan,Roger Rabbit's Car Toon Spin,18,tokyodisneyland,rogerrabbitscartoonspin

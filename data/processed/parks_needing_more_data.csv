@@ -14,9 +14,13 @@ legolandflorida,Legoland Florida,5,2,2,40,FALSE
 legolandbillund,Legoland Billund,6,2,2,33.33,FALSE
 legolandcalifornia,Legoland California,3,1,1,33.33,FALSE
 lepal,Le Pal,6,2,2,33.33,FALSE
+plopsalanddeutschland,Plopsaland Deutschland,6,2,2,33.33,FALSE
+fujiqhighland,Fuji-Q Highland,9,2,2,22.22,FALSE
 efteling,Efteling,11,2,2,18.18,FALSE
-plopsalanddeutschland,Plopsaland Deutschland,6,1,1,16.67,FALSE
-fujiqhighland,Fuji-Q Highland,9,1,1,11.11,FALSE
+universalislandsofadventure,Universal Islands of Adventure,6,1,0,16.67,FALSE
+energylandia,Energylandia,14,2,2,14.29,FALSE
+liseberg,Liseberg,7,1,1,14.29,FALSE
+parcasterix,Parc Astérix,9,1,1,11.11,FALSE
 abiedanter,Abie Danter,1,0,0,0,FALSE
 adventurecityanaheim,Adventure City Anaheim,1,0,0,0,FALSE
 adventurecoastsouthport,Adventure Coast Southport,4,0,0,0,FALSE
@@ -85,6 +89,7 @@ breanthemepark,Brean Theme Park,3,0,0,0,FALSE
 brightonpalacepier,Brighton Palace Pier,2,0,0,0,FALSE
 brockencoaster,Brocken Coaster,1,0,0,0,FALSE
 buffalobillsresortcasino,Buffalo Bill's Resort & Casino,1,0,0,0,FALSE
+buschgardenstampabay,Busch Gardens Tampa Bay,1,0,0,0,FALSE
 camdenpark,Camden Park,1,0,0,0,FALSE
 camelbackmountainadventures,Camelback Mountain Adventures,1,0,0,0,FALSE
 camelotthemepark,Camelot Theme Park,1,0,0,0,FALSE
@@ -154,7 +159,6 @@ elitchgardens,Elitch Gardens,6,0,0,0,FALSE
 emeraldpark,Emerald Park,5,0,0,0,FALSE
 enakyowonderland,Enakyo Wonderland,3,0,0,0,FALSE
 enchantedforest,Enchanted Forest,2,0,0,0,FALSE
-energylandia,Energylandia,14,0,0,0,FALSE
 erlebnisarenaruhla,Erlebnis-Arena-Ruhla,1,0,0,0,FALSE
 erlebnisbergsternrodt,Erlebnisberg Sternrodt,1,0,0,0,FALSE
 erlebnisbocksberg,ErlebnisBocksBerg,1,0,0,0,FALSE
@@ -341,7 +345,6 @@ lesportesdumontblanc,Les Portes du Mont-Blanc,1,0,0,0,FALSE
 lightwatervalley,Lightwater Valley,4,0,0,0,FALSE
 lileauxgeants,L'Île aux Géants,1,0,0,0,FALSE
 linnanmaki,Linnanmäki,9,0,0,0,FALSE
-liseberg,Liseberg,7,0,0,0,FALSE
 littleamerricka,Little Amerricka,3,0,0,0,FALSE
 lostislandthemepark,Lost Island Theme Park,3,0,0,0,FALSE
 lostminemountaincoasterminigolf,Lost Mine Mountain Coaster & Mini-Golf,1,0,0,0,FALSE
@@ -418,7 +421,6 @@ ottobarth,Otto Barth,1,0,0,0,FALSE
 pacificpark,Pacific Park,1,0,0,0,FALSE
 palaceplayland,Palace Playland,1,0,0,0,FALSE
 papeaparc,Papéa Parc,3,0,0,0,FALSE
-parcasterix,Parc Astérix,9,0,0,0,FALSE
 parcdattractionsmarseillanplage,Parc d'Attractions Marseillan-Plage,2,0,0,0,FALSE
 parcdelavallee,Parc de la Vallée,1,0,0,0,FALSE
 parcdescombes,Parc des Combes,3,0,0,0,FALSE
@@ -564,7 +566,6 @@ tusenfryd,TusenFryd,6,0,0,0,FALSE
 twinlakespark,Twinlakes Park,1,0,0,0,FALSE
 tykkimaki,Tykkimäki,1,0,0,0,FALSE
 universalepicuniverse,Universal Epic Universe,5,0,0,0,FALSE
-universalislandsofadventure,Universal Islands of Adventure,6,0,0,0,FALSE
 universalstudiosflorida,Universal Studios Florida,4,0,0,0,FALSE
 universalstudiossingapore,Universal Studios Singapore,6,0,0,0,FALSE
 unknowncypriotshowman,Unknown Cypriot Showman,1,0,0,0,FALSE

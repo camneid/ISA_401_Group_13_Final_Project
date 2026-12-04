@@ -528,7 +528,7 @@ kable(raw_summary)</code></pre>
 <tbody>
 <tr class="odd">
 <td align="left">Queue Times</td>
-<td align="right">3217</td>
+<td align="right">3216</td>
 <td align="right">5</td>
 </tr>
 <tr class="even">
@@ -538,7 +538,7 @@ kable(raw_summary)</code></pre>
 </tr>
 <tr class="odd">
 <td align="left">Coasterpedia</td>
-<td align="right">4425</td>
+<td align="right">4427</td>
 <td align="right">124</td>
 </tr>
 </tbody>
@@ -620,13 +620,42 @@ queue_clean &lt;- queue_clean |&gt;
     ride_key
   )
 
+# Manually update certain top ranked coaster keys to match
+queue_clean &lt;- queue_clean |&gt;
+  mutate(
+    ride_key = case_when(
+      ride == &quot;The Ride to Happiness by Tomorrowland&quot; ~ &quot;ridetohappiness&quot;,
+      ride == &quot;Zadra (154)&quot; ~ &quot;zadra&quot;,
+      ride == &quot;Eejanaika - 4th Dimension Hypercoaster&quot; ~ &quot;eejanaika&quot;,
+      ride == &quot;Stardust Racers&quot; ~ &quot;stardustracersgreen&quot;,
+      ride == &quot;Voltron Nevera powered by Rimac&quot; ~ &quot;voltron&quot;,
+      ride == &quot;By Toutatis!&quot; ~ &quot;toutatis&quot;,
+      ride == &quot;Hyperion (141)&quot; ~ &quot;hyperion&quot;,
+      ride == &quot;[Archived] Helix&quot; ~ &quot;helix&quot;,
+      ride == &quot;The Flying Dinosaur&quot; ~ &quot;flyingdinosaur&quot;,
+      ride == &quot;bigFM Expedition GeForce&quot; ~ &quot;expeditiongeforce&quot;,
+      ride == &quot;[Archived] Helix&quot; ~ &quot;helix&quot;,
+      ride == &quot;[Archived] Helix&quot; ~ &quot;helix&quot;,
+      TRUE ~ ride_key
+    )
+  )
+
+queue_clean &lt;- queue_clean |&gt;
+  mutate(
+    park_key = case_when(
+      ride == &quot;Jurassic World VelociCoaster&quot; ~
+        &quot;universalislandsofadventure&quot;,
+      TRUE ~ park_key
+    )
+  )
+
 # Check for remaining duplicate matching keys
 queue_duplicates &lt;- queue_clean |&gt;
   count(park_key, ride_key) |&gt;
   filter(n &gt; 1)
 
 cat(&quot;Cleaned Queue Times records:&quot;, nrow(queue_clean), &quot;\n&quot;)</code></pre>
-<pre><code>## Cleaned Queue Times records: 3156</code></pre>
+<pre><code>## Cleaned Queue Times records: 3155</code></pre>
 <pre class="r"><code>cat(&quot;Invalid records:&quot;, nrow(queue_invalid), &quot;\n&quot;)</code></pre>
 <pre><code>## Invalid records: 61</code></pre>
 <pre class="r"><code>cat(&quot;Duplicate matching keys:&quot;, nrow(queue_duplicates), &quot;\n&quot;)</code></pre>
@@ -662,6 +691,14 @@ captain_clean &lt;- captain_raw |&gt;
 
     park_key = clean_name(park_name),
     ride_key = clean_name(ride)
+  )
+
+captain_clean &lt;- captain_clean |&gt;
+  mutate(
+    ride_key = case_when(
+      ride == &quot;VelociCoaster&quot; ~ &quot;jurassicworldvelocicoaster&quot;,
+      TRUE ~ ride_key
+    )
   )
 
 # Identify duplicated coaster URLs
@@ -780,7 +817,7 @@ kable(status_summary)</code></pre>
 <tbody>
 <tr class="odd">
 <td align="left">operating</td>
-<td align="right">2905</td>
+<td align="right">2907</td>
 </tr>
 <tr class="even">
 <td align="left">defunct</td>
@@ -796,7 +833,7 @@ kable(status_summary)</code></pre>
 </tr>
 <tr class="odd">
 <td align="left">unknown</td>
-<td align="right">63</td>
+<td align="right">62</td>
 </tr>
 <tr class="even">
 <td align="left">in_storage</td>
@@ -804,7 +841,7 @@ kable(status_summary)</code></pre>
 </tr>
 <tr class="odd">
 <td align="left">under_refurbishment</td>
-<td align="right">8</td>
+<td align="right">9</td>
 </tr>
 <tr class="even">
 <td align="left">cancelled</td>
@@ -974,8 +1011,8 @@ kable(cleaning_summary)</code></pre>
 <tbody>
 <tr class="odd">
 <td align="left">Queue Times</td>
-<td align="right">3217</td>
-<td align="right">3156</td>
+<td align="right">3216</td>
+<td align="right">3155</td>
 <td align="right">61</td>
 <td align="right">98.10</td>
 </tr>
@@ -988,8 +1025,8 @@ kable(cleaning_summary)</code></pre>
 </tr>
 <tr class="odd">
 <td align="left">Coasterpedia</td>
-<td align="right">4425</td>
-<td align="right">4425</td>
+<td align="right">4427</td>
+<td align="right">4427</td>
 <td align="right">0</td>
 <td align="right">100.00</td>
 </tr>
