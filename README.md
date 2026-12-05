@@ -6,7 +6,7 @@ ISA 401 Final Project, Fall 2026, Team 13, Section A
 
 | Item | Link |
 |---|---|
-| Dashboard (Tableau Public or Power BI) | [link] |
+| Dashboard (Tableau Public or Power BI) | https://public.tableau.com/app/profile/cameron.neidrich/viz/ISA401PresentationVisualization/ISA401FinalPresentation-Group13 |
 | Recorded technical presentation (YouTube, unlisted) | https://youtu.be/kzAEa9H2MFA |
 | This repository | https://github.com/camneid/ISA_401_Group_13_Final_Project |
 
